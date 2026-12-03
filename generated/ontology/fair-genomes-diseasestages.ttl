@@ -8,64 +8,39 @@
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 
-fg:Clinical_Disease_stage_Stage_0 a obo:NCIT_C16899;
-  rdfs:label "Stage 0";
-  dc:description "Carcinoma in situ or pre-invasive disease with no evidence of regional lymph node involvement or distant metastasis";
-  rdfs:isDefinedBy obo:NCIT_C27967 .
+fg:Clinical_Disease_stage_Mild a obo:NCIT_C16899;
+  rdfs:label "Mild";
+  dc:description "Gentle or temperate in nature or degree; disease with minimal clinical severity or progression.";
+  rdfs:isDefinedBy obo:NCIT_C70666 .
 
-fg:Clinical_Disease_stage_Stage_I a obo:NCIT_C16899;
-  rdfs:label "Stage I";
-  dc:description "Early-stage disease characterised by a localized primary tumor without lymph node involvement or distant metastasis";
-  rdfs:isDefinedBy obo:NCIT_C27966 .
+fg:Clinical_Disease_stage_Moderate a obo:NCIT_C16899;
+  rdfs:label "Moderate";
+  dc:description "Quality of being within reasonable or average limits; disease with intermediate clinical severity.";
+  rdfs:isDefinedBy obo:NCIT_C61376 .
 
-fg:Clinical_Disease_stage_Stage_II a obo:NCIT_C16899;
-  rdfs:label "Stage II";
-  dc:description "Locally invasive disease with larger tumor size or limited regional lymph node involvement";
-  rdfs:isDefinedBy obo:NCIT_C28054 .
+fg:Clinical_Disease_stage_Severe a obo:NCIT_C16899;
+  rdfs:label "Severe";
+  dc:description "Intensely bad or unpleasant in degree, quality, or extent; disease with advanced or critical clinical severity.";
+  rdfs:isDefinedBy obo:NCIT_C70667 .
 
-fg:Clinical_Disease_stage_Stage_III a obo:NCIT_C16899;
-  rdfs:label "Stage III";
-  dc:description "Locally advanced disease characterised by extensive regional tumor spread or extensive lymph node involvement";
-  rdfs:isDefinedBy obo:NCIT_C27970 .
-
-fg:Clinical_Disease_stage_Stage_IV a obo:NCIT_C16899;
-  rdfs:label "Stage IV";
-  dc:description "Advanced disease characterised by distant metastasis beyond the primary organ or regional lymph nodes";
-  rdfs:isDefinedBy obo:NCIT_C27971 .
-
-fg:Clinical_Disease_stage_Localised a obo:NCIT_C16899;
-  rdfs:label "Localised";
-  dc:description "Disease confined entirely to the organ of origin without spread to regional lymph nodes or distant sites";
-  rdfs:isDefinedBy obo:NCIT_C38134 .
-
-fg:Clinical_Disease_stage_Regional a obo:NCIT_C16899;
-  rdfs:label "Regional";
-  dc:description "Disease that has spread beyond the primary site to adjacent tissue or regional lymph nodes";
-  rdfs:isDefinedBy obo:NCIT_C38135 .
-
-fg:Clinical_Disease_stage_Metastatic a obo:NCIT_C16899;
-  rdfs:label "Metastatic";
-  dc:description "Disease that has spread to distant organs, anatomical regions, or distant lymph nodes";
-  rdfs:isDefinedBy obo:NCIT_C19151 .
-
-fg:Clinical_Disease_stage_Early_stage a obo:NCIT_C16899;
-  rdfs:label "Early stage";
-  dc:description "Broad categorisation for disease in its initial phases, typically encompassing Stages 0 through II";
-  rdfs:isDefinedBy obo:NCIT_C85623 .
-
-fg:Clinical_Disease_stage_Advanced_stage a obo:NCIT_C16899;
-  rdfs:label "Advanced stage";
-  dc:description "Broad categorisation for disease that has progressed significantly, typically encompassing Stages III and IV";
-  rdfs:isDefinedBy obo:NCIT_C85624 .
+fg:Clinical_Disease_stage_Remission a obo:NCIT_C16899;
+  rdfs:label "Remission";
+  dc:description "Period during which the signs and symptoms of a disease are reduced or absent.";
+  rdfs:isDefinedBy obo:NCIT_C18246 .
 
 fg:Clinical_Disease_stage_Recurrent a obo:NCIT_C16899;
   rdfs:label "Recurrent";
-  dc:description "Reappearance of disease after a period of remission or complete therapeutic response";
+  dc:description "Reappearance of disease signs, symptoms, or clinical findings after a period of remission or improvement.";
   rdfs:isDefinedBy obo:NCIT_C38155 .
+
+fg:Clinical_Disease_stage_Not_applicable a obo:NCIT_C16899;
+  rdfs:label "Not applicable";
+  dc:description "Disease staging or severity is not applicable (e.g. healthy control donors or non-staged conditions).";
+  rdfs:isDefinedBy obo:NCIT_C48660 .
 
 fg:Clinical_Disease_stage_Unknown a obo:NCIT_C16899;
   rdfs:label "Unknown";
-  dc:description "Disease stage cannot be assessed or is not documented in the clinical record";
+  dc:description "Disease stage or severity cannot be assessed or is not documented in the clinical record.";
   rdfs:isDefinedBy obo:NCIT_C17998 .
 
 <https://w3id.org/fair-genomes/ontology/Clinical_Disease_stage_NoInformation_(NI,_nullflavor)>

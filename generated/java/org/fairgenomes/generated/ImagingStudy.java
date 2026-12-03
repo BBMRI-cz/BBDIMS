@@ -6,7 +6,7 @@ public class ImagingStudy {
 	public String ImagingStudyIdentifier;
 	public Personal BelongsToPerson;
 	public List<Clinical> BelongsToDiagnosis;
-	public String StudyDate;
+	public String StudyQuarter;
 	public String ImagingProcedure;
 	public List<String> ReasonForImagingProcedure;
 	public int SeriesCount;

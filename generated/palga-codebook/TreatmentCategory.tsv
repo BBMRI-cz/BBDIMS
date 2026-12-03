@@ -1,14 +1,15 @@
 value_en	description_en	codesystem	code	description_code
-Chemotherapy	Treatment using chemical agents or drugs to destroy cancer cells or inhibit their growth	NCIT	http://purl.obolibrary.org/obo/NCIT_C15632	Chemotherapy
-Immunotherapy	Treatment designed to induce, enhance, or suppress an immune response against disease	NCIT	http://purl.obolibrary.org/obo/NCIT_C15262	Immunotherapy
-Targeted therapy	Treatment using drugs or other substances to precisely identify and attack specific cancer cells	NCIT	http://purl.obolibrary.org/obo/NCIT_C93273	Targeted therapy
-Hormonotherapy	Treatment that adds, blocks, or removes hormones to slow or stop the growth of certain cells	NCIT	http://purl.obolibrary.org/obo/NCIT_C15445	Hormonotherapy
-Radiotherapy	Treatment of disease using high-energy ionizing radiation to destroy targeted cells	NCIT	http://purl.obolibrary.org/obo/NCIT_C15313	Radiotherapy
-Surgery	Therapeutic surgical procedure performed to remove tissue, organs, or tumors	NCIT	http://purl.obolibrary.org/obo/NCIT_C17176	Surgery
-Stem cell transplantation	Procedures involving the infusion of stem cells to restore blood-forming cells	NCIT	http://purl.obolibrary.org/obo/NCIT_C15431	Stem cell transplantation
-Untreated	No prior disease-specific therapeutic intervention has been administered	NCIT	http://purl.obolibrary.org/obo/NCIT_C102431	Untreated
-Other	A therapy modality not covered by the standard defined categories	NCIT	http://purl.obolibrary.org/obo/NCIT_C17649	Other
-Unknown	Information regarding the treatment category is not available or documented	NCIT	http://purl.obolibrary.org/obo/NCIT_C17998	Unknown
+Pharmacotherapy	Systemic or local treatment of disease using pharmaceutical drugs or chemical agents (excluding cytotoxic chemotherapy).	NCIT	http://purl.obolibrary.org/obo/NCIT_C15986	Pharmacotherapy
+Chemotherapy	Treatment using cytotoxic or antineoplastic chemical agents to destroy abnormal cells or inhibit their proliferation.	NCIT	http://purl.obolibrary.org/obo/NCIT_C15632	Chemotherapy
+Immunotherapy	Treatment designed to induce, enhance, or suppress an immune response against disease.	NCIT	http://purl.obolibrary.org/obo/NCIT_C15262	Immunotherapy
+Targeted therapy	Treatment using biological or molecular agents designed to selectively interfere with specific molecular targets involved in disease pathogenesis.	NCIT	http://purl.obolibrary.org/obo/NCIT_C15984	Targeted therapy
+Hormone therapy	Treatment that adds, blocks, or removes hormones to modulate endocrine pathways or inhibit cell growth.	NCIT	http://purl.obolibrary.org/obo/NCIT_C15445	Hormone therapy
+Radiotherapy	Treatment of disease using high-energy ionising radiation to destroy targeted tissue or cells.	NCIT	http://purl.obolibrary.org/obo/NCIT_C15313	Radiotherapy
+Surgery	Therapeutic surgical procedure performed to remove, repair, or biopsy pathological tissue or organs.	NCIT	http://purl.obolibrary.org/obo/NCIT_C17173	Surgery
+Stem cell transplantation	Procedures involving the infusion of stem cells to restore haematopoietic or tissue function.	NCIT	http://purl.obolibrary.org/obo/NCIT_C15431	Stem cell transplantation
+Untreated	No prior disease-specific therapeutic intervention has been administered (no therapy).	NCIT	http://purl.obolibrary.org/obo/NCIT_C15284	Untreated
+Other	A therapeutic modality not covered by the standard defined categories (e.g. physical therapy, gene therapy, or dietary intervention).	NCIT	http://purl.obolibrary.org/obo/NCIT_C17649	Other
+Unknown	Information regarding the treatment category is not available or documented in the clinical record.	NCIT	http://purl.obolibrary.org/obo/NCIT_C17998	Unknown
 NoInformation (NI, nullflavor)	The value is exceptional (missing, omitted, incomplete, improper). No information as to the reason for being an exceptional value is provided. This is the most general exceptional value. It is also the default exceptional value.	HL7	http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NI	NoInformation (NI, nullflavor)
 Invalid (INV, nullflavor)	The value as represented in the instance is not a member of the set of permitted data values in the constrained value domain of a variable.	HL7	http://terminology.hl7.org/CodeSystem/v3-NullFlavor#INV	Invalid (INV, nullflavor)
 Derived (DER, nullflavor)	An actual value may exist, but it must be derived from the provided information (usually an EXPR generic data type extension will be used to convey the derivation expression .	HL7	http://terminology.hl7.org/CodeSystem/v3-NullFlavor#DER	Derived (DER, nullflavor)

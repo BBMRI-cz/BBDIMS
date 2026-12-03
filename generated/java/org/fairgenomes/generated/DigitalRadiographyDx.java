@@ -5,14 +5,11 @@ import java.util.List;
 public class DigitalRadiographyDx {
 	public String DxIdentifier;
 	public String PatientOrientation;
-	public int TubeVoltageKvp;
-	public int ExposureTimeMs;
-	public int ExposureMas;
 	public String SeriesInstanceIdentifier;
 	public ImagingStudy BelongsToImagingStudy;
 	public int ImagesCount;
 	public String ImagingModality;
-	public String SeriesDate;
+	public String SeriesQuarter;
 	public String BodyRegion;
 	public String Laterality;
 	public String ImagingDevice;
@@ -23,11 +20,5 @@ public class DigitalRadiographyDx {
 	public String ImageType;
 	public String FileFormat;
 	public int FileSize;
-	public int ImageWidth;
-	public int ImageHeight;
-	public int ImageDepth;
-	public int NumberOfChannels;
-	public int ChannelResolution;
-	public String CompressionMethod;
 	public boolean AnnotationsAvailable;
 }

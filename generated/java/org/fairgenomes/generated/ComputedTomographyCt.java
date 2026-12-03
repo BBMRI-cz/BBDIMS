@@ -4,13 +4,7 @@ import java.util.List;
 
 public class ComputedTomographyCt {
 	public String CtIdentifier;
-	public int TubeVoltageKvp;
-	public int X_rayTubeCurrentMa;
-	public int ExposureTimeMs;
-	public double SpiralPitchFactor;
-	public String FilterType;
 	public String ConvolutionKernel;
-	public double FieldOfView;
 	public double SliceThickness;
 	public String ImagingInjection;
 	public double Z_axisSpacing;
@@ -18,7 +12,7 @@ public class ComputedTomographyCt {
 	public ImagingStudy BelongsToImagingStudy;
 	public int ImagesCount;
 	public String ImagingModality;
-	public String SeriesDate;
+	public String SeriesQuarter;
 	public String BodyRegion;
 	public String Laterality;
 	public String ImagingDevice;
@@ -29,11 +23,5 @@ public class ComputedTomographyCt {
 	public String ImageType;
 	public String FileFormat;
 	public int FileSize;
-	public int ImageWidth;
-	public int ImageHeight;
-	public int ImageDepth;
-	public int NumberOfChannels;
-	public int ChannelResolution;
-	public String CompressionMethod;
 	public boolean AnnotationsAvailable;
 }

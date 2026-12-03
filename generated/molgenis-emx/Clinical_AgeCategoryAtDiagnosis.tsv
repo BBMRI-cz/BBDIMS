@@ -1,7 +1,14 @@
 value	description	codesystem	code	iri
-anti-glomerular basement membrane antibody	anti-glomerular basement membrane antibody	XCO	0000255	http://purl.obolibrary.org/obo/XCO_0000255
-anti-rh-VEGF165 monoclonal antibody	anti-rh-VEGF165 monoclonal antibody	XCO	0000860	http://purl.obolibrary.org/obo/XCO_0000860
-anti-RT6.1 antibody	anti-RT6.1 antibody	XCO	0000231	http://purl.obolibrary.org/obo/XCO_0000231
+0-9	Individuals aged 0 to 9 years at the time of diagnosis (Child).	NCIT	C16423	http://purl.obolibrary.org/obo/NCIT_C16423
+10-19	Individuals aged 10 to 19 years at the time of diagnosis (Adolescent).	NCIT	C27954	http://purl.obolibrary.org/obo/NCIT_C27954
+20-29	Individuals aged 20 to 29 years at the time of diagnosis (Young Adult).	NCIT	C91107	http://purl.obolibrary.org/obo/NCIT_C91107
+30-39	Individuals aged 30 to 39 years at the time of diagnosis (Young Adult).	NCIT	C91107	http://purl.obolibrary.org/obo/NCIT_C91107
+40-49	Individuals aged 40 to 49 years at the time of diagnosis (Middle Adult).	NCIT	C91108	http://purl.obolibrary.org/obo/NCIT_C91108
+50-59	Individuals aged 50 to 59 years at the time of diagnosis (Middle Adult).	NCIT	C91108	http://purl.obolibrary.org/obo/NCIT_C91108
+60-69	Individuals aged 60 to 69 years at the time of diagnosis (Middle Adult / Older Adult).	NCIT	C91108	http://purl.obolibrary.org/obo/NCIT_C91108
+70-79	Individuals aged 70 to 79 years at the time of diagnosis (Elderly).	NCIT	C16268	http://purl.obolibrary.org/obo/NCIT_C16268
+80-89	Individuals aged 80 to 89 years at the time of diagnosis (Elderly).	NCIT	C16268	http://purl.obolibrary.org/obo/NCIT_C16268
+90+	Individuals aged 90 years or older at the time of diagnosis (Elderly).	NCIT	C16268	http://purl.obolibrary.org/obo/NCIT_C16268
 NoInformation (NI, nullflavor)	The value is exceptional (missing, omitted, incomplete, improper). No information as to the reason for being an exceptional value is provided. This is the most general exceptional value. It is also the default exceptional value.	HL7	NI	http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NI
 Invalid (INV, nullflavor)	The value as represented in the instance is not a member of the set of permitted data values in the constrained value domain of a variable.	HL7	INV	http://terminology.hl7.org/CodeSystem/v3-NullFlavor#INV
 Derived (DER, nullflavor)	An actual value may exist, but it must be derived from the provided information (usually an EXPR generic data type extension will be used to convey the derivation expression .	HL7	DER	http://terminology.hl7.org/CodeSystem/v3-NullFlavor#DER

@@ -1,0 +1,156 @@
+@prefix fg: <https://w3id.org/fair-genomes/ontology/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sio: <https://semanticscience.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ordo: <http://www.orpha.net/ORDO/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+fg:Clinical_Age_category_at_diagnosis_0-9 a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "0-9";
+  dc:description "Individuals aged 0 to 9 years at the time of diagnosis (Child).";
+  rdfs:isDefinedBy obo:NCIT_C16423 .
+
+fg:Clinical_Age_category_at_diagnosis_10-19 a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "10-19";
+  dc:description "Individuals aged 10 to 19 years at the time of diagnosis (Adolescent).";
+  rdfs:isDefinedBy obo:NCIT_C27954 .
+
+fg:Clinical_Age_category_at_diagnosis_20-29 a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "20-29";
+  dc:description "Individuals aged 20 to 29 years at the time of diagnosis (Young Adult).";
+  rdfs:isDefinedBy obo:NCIT_C91107 .
+
+fg:Clinical_Age_category_at_diagnosis_30-39 a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "30-39";
+  dc:description "Individuals aged 30 to 39 years at the time of diagnosis (Young Adult).";
+  rdfs:isDefinedBy obo:NCIT_C91107 .
+
+fg:Clinical_Age_category_at_diagnosis_40-49 a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "40-49";
+  dc:description "Individuals aged 40 to 49 years at the time of diagnosis (Middle Adult).";
+  rdfs:isDefinedBy obo:NCIT_C91108 .
+
+fg:Clinical_Age_category_at_diagnosis_50-59 a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "50-59";
+  dc:description "Individuals aged 50 to 59 years at the time of diagnosis (Middle Adult).";
+  rdfs:isDefinedBy obo:NCIT_C91108 .
+
+fg:Clinical_Age_category_at_diagnosis_60-69 a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "60-69";
+  dc:description "Individuals aged 60 to 69 years at the time of diagnosis (Middle Adult / Older Adult).";
+  rdfs:isDefinedBy obo:NCIT_C91108 .
+
+fg:Clinical_Age_category_at_diagnosis_70-79 a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "70-79";
+  dc:description "Individuals aged 70 to 79 years at the time of diagnosis (Elderly).";
+  rdfs:isDefinedBy obo:NCIT_C16268 .
+
+fg:Clinical_Age_category_at_diagnosis_80-89 a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "80-89";
+  dc:description "Individuals aged 80 to 89 years at the time of diagnosis (Elderly).";
+  rdfs:isDefinedBy obo:NCIT_C16268 .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_90+> a
+    <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "90+";
+  dc:description "Individuals aged 90 years or older at the time of diagnosis (Elderly).";
+  rdfs:isDefinedBy obo:NCIT_C16268 .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_NoInformation_(NI,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "NoInformation (NI, nullflavor)";
+  dc:description "The value is exceptional (missing, omitted, incomplete, improper). No information as to the reason for being an exceptional value is provided. This is the most general exceptional value. It is also the default exceptional value.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NI> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Invalid_(INV,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Invalid (INV, nullflavor)";
+  dc:description "The value as represented in the instance is not a member of the set of permitted data values in the constrained value domain of a variable.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#INV> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Derived_(DER,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Derived (DER, nullflavor)";
+  dc:description "An actual value may exist, but it must be derived from the provided information (usually an EXPR generic data type extension will be used to convey the derivation expression .";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#DER> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Other_(OTH,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Other (OTH, nullflavor)";
+  dc:description "The actual value is not a member of the set of permitted data values in the constrained value domain of a variable.The actual value is not a member of the set of permitted data values in the constrained value domain of a variable. (e.g., concept not provided by required code system).";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#OTH> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Negative_infinity_(NINF,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Negative infinity (NINF, nullflavor)";
+  dc:description "Negative infinity of numbers.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NINF> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Positive_infinity_(PINF,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Positive infinity (PINF, nullflavor)";
+  dc:description "Positive infinity of numbers.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#PINF> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Un-encoded_(UNC,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Un-encoded (UNC, nullflavor)";
+  dc:description "The actual value has not yet been encoded within the approved value domain.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#UNC> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Masked_(MSK,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Masked (MSK, nullflavor)";
+  dc:description "There is information on this item available but it has not been provided by the sender due to security, privacy or other reasons. There may be an alternate mechanism for gaining access to this information.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#MSK> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Not_applicable_(NA,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Not applicable (NA, nullflavor)";
+  dc:description "Known to have no proper value (e.g., last menstrual period for a male).";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NA> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Unknown_(UNK,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Unknown (UNK, nullflavor)";
+  dc:description "A proper value is applicable, but not known.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#UNK> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Asked_but_unknown_(ASKU,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Asked but unknown (ASKU, nullflavor)";
+  dc:description "Information was sought but not found (e.g., patient was asked but didn't know)";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#ASKU> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Temporarily_unavailable_(NAV,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Temporarily unavailable (NAV, nullflavor)";
+  dc:description "Information is not available at this time but it is expected that it will be available later.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NAV> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Not_asked_(NASK,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Not asked (NASK, nullflavor)";
+  dc:description "This information has not been sought. (e.g., patient was not asked)";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NASK> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Not_available_(NAVU,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Not available (NAVU, nullflavor)";
+  dc:description "Information is not available at this time (with no expectation regarding whether it will or will not be available in the future).";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NAVU> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Sufficient_quantity_(QS,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Sufficient quantity (QS, nullflavor)";
+  dc:description "The specific quantity is not known, but is known to be non-zero and is not specified because it makes up the bulk of the material. e.g. 'Add 10mg of ingredient X, 50mg of ingredient Y, and sufficient quantity of water to 100mL.' The null flavor would be used to express the quantity of water.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#QS> .
+
+<https://w3id.org/fair-genomes/ontology/Clinical_Age_category_at_diagnosis_Trace_(TRC,_nullflavor)>
+  a <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
+  rdfs:label "Trace (TRC, nullflavor)";
+  dc:description "The content is greater than zero, but too small to be quantified.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#TRC> .

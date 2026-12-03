@@ -1,0 +1,545 @@
+@prefix fg: <https://w3id.org/fair-genomes/ontology/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sio: <https://semanticscience.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ordo: <http://www.orpha.net/ORDO/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+fg:Biospecimens_Biospecimen_Form_Centrifuged_Smear_Slide a obo:NCIT_C173496;
+  rdfs:label "Centrifuged Smear Slide";
+  dc:description "Centrifuged Smear Slide";
+  rdfs:isDefinedBy obo:NCIT_C115350 .
+
+fg:Biospecimens_Biospecimen_Form_Smear_Specimen a obo:NCIT_C173496;
+  rdfs:label "Smear Specimen";
+  dc:description "Smear Specimen";
+  rdfs:isDefinedBy obo:NCIT_C85501 .
+
+fg:Biospecimens_Biospecimen_Form_Sequencing_Library a obo:NCIT_C173496;
+  rdfs:label "Sequencing Library";
+  dc:description "Sequencing Library";
+  rdfs:isDefinedBy obo:NCIT_C148073 .
+
+fg:Biospecimens_Biospecimen_Form_Tissue_Section a obo:NCIT_C173496;
+  rdfs:label "Tissue Section";
+  dc:description "Tissue Section";
+  rdfs:isDefinedBy obo:NCIT_C158415 .
+
+fg:Biospecimens_Biospecimen_Form_Blood_DNA a obo:NCIT_C173496;
+  rdfs:label "Blood DNA";
+  dc:description "Blood DNA";
+  rdfs:isDefinedBy obo:NCIT_C158416 .
+
+fg:Biospecimens_Biospecimen_Form_Frozen_Tissue a obo:NCIT_C173496;
+  rdfs:label "Frozen Tissue";
+  dc:description "Frozen Tissue";
+  rdfs:isDefinedBy obo:NCIT_C158417 .
+
+fg:Biospecimens_Biospecimen_Form_Stained_Specimen a obo:NCIT_C173496;
+  rdfs:label "Stained Specimen";
+  dc:description "Stained Specimen";
+  rdfs:isDefinedBy obo:NCIT_C158418 .
+
+fg:Biospecimens_Biospecimen_Form_Citrate_Blood_Cell_Fraction a obo:NCIT_C173496;
+  rdfs:label "Citrate Blood Cell Fraction";
+  dc:description "Citrate Blood Cell Fraction";
+  rdfs:isDefinedBy obo:NCIT_C158461 .
+
+fg:Biospecimens_Biospecimen_Form_EDTA_Blood_Cell_Fraction a obo:NCIT_C173496;
+  rdfs:label "EDTA Blood Cell Fraction";
+  dc:description "EDTA Blood Cell Fraction";
+  rdfs:isDefinedBy obo:NCIT_C158462 .
+
+fg:Biospecimens_Biospecimen_Form_Archival_Tissue a obo:NCIT_C173496;
+  rdfs:label "Archival Tissue";
+  dc:description "Archival Tissue";
+  rdfs:isDefinedBy obo:NCIT_C160656 .
+
+fg:Biospecimens_Biospecimen_Form_Bone_Marrow_Smear a obo:NCIT_C173496;
+  rdfs:label "Bone Marrow Smear";
+  dc:description "Bone Marrow Smear";
+  rdfs:isDefinedBy obo:NCIT_C77609 .
+
+fg:Biospecimens_Biospecimen_Form_Peripheral_Blood_Film a obo:NCIT_C173496;
+  rdfs:label "Peripheral Blood Film";
+  dc:description "Peripheral Blood Film";
+  rdfs:isDefinedBy obo:SCDO_0003696 .
+
+fg:Biospecimens_Biospecimen_Form_Section a obo:NCIT_C173496;
+  rdfs:label "Section";
+  dc:description "Section";
+  rdfs:isDefinedBy obo:NCIT_C25668 .
+
+fg:Biospecimens_Biospecimen_Form_Slice a obo:NCIT_C173496;
+  rdfs:label "Slice";
+  dc:description "Slice";
+  rdfs:isDefinedBy obo:NCIT_C25682 .
+
+fg:Biospecimens_Biospecimen_Form_Serum_or_Plasma a obo:NCIT_C173496;
+  rdfs:label "Serum or Plasma";
+  dc:description "Serum or Plasma";
+  rdfs:isDefinedBy obo:NCIT_C105706 .
+
+fg:Biospecimens_Biospecimen_Form_Infranatant a obo:NCIT_C173496;
+  rdfs:label "Infranatant";
+  dc:description "Infranatant";
+  rdfs:isDefinedBy obo:NCIT_C106484 .
+
+fg:Biospecimens_Biospecimen_Form_Supernatant a obo:NCIT_C173496;
+  rdfs:label "Supernatant";
+  dc:description "Supernatant";
+  rdfs:isDefinedBy obo:NCIT_C106485 .
+
+fg:Biospecimens_Biospecimen_Form_Plasma_Infranatant a obo:NCIT_C173496;
+  rdfs:label "Plasma Infranatant";
+  dc:description "Plasma Infranatant";
+  rdfs:isDefinedBy obo:NCIT_C106554 .
+
+fg:Biospecimens_Biospecimen_Form_Plasma_Supernatant a obo:NCIT_C173496;
+  rdfs:label "Plasma Supernatant";
+  dc:description "Plasma Supernatant";
+  rdfs:isDefinedBy obo:NCIT_C106555 .
+
+fg:Biospecimens_Biospecimen_Form_Platelet-poor_Plasma a obo:NCIT_C173496;
+  rdfs:label "Platelet-poor Plasma";
+  dc:description "Platelet-poor Plasma";
+  rdfs:isDefinedBy obo:NCIT_C106556 .
+
+fg:Biospecimens_Biospecimen_Form_Platelet-rich_Plasma a obo:NCIT_C173496;
+  rdfs:label "Platelet-rich Plasma";
+  dc:description "Platelet-rich Plasma";
+  rdfs:isDefinedBy obo:NCIT_C106557 .
+
+fg:Biospecimens_Biospecimen_Form_Pleural_Fluid_Infranatant a obo:NCIT_C173496;
+  rdfs:label "Pleural Fluid Infranatant";
+  dc:description "Pleural Fluid Infranatant";
+  rdfs:isDefinedBy obo:NCIT_C106558 .
+
+fg:Biospecimens_Biospecimen_Form_Pleural_Fluid_Supernatant a obo:NCIT_C173496;
+  rdfs:label "Pleural Fluid Supernatant";
+  dc:description "Pleural Fluid Supernatant";
+  rdfs:isDefinedBy obo:NCIT_C106559 .
+
+fg:Biospecimens_Biospecimen_Form_Serum_Infranatant a obo:NCIT_C173496;
+  rdfs:label "Serum Infranatant";
+  dc:description "Serum Infranatant";
+  rdfs:isDefinedBy obo:NCIT_C106565 .
+
+fg:Biospecimens_Biospecimen_Form_Serum_Supernatant a obo:NCIT_C173496;
+  rdfs:label "Serum Supernatant";
+  dc:description "Serum Supernatant";
+  rdfs:isDefinedBy obo:NCIT_C106566 .
+
+fg:Biospecimens_Biospecimen_Form_Umbilical_Cord_Serum a obo:NCIT_C173496;
+  rdfs:label "Umbilical Cord Serum";
+  dc:description "Umbilical Cord Serum";
+  rdfs:isDefinedBy obo:NCIT_C119550 .
+
+fg:Biospecimens_Biospecimen_Form_Viral_Oncolysate a obo:NCIT_C173496;
+  rdfs:label "Viral Oncolysate";
+  dc:description "Viral Oncolysate";
+  rdfs:isDefinedBy obo:NCIT_C94201 .
+
+fg:Biospecimens_Biospecimen_Form_Oncolysate a obo:NCIT_C173496;
+  rdfs:label "Oncolysate";
+  dc:description "Oncolysate";
+  rdfs:isDefinedBy obo:NCIT_C94202 .
+
+fg:Biospecimens_Biospecimen_Form_Ancient_DNA a obo:NCIT_C173496;
+  rdfs:label "Ancient DNA";
+  dc:description "Ancient DNA";
+  rdfs:isDefinedBy obo:NCIT_C95946 .
+
+fg:Biospecimens_Biospecimen_Form_Urine_Sediment a obo:NCIT_C173496;
+  rdfs:label "Urine Sediment";
+  dc:description "Urine Sediment";
+  rdfs:isDefinedBy obo:NCIT_C158282 .
+
+fg:Biospecimens_Biospecimen_Form_Nucleic_RNA_Sample a obo:NCIT_C173496;
+  rdfs:label "Nucleic RNA Sample";
+  dc:description "Nucleic RNA Sample";
+  rdfs:isDefinedBy obo:NCIT_C174108 .
+
+fg:Biospecimens_Biospecimen_Form_Faced_Block a obo:NCIT_C173496;
+  rdfs:label "Faced Block";
+  dc:description "Faced Block";
+  rdfs:isDefinedBy obo:NCIT_C128636 .
+
+fg:Biospecimens_Biospecimen_Form_Fixed_Block a obo:NCIT_C173496;
+  rdfs:label "Fixed Block";
+  dc:description "Fixed Block";
+  rdfs:isDefinedBy obo:NCIT_C25436 .
+
+fg:Biospecimens_Biospecimen_Form_Formalin-Fixed_Paraffin-Embedded_DNA a obo:NCIT_C173496;
+  rdfs:label "Formalin-Fixed Paraffin-Embedded DNA";
+  dc:description "Formalin-Fixed Paraffin-Embedded DNA";
+  rdfs:isDefinedBy obo:NCIT_C156435 .
+
+fg:Biospecimens_Biospecimen_Form_Formalin-Fixed_Paraffin-Embedded_RNA a obo:NCIT_C173496;
+  rdfs:label "Formalin-Fixed Paraffin-Embedded RNA";
+  dc:description "Formalin-Fixed Paraffin-Embedded RNA";
+  rdfs:isDefinedBy obo:NCIT_C156436 .
+
+fg:Biospecimens_Biospecimen_Form_REPLI-g_Pooled_DNA a obo:NCIT_C173496;
+  rdfs:label "REPLI-g Pooled DNA";
+  dc:description "REPLI-g Pooled DNA";
+  rdfs:isDefinedBy obo:NCIT_C156437 .
+
+fg:Biospecimens_Biospecimen_Form_REPLI-g_X_DNA a obo:NCIT_C173496;
+  rdfs:label "REPLI-g X DNA";
+  dc:description "REPLI-g X DNA";
+  rdfs:isDefinedBy obo:NCIT_C156439 .
+
+fg:Biospecimens_Biospecimen_Form_Hybrid_Selected_Genomic_Library a obo:NCIT_C173496;
+  rdfs:label "Hybrid Selected Genomic Library";
+  dc:description "Hybrid Selected Genomic Library";
+  rdfs:isDefinedBy obo:NCIT_C163986 .
+
+fg:Biospecimens_Biospecimen_Form_Affinity_Enriched_Genomic_Library a obo:NCIT_C173496;
+  rdfs:label "Affinity Enriched Genomic Library";
+  dc:description "Affinity Enriched Genomic Library";
+  rdfs:isDefinedBy obo:NCIT_C163987 .
+
+fg:Biospecimens_Biospecimen_Form_Poly-T_Enriched_Genomic_Library a obo:NCIT_C173496;
+  rdfs:label "Poly-T Enriched Genomic Library";
+  dc:description "Poly-T Enriched Genomic Library";
+  rdfs:isDefinedBy obo:NCIT_C163988 .
+
+fg:Biospecimens_Biospecimen_Form_Randomly_Selected_Genomic_Library a obo:NCIT_C173496;
+  rdfs:label "Randomly Selected Genomic Library";
+  dc:description "Randomly Selected Genomic Library";
+  rdfs:isDefinedBy obo:NCIT_C163989 .
+
+fg:Biospecimens_Biospecimen_Form_rRNA_Depleted_Genomic_Library a obo:NCIT_C173496;
+  rdfs:label "rRNA Depleted Genomic Library";
+  dc:description "rRNA Depleted Genomic Library";
+  rdfs:isDefinedBy obo:NCIT_C163990 .
+
+fg:Biospecimens_Biospecimen_Form_miRNA_Size_Fractionated_Genomic_Library a obo:NCIT_C173496;
+  rdfs:label "miRNA Size Fractionated Genomic Library";
+  dc:description "miRNA Size Fractionated Genomic Library";
+  rdfs:isDefinedBy obo:NCIT_C163991 .
+
+fg:Biospecimens_Biospecimen_Form_Total_RNA a obo:NCIT_C173496;
+  rdfs:label "Total RNA";
+  dc:description "Total RNA";
+  rdfs:isDefinedBy obo:NCIT_C163995 .
+
+fg:Biospecimens_Biospecimen_Form_Bone_Marrow-Derived_Fibroblasts a obo:NCIT_C173496;
+  rdfs:label "Bone Marrow-Derived Fibroblasts";
+  dc:description "Bone Marrow-Derived Fibroblasts";
+  rdfs:isDefinedBy obo:NCIT_C164010 .
+
+fg:Biospecimens_Biospecimen_Form_Bone_Marrow-Derived_Mononuclear_Cells a obo:NCIT_C173496;
+  rdfs:label "Bone Marrow-Derived Mononuclear Cells";
+  dc:description "Bone Marrow-Derived Mononuclear Cells";
+  rdfs:isDefinedBy obo:NCIT_C164011 .
+
+fg:Biospecimens_Biospecimen_Form_Cytoplasmic_Fraction a obo:NCIT_C173496;
+  rdfs:label "Cytoplasmic Fraction";
+  dc:description "Cytoplasmic Fraction";
+  rdfs:isDefinedBy obo:NCIT_C175572 .
+
+fg:Biospecimens_Biospecimen_Form_Mitochondrial_and_Nuclear_Fraction a obo:NCIT_C173496;
+  rdfs:label "Mitochondrial and Nuclear Fraction";
+  dc:description "Mitochondrial and Nuclear Fraction";
+  rdfs:isDefinedBy obo:NCIT_C175573 .
+
+fg:Biospecimens_Biospecimen_Form_Environmental_DNA a obo:NCIT_C173496;
+  rdfs:label "Environmental DNA";
+  dc:description "Environmental DNA";
+  rdfs:isDefinedBy obo:NCIT_C169106 .
+
+fg:Biospecimens_Biospecimen_Form_Serum_or_Plasma_or_Blood a obo:NCIT_C173496;
+  rdfs:label "Serum or Plasma or Blood";
+  dc:description "Serum or Plasma or Blood";
+  rdfs:isDefinedBy obo:NCIT_C170628 .
+
+fg:Biospecimens_Biospecimen_Form_Nucleic_Acid_Aliquot a obo:NCIT_C173496;
+  rdfs:label "Nucleic Acid Aliquot";
+  dc:description "Nucleic Acid Aliquot";
+  rdfs:isDefinedBy obo:NCIT_C171176 .
+
+fg:Biospecimens_Biospecimen_Form_Formalin-Fixed_Paraffin-Embedded_Tissue_Sample a
+    obo:NCIT_C173496;
+  rdfs:label "Formalin-Fixed Paraffin-Embedded Tissue Sample";
+  dc:description "Formalin-Fixed Paraffin-Embedded Tissue Sample";
+  rdfs:isDefinedBy obo:NCIT_C172265 .
+
+fg:Biospecimens_Biospecimen_Form_Formalin-Fixed_Paraffin-Embedded_Tissue_Sample_from_Recurrent_Disease
+  a obo:NCIT_C173496;
+  rdfs:label "Formalin-Fixed Paraffin-Embedded Tissue Sample from Recurrent Disease";
+  dc:description "Formalin-Fixed Paraffin-Embedded Tissue Sample from Recurrent Disease";
+  rdfs:isDefinedBy obo:NCIT_C172267 .
+
+fg:Biospecimens_Biospecimen_Form_Formalin-Fixed_Paraffin-Embedded_Tissue_Scroll a
+    obo:NCIT_C173496;
+  rdfs:label "Formalin-Fixed Paraffin-Embedded Tissue Scroll";
+  dc:description "Formalin-Fixed Paraffin-Embedded Tissue Scroll";
+  rdfs:isDefinedBy obo:NCIT_C172268 .
+
+fg:Biospecimens_Biospecimen_Form_Cryopreserved_Tissue a obo:NCIT_C173496;
+  rdfs:label "Cryopreserved Tissue";
+  dc:description "Cryopreserved Tissue";
+  rdfs:isDefinedBy obo:NCIT_C19313 .
+
+fg:Biospecimens_Biospecimen_Form_Cryopreserved_Cell a obo:NCIT_C173496;
+  rdfs:label "Cryopreserved Cell";
+  dc:description "Cryopreserved Cell";
+  rdfs:isDefinedBy obo:NCIT_C19314 .
+
+fg:Biospecimens_Biospecimen_Form_Paraffin_Embedded_Tissue a obo:NCIT_C173496;
+  rdfs:label "Paraffin Embedded Tissue";
+  dc:description "Paraffin Embedded Tissue";
+  rdfs:isDefinedBy obo:NCIT_C19597 .
+
+fg:Biospecimens_Biospecimen_Form_Nuclear_Extract a obo:NCIT_C173496;
+  rdfs:label "Nuclear Extract";
+  dc:description "Nuclear Extract";
+  rdfs:isDefinedBy obo:NCIT_C19832 .
+
+fg:Biospecimens_Biospecimen_Form_Frozen_Section a obo:NCIT_C173496;
+  rdfs:label "Frozen Section";
+  dc:description "Frozen Section";
+  rdfs:isDefinedBy obo:NCIT_C67462 .
+
+fg:Biospecimens_Biospecimen_Form_Permanent_Section a obo:NCIT_C173496;
+  rdfs:label "Permanent Section";
+  dc:description "Permanent Section";
+  rdfs:isDefinedBy obo:NCIT_C67463 .
+
+fg:Biospecimens_Biospecimen_Form_Blood_Smear a obo:NCIT_C173496;
+  rdfs:label "Blood Smear";
+  dc:description "Blood Smear";
+  rdfs:isDefinedBy obo:NCIT_C79903 .
+
+fg:Biospecimens_Biospecimen_Form_Serum_or_Plasma_Supernatant a obo:NCIT_C173496;
+  rdfs:label "Serum or Plasma Supernatant";
+  dc:description "Serum or Plasma Supernatant";
+  rdfs:isDefinedBy obo:NCIT_C150893 .
+
+fg:Biospecimens_Biospecimen_Form_Cerebrospinal_Fluid_Supernatant a obo:NCIT_C173496;
+  rdfs:label "Cerebrospinal Fluid Supernatant";
+  dc:description "Cerebrospinal Fluid Supernatant";
+  rdfs:isDefinedBy obo:NCIT_C150894 .
+
+fg:Biospecimens_Biospecimen_Form_Genomic_Library a obo:NCIT_C173496;
+  rdfs:label "Genomic Library";
+  dc:description "Genomic Library";
+  rdfs:isDefinedBy obo:NCIT_C15241 .
+
+fg:Biospecimens_Biospecimen_Form_cDNA_Library a obo:NCIT_C173496;
+  rdfs:label "cDNA Library";
+  dc:description "cDNA Library";
+  rdfs:isDefinedBy obo:NCIT_C15727 .
+
+fg:Biospecimens_Biospecimen_Form_EST_Library a obo:NCIT_C173496;
+  rdfs:label "EST Library";
+  dc:description "EST Library";
+  rdfs:isDefinedBy obo:NCIT_C16208 .
+
+fg:Biospecimens_Biospecimen_Form_ORESTES_Library a obo:NCIT_C173496;
+  rdfs:label "ORESTES Library";
+  dc:description "ORESTES Library";
+  rdfs:isDefinedBy obo:NCIT_C16220 .
+
+fg:Biospecimens_Biospecimen_Form_DNA_Library a obo:NCIT_C173496;
+  rdfs:label "DNA Library";
+  dc:description "DNA Library";
+  rdfs:isDefinedBy obo:NCIT_C16223 .
+
+fg:Biospecimens_Biospecimen_Form_SAGE_Library a obo:NCIT_C173496;
+  rdfs:label "SAGE Library";
+  dc:description "SAGE Library";
+  rdfs:isDefinedBy obo:NCIT_C16224 .
+
+fg:Biospecimens_Biospecimen_Form_Expression_Library a obo:NCIT_C173496;
+  rdfs:label "Expression Library";
+  dc:description "Expression Library";
+  rdfs:isDefinedBy obo:NCIT_C16232 .
+
+fg:Biospecimens_Biospecimen_Form_Lysate a obo:NCIT_C173496;
+  rdfs:label "Lysate";
+  dc:description "Lysate";
+  rdfs:isDefinedBy obo:NCIT_C62004 .
+
+fg:Biospecimens_Biospecimen_Form_Unstained_Specimen a obo:NCIT_C173496;
+  rdfs:label "Unstained Specimen";
+  dc:description "Unstained Specimen";
+  rdfs:isDefinedBy obo:NCIT_C62755 .
+
+fg:Biospecimens_Biospecimen_Form_Archived_Newborn_Blood_Sample a obo:NCIT_C173496;
+  rdfs:label "Archived Newborn Blood Sample";
+  dc:description "Archived Newborn Blood Sample";
+  rdfs:isDefinedBy obo:NCIT_C63504 .
+
+fg:Biospecimens_Biospecimen_Form_Cross-section a obo:NCIT_C173496;
+  rdfs:label "Cross-section";
+  dc:description "Cross-section";
+  rdfs:isDefinedBy obo:NCIT_C63795 .
+
+fg:Biospecimens_Biospecimen_Form_Buffy_Coat a obo:NCIT_C173496;
+  rdfs:label "Buffy Coat";
+  dc:description "Buffy Coat";
+  rdfs:isDefinedBy obo:NCIT_C84507 .
+
+fg:Biospecimens_Biospecimen_Form_Fixed_Specimen a obo:NCIT_C173496;
+  rdfs:label "Fixed Specimen";
+  dc:description "Fixed Specimen";
+  rdfs:isDefinedBy obo:NCIT_C84514 .
+
+fg:Biospecimens_Biospecimen_Form_Dried_Specimen a obo:NCIT_C173496;
+  rdfs:label "Dried Specimen";
+  dc:description "Dried Specimen";
+  rdfs:isDefinedBy obo:NCIT_C84516 .
+
+fg:Biospecimens_Biospecimen_Form_Core_Specimen a obo:NCIT_C173496;
+  rdfs:label "Core Specimen";
+  dc:description "Core Specimen";
+  rdfs:isDefinedBy obo:NCIT_C99275 .
+
+fg:Biospecimens_Biospecimen_Form_Tissue_Scroll a obo:NCIT_C173496;
+  rdfs:label "Tissue Scroll";
+  dc:description "Tissue Scroll";
+  rdfs:isDefinedBy obo:NCIT_C99276 .
+
+fg:Biospecimens_Biospecimen_Form_Sediment a obo:NCIT_C173496;
+  rdfs:label "Sediment";
+  dc:description "Sediment";
+  rdfs:isDefinedBy obo:NCIT_C113677 .
+
+fg:Biospecimens_Biospecimen_Form_Cell_Pellet a obo:NCIT_C173496;
+  rdfs:label "Cell Pellet";
+  dc:description "Cell Pellet";
+  rdfs:isDefinedBy obo:NCIT_C113745 .
+
+fg:Biospecimens_Biospecimen_Form_Dried_Blood_Spot a obo:NCIT_C173496;
+  rdfs:label "Dried Blood Spot";
+  dc:description "Dried Blood Spot";
+  rdfs:isDefinedBy obo:NCIT_C113746 .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Formalin-Fixed_Paraffin-Embedded_B-Cell_(CD20)_Slide>
+  a obo:NCIT_C173496;
+  rdfs:label "Formalin-Fixed Paraffin-Embedded B-Cell (CD20) Slide";
+  dc:description "Formalin-Fixed Paraffin-Embedded B-Cell (CD20) Slide";
+  rdfs:isDefinedBy obo:NCIT_C125610 .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Formalin-Fixed_Paraffin-Embedded_T-Cell_(CD3)_Slide>
+  a obo:NCIT_C173496;
+  rdfs:label "Formalin-Fixed Paraffin-Embedded T-Cell (CD3) Slide";
+  dc:description "Formalin-Fixed Paraffin-Embedded T-Cell (CD3) Slide";
+  rdfs:isDefinedBy obo:NCIT_C125611 .
+
+fg:Biospecimens_Biospecimen_Form_Urine_Pellet a obo:NCIT_C173496;
+  rdfs:label "Urine Pellet";
+  dc:description "Urine Pellet";
+  rdfs:isDefinedBy obo:NCIT_C126103 .
+
+fg:Biospecimens_Biospecimen_Form_Packed_Red_Blood_Cells a obo:NCIT_C173496;
+  rdfs:label "Packed Red Blood Cells";
+  dc:description "Packed Red Blood Cells";
+  rdfs:isDefinedBy obo:NCIT_C126363 .
+
+fg:Biospecimens_Biospecimen_Form_Cell_Fraction a obo:NCIT_C173496;
+  rdfs:label "Cell Fraction";
+  dc:description "Cell Fraction";
+  rdfs:isDefinedBy obo:NCIT_C17169 .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_NoInformation_(NI,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "NoInformation (NI, nullflavor)";
+  dc:description "The value is exceptional (missing, omitted, incomplete, improper). No information as to the reason for being an exceptional value is provided. This is the most general exceptional value. It is also the default exceptional value.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NI> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Invalid_(INV,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Invalid (INV, nullflavor)";
+  dc:description "The value as represented in the instance is not a member of the set of permitted data values in the constrained value domain of a variable.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#INV> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Derived_(DER,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Derived (DER, nullflavor)";
+  dc:description "An actual value may exist, but it must be derived from the provided information (usually an EXPR generic data type extension will be used to convey the derivation expression .";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#DER> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Other_(OTH,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Other (OTH, nullflavor)";
+  dc:description "The actual value is not a member of the set of permitted data values in the constrained value domain of a variable.The actual value is not a member of the set of permitted data values in the constrained value domain of a variable. (e.g., concept not provided by required code system).";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#OTH> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Negative_infinity_(NINF,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Negative infinity (NINF, nullflavor)";
+  dc:description "Negative infinity of numbers.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NINF> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Positive_infinity_(PINF,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Positive infinity (PINF, nullflavor)";
+  dc:description "Positive infinity of numbers.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#PINF> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Un-encoded_(UNC,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Un-encoded (UNC, nullflavor)";
+  dc:description "The actual value has not yet been encoded within the approved value domain.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#UNC> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Masked_(MSK,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Masked (MSK, nullflavor)";
+  dc:description "There is information on this item available but it has not been provided by the sender due to security, privacy or other reasons. There may be an alternate mechanism for gaining access to this information.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#MSK> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Not_applicable_(NA,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Not applicable (NA, nullflavor)";
+  dc:description "Known to have no proper value (e.g., last menstrual period for a male).";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NA> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Unknown_(UNK,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Unknown (UNK, nullflavor)";
+  dc:description "A proper value is applicable, but not known.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#UNK> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Asked_but_unknown_(ASKU,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Asked but unknown (ASKU, nullflavor)";
+  dc:description "Information was sought but not found (e.g., patient was asked but didn't know)";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#ASKU> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Temporarily_unavailable_(NAV,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Temporarily unavailable (NAV, nullflavor)";
+  dc:description "Information is not available at this time but it is expected that it will be available later.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NAV> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Not_asked_(NASK,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Not asked (NASK, nullflavor)";
+  dc:description "This information has not been sought. (e.g., patient was not asked)";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NASK> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Not_available_(NAVU,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Not available (NAVU, nullflavor)";
+  dc:description "Information is not available at this time (with no expectation regarding whether it will or will not be available in the future).";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NAVU> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Sufficient_quantity_(QS,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Sufficient quantity (QS, nullflavor)";
+  dc:description "The specific quantity is not known, but is known to be non-zero and is not specified because it makes up the bulk of the material. e.g. 'Add 10mg of ingredient X, 50mg of ingredient Y, and sufficient quantity of water to 100mL.' The null flavor would be used to express the quantity of water.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#QS> .
+
+<https://w3id.org/fair-genomes/ontology/Biospecimens_Biospecimen_Form_Trace_(TRC,_nullflavor)>
+  a obo:NCIT_C173496;
+  rdfs:label "Trace (TRC, nullflavor)";
+  dc:description "The content is greater than zero, but too small to be quantified.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#TRC> .

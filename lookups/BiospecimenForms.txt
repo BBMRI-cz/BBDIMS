@@ -1,0 +1,88 @@
+value	description	codesystem	code	iri
+Centrifuged Smear Slide	Centrifuged Smear Slide	NCIT	C115350	http://purl.obolibrary.org/obo/NCIT_C115350
+Smear Specimen	Smear Specimen	NCIT	C85501	http://purl.obolibrary.org/obo/NCIT_C85501
+Sequencing Library	Sequencing Library	NCIT	C148073	http://purl.obolibrary.org/obo/NCIT_C148073
+Tissue Section	Tissue Section	NCIT	C158415	http://purl.obolibrary.org/obo/NCIT_C158415
+Blood DNA	Blood DNA	NCIT	C158416	http://purl.obolibrary.org/obo/NCIT_C158416
+Frozen Tissue	Frozen Tissue	NCIT	C158417	http://purl.obolibrary.org/obo/NCIT_C158417
+Stained Specimen	Stained Specimen	NCIT	C158418	http://purl.obolibrary.org/obo/NCIT_C158418
+Citrate Blood Cell Fraction	Citrate Blood Cell Fraction	NCIT	C158461	http://purl.obolibrary.org/obo/NCIT_C158461
+EDTA Blood Cell Fraction	EDTA Blood Cell Fraction	NCIT	C158462	http://purl.obolibrary.org/obo/NCIT_C158462
+Archival Tissue	Archival Tissue	NCIT	C160656	http://purl.obolibrary.org/obo/NCIT_C160656
+Bone Marrow Smear	Bone Marrow Smear	NCIT	C77609	http://purl.obolibrary.org/obo/NCIT_C77609
+Peripheral Blood Film	Peripheral Blood Film	SCDO	0003696	http://purl.obolibrary.org/obo/SCDO_0003696
+Section	Section	NCIT	C25668	http://purl.obolibrary.org/obo/NCIT_C25668
+Slice	Slice	NCIT	C25682	http://purl.obolibrary.org/obo/NCIT_C25682
+Serum or Plasma	Serum or Plasma	NCIT	C105706	http://purl.obolibrary.org/obo/NCIT_C105706
+Infranatant	Infranatant	NCIT	C106484	http://purl.obolibrary.org/obo/NCIT_C106484
+Supernatant	Supernatant	NCIT	C106485	http://purl.obolibrary.org/obo/NCIT_C106485
+Plasma Infranatant	Plasma Infranatant	NCIT	C106554	http://purl.obolibrary.org/obo/NCIT_C106554
+Plasma Supernatant	Plasma Supernatant	NCIT	C106555	http://purl.obolibrary.org/obo/NCIT_C106555
+Platelet-poor Plasma	Platelet-poor Plasma	NCIT	C106556	http://purl.obolibrary.org/obo/NCIT_C106556
+Platelet-rich Plasma	Platelet-rich Plasma	NCIT	C106557	http://purl.obolibrary.org/obo/NCIT_C106557
+Pleural Fluid Infranatant	Pleural Fluid Infranatant	NCIT	C106558	http://purl.obolibrary.org/obo/NCIT_C106558
+Pleural Fluid Supernatant	Pleural Fluid Supernatant	NCIT	C106559	http://purl.obolibrary.org/obo/NCIT_C106559
+Serum Infranatant	Serum Infranatant	NCIT	C106565	http://purl.obolibrary.org/obo/NCIT_C106565
+Serum Supernatant	Serum Supernatant	NCIT	C106566	http://purl.obolibrary.org/obo/NCIT_C106566
+Umbilical Cord Serum	Umbilical Cord Serum	NCIT	C119550	http://purl.obolibrary.org/obo/NCIT_C119550
+Viral Oncolysate	Viral Oncolysate	NCIT	C94201	http://purl.obolibrary.org/obo/NCIT_C94201
+Oncolysate	Oncolysate	NCIT	C94202	http://purl.obolibrary.org/obo/NCIT_C94202
+Ancient DNA	Ancient DNA	NCIT	C95946	http://purl.obolibrary.org/obo/NCIT_C95946
+Urine Sediment	Urine Sediment	NCIT	C158282	http://purl.obolibrary.org/obo/NCIT_C158282
+Nucleic RNA Sample	Nucleic RNA Sample	NCIT	C174108	http://purl.obolibrary.org/obo/NCIT_C174108
+Faced Block	Faced Block	NCIT	C128636	http://purl.obolibrary.org/obo/NCIT_C128636
+Fixed Block	Fixed Block	NCIT	C25436	http://purl.obolibrary.org/obo/NCIT_C25436
+Formalin-Fixed Paraffin-Embedded DNA	Formalin-Fixed Paraffin-Embedded DNA	NCIT	C156435	http://purl.obolibrary.org/obo/NCIT_C156435
+Formalin-Fixed Paraffin-Embedded RNA	Formalin-Fixed Paraffin-Embedded RNA	NCIT	C156436	http://purl.obolibrary.org/obo/NCIT_C156436
+REPLI-g Pooled DNA	REPLI-g Pooled DNA	NCIT	C156437	http://purl.obolibrary.org/obo/NCIT_C156437
+REPLI-g X DNA	REPLI-g X DNA	NCIT	C156439	http://purl.obolibrary.org/obo/NCIT_C156439
+Hybrid Selected Genomic Library	Hybrid Selected Genomic Library	NCIT	C163986	http://purl.obolibrary.org/obo/NCIT_C163986
+Affinity Enriched Genomic Library	Affinity Enriched Genomic Library	NCIT	C163987	http://purl.obolibrary.org/obo/NCIT_C163987
+Poly-T Enriched Genomic Library	Poly-T Enriched Genomic Library	NCIT	C163988	http://purl.obolibrary.org/obo/NCIT_C163988
+Randomly Selected Genomic Library	Randomly Selected Genomic Library	NCIT	C163989	http://purl.obolibrary.org/obo/NCIT_C163989
+rRNA Depleted Genomic Library	rRNA Depleted Genomic Library	NCIT	C163990	http://purl.obolibrary.org/obo/NCIT_C163990
+miRNA Size Fractionated Genomic Library	miRNA Size Fractionated Genomic Library	NCIT	C163991	http://purl.obolibrary.org/obo/NCIT_C163991
+Total RNA	Total RNA	NCIT	C163995	http://purl.obolibrary.org/obo/NCIT_C163995
+Bone Marrow-Derived Fibroblasts	Bone Marrow-Derived Fibroblasts	NCIT	C164010	http://purl.obolibrary.org/obo/NCIT_C164010
+Bone Marrow-Derived Mononuclear Cells	Bone Marrow-Derived Mononuclear Cells	NCIT	C164011	http://purl.obolibrary.org/obo/NCIT_C164011
+Cytoplasmic Fraction	Cytoplasmic Fraction	NCIT	C175572	http://purl.obolibrary.org/obo/NCIT_C175572
+Mitochondrial and Nuclear Fraction	Mitochondrial and Nuclear Fraction	NCIT	C175573	http://purl.obolibrary.org/obo/NCIT_C175573
+Environmental DNA	Environmental DNA	NCIT	C169106	http://purl.obolibrary.org/obo/NCIT_C169106
+Serum or Plasma or Blood	Serum or Plasma or Blood	NCIT	C170628	http://purl.obolibrary.org/obo/NCIT_C170628
+Nucleic Acid Aliquot	Nucleic Acid Aliquot	NCIT	C171176	http://purl.obolibrary.org/obo/NCIT_C171176
+Formalin-Fixed Paraffin-Embedded Tissue Sample	Formalin-Fixed Paraffin-Embedded Tissue Sample	NCIT	C172265	http://purl.obolibrary.org/obo/NCIT_C172265
+Formalin-Fixed Paraffin-Embedded Tissue Sample from Recurrent Disease	Formalin-Fixed Paraffin-Embedded Tissue Sample from Recurrent Disease	NCIT	C172267	http://purl.obolibrary.org/obo/NCIT_C172267
+Formalin-Fixed Paraffin-Embedded Tissue Scroll	Formalin-Fixed Paraffin-Embedded Tissue Scroll	NCIT	C172268	http://purl.obolibrary.org/obo/NCIT_C172268
+Cryopreserved Tissue	Cryopreserved Tissue	NCIT	C19313	http://purl.obolibrary.org/obo/NCIT_C19313
+Cryopreserved Cell	Cryopreserved Cell	NCIT	C19314	http://purl.obolibrary.org/obo/NCIT_C19314
+Paraffin Embedded Tissue	Paraffin Embedded Tissue	NCIT	C19597	http://purl.obolibrary.org/obo/NCIT_C19597
+Nuclear Extract	Nuclear Extract	NCIT	C19832	http://purl.obolibrary.org/obo/NCIT_C19832
+Frozen Section	Frozen Section	NCIT	C67462	http://purl.obolibrary.org/obo/NCIT_C67462
+Permanent Section	Permanent Section	NCIT	C67463	http://purl.obolibrary.org/obo/NCIT_C67463
+Blood Smear	Blood Smear	NCIT	C79903	http://purl.obolibrary.org/obo/NCIT_C79903
+Serum or Plasma Supernatant	Serum or Plasma Supernatant	NCIT	C150893	http://purl.obolibrary.org/obo/NCIT_C150893
+Cerebrospinal Fluid Supernatant	Cerebrospinal Fluid Supernatant	NCIT	C150894	http://purl.obolibrary.org/obo/NCIT_C150894
+Genomic Library	Genomic Library	NCIT	C15241	http://purl.obolibrary.org/obo/NCIT_C15241
+cDNA Library	cDNA Library	NCIT	C15727	http://purl.obolibrary.org/obo/NCIT_C15727
+EST Library	EST Library	NCIT	C16208	http://purl.obolibrary.org/obo/NCIT_C16208
+ORESTES Library	ORESTES Library	NCIT	C16220	http://purl.obolibrary.org/obo/NCIT_C16220
+DNA Library	DNA Library	NCIT	C16223	http://purl.obolibrary.org/obo/NCIT_C16223
+SAGE Library	SAGE Library	NCIT	C16224	http://purl.obolibrary.org/obo/NCIT_C16224
+Expression Library	Expression Library	NCIT	C16232	http://purl.obolibrary.org/obo/NCIT_C16232
+Lysate	Lysate	NCIT	C62004	http://purl.obolibrary.org/obo/NCIT_C62004
+Unstained Specimen	Unstained Specimen	NCIT	C62755	http://purl.obolibrary.org/obo/NCIT_C62755
+Archived Newborn Blood Sample	Archived Newborn Blood Sample	NCIT	C63504	http://purl.obolibrary.org/obo/NCIT_C63504
+Cross-section	Cross-section	NCIT	C63795	http://purl.obolibrary.org/obo/NCIT_C63795
+Buffy Coat	Buffy Coat	NCIT	C84507	http://purl.obolibrary.org/obo/NCIT_C84507
+Fixed Specimen	Fixed Specimen	NCIT	C84514	http://purl.obolibrary.org/obo/NCIT_C84514
+Dried Specimen	Dried Specimen	NCIT	C84516	http://purl.obolibrary.org/obo/NCIT_C84516
+Core Specimen	Core Specimen	NCIT	C99275	http://purl.obolibrary.org/obo/NCIT_C99275
+Tissue Scroll	Tissue Scroll	NCIT	C99276	http://purl.obolibrary.org/obo/NCIT_C99276
+Sediment	Sediment	NCIT	C113677	http://purl.obolibrary.org/obo/NCIT_C113677
+Cell Pellet	Cell Pellet	NCIT	C113745	http://purl.obolibrary.org/obo/NCIT_C113745
+Dried Blood Spot	Dried Blood Spot	NCIT	C113746	http://purl.obolibrary.org/obo/NCIT_C113746
+Formalin-Fixed Paraffin-Embedded B-Cell (CD20) Slide	Formalin-Fixed Paraffin-Embedded B-Cell (CD20) Slide	NCIT	C125610	http://purl.obolibrary.org/obo/NCIT_C125610
+Formalin-Fixed Paraffin-Embedded T-Cell (CD3) Slide	Formalin-Fixed Paraffin-Embedded T-Cell (CD3) Slide	NCIT	C125611	http://purl.obolibrary.org/obo/NCIT_C125611
+Urine Pellet	Urine Pellet	NCIT	C126103	http://purl.obolibrary.org/obo/NCIT_C126103
+Packed Red Blood Cells	Packed Red Blood Cells	NCIT	C126363	http://purl.obolibrary.org/obo/NCIT_C126363
+Cell Fraction	Cell Fraction	NCIT	C17169	http://purl.obolibrary.org/obo/NCIT_C17169

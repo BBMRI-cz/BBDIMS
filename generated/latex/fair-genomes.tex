@@ -6,31 +6,30 @@
 \textbf{Biobank Biosample and Data Integration Metadata Schema}
 \newline
 
-The Biobank Biosample and Data Integration Metadata Schema extends the MOLGENIS FAIR Genomes framework to standardise how biobank catalogues describe biological samples and their associated large-scale datasets. It links donor profiles, consent, and biospecimen records directly to multi-omics and imaging data using established ontologies. This structured approach facilitates seamless sample discovery, data harmonisation, and metadata exchange across biobank networks. Version 1.1-SNAPSHOT, 2026-10-15. This model consists of 19 modules that contain 307 metadata elements and 101705 lookups in total (excluding null flavors).
+The Biobank Biosample and Data Integration Metadata Schema extends the MOLGENIS FAIR Genomes framework to standardise how biobank catalogues describe biological samples and their associated large-scale datasets. It links donor profiles, consent, and biospecimen records directly to multi-omics and imaging data using established ontologies. This structured approach facilitates seamless sample discovery, data harmonisation, and metadata exchange across biobank networks. Version 1.1-SNAPSHOT, 2026-10-15. This model consists of 18 modules that contain 223 metadata elements and 80430 lookups in total (excluding null flavors).
 
 \begin{table}[htb]
 \begin{tabular}{lll}
 Name & Ontology & Nr. of elements \\
 \hline
 Study & NCIT:C63536 & 10 \\
-Personal & NCIT:C90492 & 10 \\
-Leaflet and consent form & NCIT:C16468 & 4 \\
-Individual consent & NCIT:C16735 & 11 \\
-Clinical & NCIT:C25398 & 9 \\
+Personal & NCIT:C90492 & 6 \\
+Individual consent & NCIT:C16735 & 5 \\
+Clinical & NCIT:C25398 & 8 \\
 Material & NCIT:C43376 & 7 \\
-Biospecimens & NCIT:C70699 & 10 \\
+Biospecimens & NCIT:C70699 & 9 \\
 Imaging study & REPRODUCEME:ImagingStudy & 9 \\
-Slide preparation assay & OBI:0000070 & 11 \\
+Slide preparation assay & OBI:0000070 & 7 \\
 Sample preparation & OBI:0001902 & 11 \\
-Sequencing & EDAM:topic\_3168 & 12 \\
+Sequencing & EDAM:topic\_3168 & 11 \\
 Analysis & EDAM:operation\_2945 & 6 \\
-Imaging series & NCIT:C69225 & 22 \\
-Whole slide imaging (WSI) & NCIT:C165215 & 35 \\
-Computed tomography (CT) & NCIT:C17204 & 33 \\
-Magnetic resonance (MR) & NCIT:C16809 & 34 \\
-Digital radiography (DX) & NCIT:C18001 & 27 \\
-Digital mammography (MG) & NCIT:C18467 & 23 \\
-Ultrasound Imaging (US) & NCIT:C19337 & 23 \\
+Imaging series & NCIT:C69225 & 16 \\
+Whole slide imaging (WSI) & NCIT:C165215 & 22 \\
+Computed tomography (CT) & NCIT:C17204 & 21 \\
+Magnetic resonance (MR) & NCIT:C16809 & 20 \\
+Digital radiography (DX) & NCIT:C18001 & 18 \\
+Digital mammography (MG) & NCIT:C18467 & 19 \\
+Ultrasound Imaging (US) & NCIT:C19337 & 18 \\
 \hline
 \end{tabular}
 \caption[Module overview]{\label{table:table1} Biobank Biosample and Data Integration Metadata Schema v1.1-SNAPSHOT overview of all modules.}
@@ -61,12 +60,8 @@ Name & Ontology & Values \\
 \hline
 Personal identifier & NCIT:C164337 & UniqueID \\
 Gender at birth & GSSO:009418 & GenderAtBirth lookup (13 choices) \\
-Country of residence & NCIT:C224826 & Countries lookup (249 choices) \\
-Ancestry & NCIT:C176763 & Ancestry lookup (305 choices) \\
-Country of birth & GENEPIO:0001094 & Countries lookup (249 choices) \\
-Year of birth & NCIT:C83164 & Integer \\
+Birth year category & NCIT:C83164 & String \\
 Status & NCIT:C166244 & PersonalStatus lookup (4 choices) \\
-Age at death & NCIT:C135383 & Integer \\
 Primary affiliated institute & NCIT:C25412 & Institutes lookup (228 choices) \\
 Participates in study & RO:0000056 & Reference to Study \\
 \hline
@@ -78,33 +73,14 @@ Participates in study & RO:0000056 & Reference to Study \\
 \begin{tabular}{lll}
 Name & Ontology & Values \\
 \hline
-Consent form identifier & DC:identifier & UniqueID \\
-Consent form title & DC:title & String \\
-Consent form creator & DC:creator & Institutes lookup (228 choices) \\
-Consent form version & DC:hasVersion & String \\
-\hline
-\end{tabular}
-\caption[Module: Leaflet and consent form]{\label{table:table4} Module: Leaflet and consent form. Specification and metadata of the informative leaflet and blank informed consent template version approved for a study or biobank collection. Ontology: NCIT:C16468. }
-\end{table}
-
-\begin{table}[htb]
-\begin{tabular}{lll}
-Name & Ontology & Values \\
-\hline
 Individual consent identifier & ICO:0000044 & UniqueID \\
 Person consenting & SIO:000132 & Reference to Personal \\
-Consent form used & DC:conformsTo & Reference to Leaflet and consent form \\
 Belongs to study & IAO:0000136 & Reference to Study \\
-Collected by & NCIT:C45262 & Institutes lookup (228 choices) \\
-Signing date & ICO:0000036 & Date \\
-Valid until & DC:valid & Date \\
-Represented by & NCIT:C142600 & RepresentedBy lookup (3 choices) \\
 Data use permissions & DUO:0000001 & DataUsePermissions lookup (5 choices) \\
 Data use modifiers & DUO:0000017 & DataUseModifiers lookup (23 choices) \\
-Allow recontacting & NCIT:C25737 & Recontacting lookup (3 choices) \\
 \hline
 \end{tabular}
-\caption[Module: Individual consent]{\label{table:table5} Module: Individual consent. Record of a signed informed consent given by an individual or legal guardian, specifying data and sample use permissions, restrictions, and validity periods. Ontology: NCIT:C16735. }
+\caption[Module: Individual consent]{\label{table:table4} Module: Individual consent. Record of a signed informed consent given by an individual or legal guardian, specifying data and sample use permissions, restrictions, and validity periods. Ontology: NCIT:C16735. }
 \end{table}
 
 \begin{table}[htb]
@@ -114,15 +90,14 @@ Name & Ontology & Values \\
 Clinical identifier & NCIT:C87853 & UniqueID \\
 Belongs to person & IAO:0000136 & Reference to Personal \\
 Diagnosis & NCIT:C15607 & Diseases lookup (22026 choices) \\
-Age at diagnosis & SNOMEDCT:423493009 & Integer \\
-Clinical timepoint & NCIT:C68568 & Timepoints lookup (11 choices) \\
-Disease stage & OBI:0000278 & DiseaseStages lookup (12 choices) \\
-Molecular diagnosis gene & NCIT:C20826 & Genes lookup (19202 choices) \\
-Treatment category & NCIT:C49236 & TreatmentCategory lookup (10 choices) \\
+Age category at diagnosis & SNOMEDCT:423493009 & AgeCategory lookup (10 choices) \\
+Diagnosis Quarter & NCIT:C164339 & String \\
+Disease stage & OBI:0000278 & DiseaseStages lookup (7 choices) \\
+Treatment category & NCIT:C49236 & TreatmentCategory lookup (11 choices) \\
 Response to treatment & SNOMEDCT:182985004 & TreatmentResponse lookup (5 choices) \\
 \hline
 \end{tabular}
-\caption[Module: Clinical]{\label{table:table6} Module: Clinical. Clinical observations, diagnoses, disease staging, and longitudinal treatment responses recorded for a patient across specific disease encounters or study timepoints. Ontology: NCIT:C25398. }
+\caption[Module: Clinical]{\label{table:table5} Module: Clinical. Clinical observations, diagnoses, disease staging, and longitudinal treatment responses recorded for a patient across specific disease encounters or study timepoints. Ontology: NCIT:C25398. }
 \end{table}
 
 \begin{table}[htb]
@@ -132,13 +107,13 @@ Name & Ontology & Values \\
 Material identifier & NCIT:C93400 & UniqueID \\
 Collected from person & SIO:000244 & Reference to Personal \\
 Belongs to diagnosis & SIO:000068 & Reference to Clinical \\
-Sampling date & NCIT:C164024 & Date \\
-Material type & NCIT:C70713 & BiospecimenTypes lookup (403 choices) \\
+Diagnosis Quarter & NCIT:C164024 & String \\
+Material type & NCIT:C70713 & MaterialTypes lookup (81 choices) \\
 Anatomical source & NCIT:C13717 & AnatomicalSources lookup (13827 choices) \\
 Pathological state & NCIT:C28257 & PathologicalState lookup (4 choices) \\
 \hline
 \end{tabular}
-\caption[Module: Material]{\label{table:table7} Module: Material. Primary biological material obtained directly from a donor or patient through a collection procedure (e.g. biopsy, surgery, blood draw), defining the original anatomical source, sampling timestamp, and pathological state. Ontology: NCIT:C43376. }
+\caption[Module: Material]{\label{table:table6} Module: Material. Primary biological material obtained directly from a donor or patient through a collection procedure (e.g. biopsy, surgery, blood draw), defining the original anatomical source, sampling timestamp, and pathological state. Ontology: NCIT:C43376. }
 \end{table}
 
 \begin{table}[htb]
@@ -147,8 +122,7 @@ Name & Ontology & Values \\
 \hline
 Biospecimen identifier & NCIT:C93400 & UniqueID \\
 Derived from material & RO:0001000 & Reference to Material \\
-Biospecimen Form & NCIT:C70713 & BiospecimenTypes lookup (403 choices) \\
-Percentage tumor cells & NCIT:C123556 & Decimal \\
+Biospecimen Form & NCIT:C70713 & BiospecimenForms lookup (87 choices) \\
 Quantity & NCIT:C25256 & Integer \\
 Storage conditions & NCIT:C96145 & StorageConditions lookup (26 choices) \\
 Managing biobank & NCIT:C48800 & Institutes lookup (228 choices) \\
@@ -157,7 +131,7 @@ Name of fixative & NCIT:C128948 & Fixatives lookup (9 choices) \\
 Embedding medium & NCIT:C113307 & Embeddings lookup (2 choices) \\
 \hline
 \end{tabular}
-\caption[Module: Biospecimens]{\label{table:table8} Module: Biospecimens. A specific physical unit, aliquot, or processed preparation derived from primary material (e.g. FFPE block, frozen tissue section, biofluid aliquot) managed in biobank storage under defined preservation and fixation conditions. Ontology: NCIT:C70699. }
+\caption[Module: Biospecimens]{\label{table:table7} Module: Biospecimens. A specific physical unit, aliquot, or processed preparation derived from primary material (e.g. FFPE block, frozen tissue section, biofluid aliquot) managed in biobank storage under defined preservation and fixation conditions. Ontology: NCIT:C70699. }
 \end{table}
 
 \begin{table}[htb]
@@ -167,7 +141,7 @@ Name & Ontology & Values \\
 Imaging study identifier & NCIT:C164493 & UniqueID \\
 Belongs to person & NCIT:C164337 & Reference to Personal \\
 Belongs to diagnosis & SIO:000068 & Reference to Clinical \\
-Study date & NCIT:C69208 & Date \\
+Study Quarter & NCIT:C69208 & String \\
 Imaging procedure & NCIT:C17369 & ImagingProcedure lookup (14 choices) \\
 Reason for imaging procedure & NCIT:C69216 & ReasonForImagingProcedure lookup (9 choices) \\
 Series count & NCIT:C164492 & Integer \\
@@ -175,7 +149,7 @@ Images count & NCIT:C164540 & Integer \\
 Affiliated institution & NCIT:C25412 & Institutes lookup (228 choices) \\
 \hline
 \end{tabular}
-\caption[Module: Imaging study]{\label{table:table9} Module: Imaging study. A diagnostic, clinical, or research imaging procedure comprising one or more imaging series (e.g. radiological scans such as CT/MRI or digital pathology whole slide images) acquired for a subject within a common clinical or study context. Ontology: REPRODUCEME:ImagingStudy. }
+\caption[Module: Imaging study]{\label{table:table8} Module: Imaging study. A diagnostic, clinical, or research imaging procedure comprising one or more imaging series (e.g. radiological scans such as CT/MRI or digital pathology whole slide images) acquired for a subject within a common clinical or study context. Ontology: REPRODUCEME:ImagingStudy. }
 \end{table}
 
 \begin{table}[htb]
@@ -187,15 +161,11 @@ Assay type & NCIT:C189101 & AssayType lookup (2 choices) \\
 Belongs to biospecimen & OBI:0000293 & Reference to Biospecimens \\
 Precedes the study & SIO:000248 & Reference to Imaging study \\
 Biomarker type & NCIT:C201359 & BiomarkerType lookup (5 choices) \\
-Section thickness & NCIT:C176286 & Integer \\
-Biomarker spatial localization & GO:0051641 & BiomarkerSpatialLocalization lookup (4 choices) \\
 Pathogen type & EVORAO:pathogenType & PathogenType lookup (3 choices) \\
 Dye name & SNOMED:703857004 & StainTechniques lookup (152 choices) \\
-Counter labeling & SNOMED:703857004 & StainTechniques lookup (152 choices) \\
-Antibody name & XCO:0000194 & AntibodyName lookup (3 choices) \\
 \hline
 \end{tabular}
-\caption[Module: Slide preparation assay]{\label{table:table10} Module: Slide preparation assay. A laboratory protocol for preparing, sectioning, and staining biological specimens on glass slides (e.g. histological, special staining, or immunohistochemistry assays) prior to whole slide imaging or microscopic evaluation. Ontology: OBI:0000070. }
+\caption[Module: Slide preparation assay]{\label{table:table9} Module: Slide preparation assay. A laboratory protocol for preparing, sectioning, and staining biological specimens on glass slides (e.g. histological, special staining, or immunohistochemistry assays) prior to whole slide imaging or microscopic evaluation. Ontology: OBI:0000070. }
 \end{table}
 
 \begin{table}[htb]
@@ -215,7 +185,7 @@ Intended insert size & FG:0000001 & Integer \\
 Intended read length & NCIT:C153362 & Integer \\
 \hline
 \end{tabular}
-\caption[Module: Sample preparation]{\label{table:table11} Module: Sample preparation. The pre-analytical laboratory procedure used to extract, isolate, and prepare nucleic acids into sequencing libraries, including target enrichment, molecular barcoding, and library quality control. Ontology: OBI:0001902. }
+\caption[Module: Sample preparation]{\label{table:table10} Module: Sample preparation. The pre-analytical laboratory procedure used to extract, isolate, and prepare nucleic acids into sequencing libraries, including target enrichment, molecular barcoding, and library quality control. Ontology: OBI:0001902. }
 \end{table}
 
 \begin{table}[htb]
@@ -224,7 +194,7 @@ Name & Ontology & Values \\
 \hline
 Sequencing identifier & NCIT:C171337 & UniqueID \\
 Belongs to sample preparation & NCIT:C25683 & Reference to Sample preparation \\
-Sequencing date & GENEPIO:0000069 & Date \\
+Sequencing Quarter & GENEPIO:0000069 & String \\
 Sequencing platform & GENEPIO:0000071 & SequencingPlatform lookup (7 choices) \\
 Sequencing instrument model & GENEPIO:0001921 & SequencingInstrumentModels lookup (45 choices) \\
 Sequencing method & FIX:0000704 & SequencingMethods lookup (35 choices) \\
@@ -233,10 +203,9 @@ Observed read length & NCIT:C153362 & Integer \\
 Observed insert size & FG:0000002 & Integer \\
 Percentage Q30 & GENEPIO:0000089 & Decimal \\
 Percentage TR20 & FG:0000003 & Decimal \\
-Other quality metrics & EDAM:data\_3914 & Text \\
 \hline
 \end{tabular}
-\caption[Module: Sequencing]{\label{table:table12} Module: Sequencing. Technical execution and instrument run parameters of a high-throughput sequencing assay, including sequencer platform, read metrics, coverage depth, and sequencing quality control statistics. Ontology: EDAM:topic\_3168. }
+\caption[Module: Sequencing]{\label{table:table11} Module: Sequencing. Technical execution and instrument run parameters of a high-throughput sequencing assay, including sequencer platform, read metrics, coverage depth, and sequencing quality control statistics. Ontology: EDAM:topic\_3168. }
 \end{table}
 
 \begin{table}[htb]
@@ -251,7 +220,7 @@ Reference genome used & EDAM:data\_2340 & GenomeAccessions lookup (29 choices) \
 Bioinformatic protocol used & EDAM:data\_2531 & Text \\
 \hline
 \end{tabular}
-\caption[Module: Analysis]{\label{table:table13} Module: Analysis. Computational and bioinformatic processing workflows applied to primary sequencing data, including reference genome alignment, variant calling algorithms, standard pipeline guidelines, and stored output file formats. Ontology: EDAM:operation\_2945. }
+\caption[Module: Analysis]{\label{table:table12} Module: Analysis. Computational and bioinformatic processing workflows applied to primary sequencing data, including reference genome alignment, variant calling algorithms, standard pipeline guidelines, and stored output file formats. Ontology: EDAM:operation\_2945. }
 \end{table}
 
 \begin{table}[htb]
@@ -262,7 +231,7 @@ Series instance identifier & NCIT:C69219 & UniqueID \\
 Belongs to imaging study & NCIT:C164493 & Reference to Imaging study \\
 Images count & NCIT:C164540 & Integer \\
 Imaging modality & NCIT:C17369 & Modality lookup (6 choices) \\
-Series date & NCIT:C68616 & Date \\
+Series Quarter & NCIT:C68616 & String \\
 Body region & NCIT:C12680 & AnatomicFocus lookup (393 choices) \\
 Laterality & NCIT:C25185 & Laterality lookup (4 choices) \\
 Imaging device & NCIT:C19747 & ImagingDevice lookup (1 choices) \\
@@ -273,16 +242,10 @@ Pixel spacing & NCIT:C45786 & Decimal \\
 Image type & NCIT:C69268 & ImageType lookup (1 choices) \\
 File format & MS:1001459 & FileFormat lookup (5 choices) \\
 File size & NCIT:C171192 & Integer \\
-Image width & AFO:0002468 & Integer \\
-Image height & AFO:0002467 & Integer \\
-Image depth & NCIT:C69267 & Integer \\
-Number of channels & REPRODUCEME:SamplesPerPixel & Integer \\
-Channel resolution & REPRODUCEME:SignificantBits & Integer \\
-Compression method & NCIT:C64347 & String \\
 Annotations available & NCIT:C44272 & Boolean \\
 \hline
 \end{tabular}
-\caption[Module: Imaging series]{\label{table:table14} Module: Imaging series. Common metadata and technical characteristics for a coherent series of biomedical image instances acquired using a single equipment, coordinate frame, and imaging modality within an imaging study. Ontology: NCIT:C69225. }
+\caption[Module: Imaging series]{\label{table:table13} Module: Imaging series. Common metadata and technical characteristics for a coherent series of biomedical image instances acquired using a single equipment, coordinate frame, and imaging modality within an imaging study. Ontology: NCIT:C69225. }
 \end{table}
 
 \begin{table}[htb]
@@ -290,23 +253,16 @@ Annotations available & NCIT:C44272 & Boolean \\
 Name & Ontology & Values \\
 \hline
 WSI identifier & NCIT:C69219 & UniqueID \\
-Z_stacking & NCIT:C182016 & Zstacking lookup (3 choices) \\
 Objective lens magnification & AFO:0002226 & Integer \\
 Illumination method & FBBI:00000268 & IlluminationMethods lookup (5 choices) \\
-Illumination wavelength & SNOMED-CT:246522008 & Integer \\
-Scanning operation mode & SNOMED-CT:246363001 & ScanningOperationMode lookup (3 choices) \\
-Tissue scan area & AFO:0003804 & Integer \\
 Number of focal planes & NCIT:C102516 & Integer \\
 Distance between focal planes & AFO:0000032 & Decimal \\
-Pyramid levels & AFO:0001619 & Integer \\
-Colour (ICC) profile & REPRODUCEME:PhotometricInterpretation & String \\
 Assay identifier & AFR:0001979 & Reference to Slide preparation assay \\
-Compression quality label & AFO:0002843 & String \\
 Series instance identifier & NCIT:C69219 & UniqueID \\
 Belongs to imaging study & NCIT:C164493 & Reference to Imaging study \\
 Images count & NCIT:C164540 & Integer \\
 Imaging modality & NCIT:C17369 & Modality lookup (6 choices) \\
-Series date & NCIT:C68616 & Date \\
+Series Quarter & NCIT:C68616 & String \\
 Body region & NCIT:C12680 & AnatomicFocus lookup (393 choices) \\
 Laterality & NCIT:C25185 & Laterality lookup (4 choices) \\
 Imaging device & NCIT:C19747 & ImagingDevice lookup (1 choices) \\
@@ -317,16 +273,10 @@ Pixel spacing & NCIT:C45786 & Decimal \\
 Image type & NCIT:C69268 & ImageType lookup (1 choices) \\
 File format & MS:1001459 & FileFormat lookup (5 choices) \\
 File size & NCIT:C171192 & Integer \\
-Image width & AFO:0002468 & Integer \\
-Image height & AFO:0002467 & Integer \\
-Image depth & NCIT:C69267 & Integer \\
-Number of channels & REPRODUCEME:SamplesPerPixel & Integer \\
-Channel resolution & REPRODUCEME:SignificantBits & Integer \\
-Compression method & NCIT:C64347 & String \\
 Annotations available & NCIT:C44272 & Boolean \\
 \hline
 \end{tabular}
-\caption[Module: Whole slide imaging (WSI)]{\label{table:table15} Module: Whole slide imaging (WSI). Modality-specific series metadata for high-resolution digital pathology whole slide images, capturing optical scanning modes, lens magnification, illumination parameters, and focal z-stacking. Ontology: NCIT:C165215. }
+\caption[Module: Whole slide imaging (WSI)]{\label{table:table14} Module: Whole slide imaging (WSI). Modality-specific series metadata for high-resolution digital pathology whole slide images, capturing optical scanning modes, lens magnification, illumination parameters, and focal z-stacking. Ontology: NCIT:C165215. }
 \end{table}
 
 \begin{table}[htb]
@@ -334,13 +284,7 @@ Annotations available & NCIT:C44272 & Boolean \\
 Name & Ontology & Values \\
 \hline
 CT identifier & NCIT:C69219 & UniqueID \\
-Tube voltage (kVp) & NCIT:C48432 & Integer \\
-X_Ray tube current (mA) & NCIT:C69233 & Integer \\
-Exposure time (ms) & NCIT:C69233 & Integer \\
-Spiral pitch factor & NCIT:C164623 & Decimal \\
-Filter type & REPRODUCEME:FilterType & String \\
 Convolution kernel & NCIT:C41832 & String \\
-Field of view & NCIT:C74298 & Decimal \\
 Slice thickness & NCIT:C106534 & Decimal \\
 Imaging injection & OBI:0000426 & String \\
 Z_axis spacing & NCIT:C156499 & Decimal \\
@@ -348,7 +292,7 @@ Series instance identifier & NCIT:C69219 & UniqueID \\
 Belongs to imaging study & NCIT:C164493 & Reference to Imaging study \\
 Images count & NCIT:C164540 & Integer \\
 Imaging modality & NCIT:C17369 & Modality lookup (6 choices) \\
-Series date & NCIT:C68616 & Date \\
+Series Quarter & NCIT:C68616 & String \\
 Body region & NCIT:C12680 & AnatomicFocus lookup (393 choices) \\
 Laterality & NCIT:C25185 & Laterality lookup (4 choices) \\
 Imaging device & NCIT:C19747 & ImagingDevice lookup (1 choices) \\
@@ -359,16 +303,10 @@ Pixel spacing & NCIT:C45786 & Decimal \\
 Image type & NCIT:C69268 & ImageType lookup (1 choices) \\
 File format & MS:1001459 & FileFormat lookup (5 choices) \\
 File size & NCIT:C171192 & Integer \\
-Image width & AFO:0002468 & Integer \\
-Image height & AFO:0002467 & Integer \\
-Image depth & NCIT:C69267 & Integer \\
-Number of channels & REPRODUCEME:SamplesPerPixel & Integer \\
-Channel resolution & REPRODUCEME:SignificantBits & Integer \\
-Compression method & NCIT:C64347 & String \\
 Annotations available & NCIT:C44272 & Boolean \\
 \hline
 \end{tabular}
-\caption[Module: Computed tomography (CT)]{\label{table:table16} Module: Computed tomography (CT). Modality-specific series metadata for computed tomography acquisitions, capturing X-ray tube exposure parameters, spiral pitch, reconstruction convolution kernels, and slice geometry. Ontology: NCIT:C17204. }
+\caption[Module: Computed tomography (CT)]{\label{table:table15} Module: Computed tomography (CT). Modality-specific series metadata for computed tomography acquisitions, capturing X-ray tube exposure parameters, spiral pitch, reconstruction convolution kernels, and slice geometry. Ontology: NCIT:C17204. }
 \end{table}
 
 \begin{table}[htb]
@@ -378,20 +316,12 @@ Name & Ontology & Values \\
 MR identifier & NCIT:C69219 & UniqueID \\
 Sequence name & NCIT:C164586 & String \\
 Magnetic field strength & NCIT:C156494 & Decimal \\
-Repetition time & NCIT:C82330 & Decimal \\
-Echo time & NCIT:C82331 & Decimal \\
-Imaging frequency & UO:0000105 & Decimal \\
-Flip angle & UO:0000122 & Integer \\
-Inversion time & NCIT:C116124 & Integer \\
-Receive coil name & RADLEX:RID10830 & String \\
-Field of view & NCIT:C74298 & Decimal \\
-Slice thickness & NCIT:C106534 & Decimal \\
 Imaging injection & OBI:0000426 & String \\
 Series instance identifier & NCIT:C69219 & UniqueID \\
 Belongs to imaging study & NCIT:C164493 & Reference to Imaging study \\
 Images count & NCIT:C164540 & Integer \\
 Imaging modality & NCIT:C17369 & Modality lookup (6 choices) \\
-Series date & NCIT:C68616 & Date \\
+Series Quarter & NCIT:C68616 & String \\
 Body region & NCIT:C12680 & AnatomicFocus lookup (393 choices) \\
 Laterality & NCIT:C25185 & Laterality lookup (4 choices) \\
 Imaging device & NCIT:C19747 & ImagingDevice lookup (1 choices) \\
@@ -402,16 +332,10 @@ Pixel spacing & NCIT:C45786 & Decimal \\
 Image type & NCIT:C69268 & ImageType lookup (1 choices) \\
 File format & MS:1001459 & FileFormat lookup (5 choices) \\
 File size & NCIT:C171192 & Integer \\
-Image width & AFO:0002468 & Integer \\
-Image height & AFO:0002467 & Integer \\
-Image depth & NCIT:C69267 & Integer \\
-Number of channels & REPRODUCEME:SamplesPerPixel & Integer \\
-Channel resolution & REPRODUCEME:SignificantBits & Integer \\
-Compression method & NCIT:C64347 & String \\
 Annotations available & NCIT:C44272 & Boolean \\
 \hline
 \end{tabular}
-\caption[Module: Magnetic resonance (MR)]{\label{table:table17} Module: Magnetic resonance (MR). Modality-specific series metadata for magnetic resonance imaging acquisitions, capturing static magnetic field strength, radiofrequency pulse sequence timing (TR/TE), flip angle, and receive coil configurations. Ontology: NCIT:C16809. }
+\caption[Module: Magnetic resonance (MR)]{\label{table:table16} Module: Magnetic resonance (MR). Modality-specific series metadata for magnetic resonance imaging acquisitions, capturing static magnetic field strength, radiofrequency pulse sequence timing (TR/TE), flip angle, and receive coil configurations. Ontology: NCIT:C16809. }
 \end{table}
 
 \begin{table}[htb]
@@ -420,14 +344,11 @@ Name & Ontology & Values \\
 \hline
 DX identifier & NCIT:C69219 & UniqueID \\
 Patient orientation & RADLEX:RID10461 & PatientOrientation lookup (36 choices) \\
-Tube voltage (kVp) & NCIT:C48432 & Integer \\
-Exposure time (ms) & NCIT:C69233 & Integer \\
-Exposure (mAs) & NCIT:C17941 & Integer \\
 Series instance identifier & NCIT:C69219 & UniqueID \\
 Belongs to imaging study & NCIT:C164493 & Reference to Imaging study \\
 Images count & NCIT:C164540 & Integer \\
 Imaging modality & NCIT:C17369 & Modality lookup (6 choices) \\
-Series date & NCIT:C68616 & Date \\
+Series Quarter & NCIT:C68616 & String \\
 Body region & NCIT:C12680 & AnatomicFocus lookup (393 choices) \\
 Laterality & NCIT:C25185 & Laterality lookup (4 choices) \\
 Imaging device & NCIT:C19747 & ImagingDevice lookup (1 choices) \\
@@ -438,16 +359,10 @@ Pixel spacing & NCIT:C45786 & Decimal \\
 Image type & NCIT:C69268 & ImageType lookup (1 choices) \\
 File format & MS:1001459 & FileFormat lookup (5 choices) \\
 File size & NCIT:C171192 & Integer \\
-Image width & AFO:0002468 & Integer \\
-Image height & AFO:0002467 & Integer \\
-Image depth & NCIT:C69267 & Integer \\
-Number of channels & REPRODUCEME:SamplesPerPixel & Integer \\
-Channel resolution & REPRODUCEME:SignificantBits & Integer \\
-Compression method & NCIT:C64347 & String \\
 Annotations available & NCIT:C44272 & Boolean \\
 \hline
 \end{tabular}
-\caption[Module: Digital radiography (DX)]{\label{table:table18} Module: Digital radiography (DX). Modality-specific series metadata for projection digital radiography acquisitions, capturing patient orientation, X-ray tube potential, and exposure settings. Ontology: NCIT:C18001. }
+\caption[Module: Digital radiography (DX)]{\label{table:table17} Module: Digital radiography (DX). Modality-specific series metadata for projection digital radiography acquisitions, capturing patient orientation, X-ray tube potential, and exposure settings. Ontology: NCIT:C18001. }
 \end{table}
 
 \begin{table}[htb]
@@ -455,11 +370,13 @@ Annotations available & NCIT:C44272 & Boolean \\
 Name & Ontology & Values \\
 \hline
 MG identifier & NCIT:C69219 & UniqueID \\
+View position & RADLEX:RID10461 & String \\
+Body part thickness & NCIT:C25704 & Decimal \\
 Series instance identifier & NCIT:C69219 & UniqueID \\
 Belongs to imaging study & NCIT:C164493 & Reference to Imaging study \\
 Images count & NCIT:C164540 & Integer \\
 Imaging modality & NCIT:C17369 & Modality lookup (6 choices) \\
-Series date & NCIT:C68616 & Date \\
+Series Quarter & NCIT:C68616 & String \\
 Body region & NCIT:C12680 & AnatomicFocus lookup (393 choices) \\
 Laterality & NCIT:C25185 & Laterality lookup (4 choices) \\
 Imaging device & NCIT:C19747 & ImagingDevice lookup (1 choices) \\
@@ -470,16 +387,10 @@ Pixel spacing & NCIT:C45786 & Decimal \\
 Image type & NCIT:C69268 & ImageType lookup (1 choices) \\
 File format & MS:1001459 & FileFormat lookup (5 choices) \\
 File size & NCIT:C171192 & Integer \\
-Image width & AFO:0002468 & Integer \\
-Image height & AFO:0002467 & Integer \\
-Image depth & NCIT:C69267 & Integer \\
-Number of channels & REPRODUCEME:SamplesPerPixel & Integer \\
-Channel resolution & REPRODUCEME:SignificantBits & Integer \\
-Compression method & NCIT:C64347 & String \\
 Annotations available & NCIT:C44272 & Boolean \\
 \hline
 \end{tabular}
-\caption[Module: Digital mammography (MG)]{\label{table:table19} Module: Digital mammography (MG). Modality-specific series metadata for digital mammography acquisitions, capturing dedicated breast examination projections and associated radiographic parameters. Ontology: NCIT:C18467. }
+\caption[Module: Digital mammography (MG)]{\label{table:table18} Module: Digital mammography (MG). Modality-specific series metadata for digital mammography acquisitions, capturing dedicated breast examination projections and associated radiographic parameters. Ontology: NCIT:C18467. }
 \end{table}
 
 \begin{table}[htb]
@@ -487,11 +398,12 @@ Annotations available & NCIT:C44272 & Boolean \\
 Name & Ontology & Values \\
 \hline
 US identifier & NCIT:C69219 & UniqueID \\
+Transducer type & RADLEX:RID11030 & String \\
 Series instance identifier & NCIT:C69219 & UniqueID \\
 Belongs to imaging study & NCIT:C164493 & Reference to Imaging study \\
 Images count & NCIT:C164540 & Integer \\
 Imaging modality & NCIT:C17369 & Modality lookup (6 choices) \\
-Series date & NCIT:C68616 & Date \\
+Series Quarter & NCIT:C68616 & String \\
 Body region & NCIT:C12680 & AnatomicFocus lookup (393 choices) \\
 Laterality & NCIT:C25185 & Laterality lookup (4 choices) \\
 Imaging device & NCIT:C19747 & ImagingDevice lookup (1 choices) \\
@@ -502,16 +414,10 @@ Pixel spacing & NCIT:C45786 & Decimal \\
 Image type & NCIT:C69268 & ImageType lookup (1 choices) \\
 File format & MS:1001459 & FileFormat lookup (5 choices) \\
 File size & NCIT:C171192 & Integer \\
-Image width & AFO:0002468 & Integer \\
-Image height & AFO:0002467 & Integer \\
-Image depth & NCIT:C69267 & Integer \\
-Number of channels & REPRODUCEME:SamplesPerPixel & Integer \\
-Channel resolution & REPRODUCEME:SignificantBits & Integer \\
-Compression method & NCIT:C64347 & String \\
 Annotations available & NCIT:C44272 & Boolean \\
 \hline
 \end{tabular}
-\caption[Module: Ultrasound Imaging (US)]{\label{table:table20} Module: Ultrasound Imaging (US). Modality-specific series metadata for diagnostic ultrasonography acquisitions, capturing acoustic imaging parameters, anatomical focus, and real-time scanning geometry. Ontology: NCIT:C19337. }
+\caption[Module: Ultrasound Imaging (US)]{\label{table:table19} Module: Ultrasound Imaging (US). Modality-specific series metadata for diagnostic ultrasonography acquisitions, capturing acoustic imaging parameters, anatomical focus, and real-time scanning geometry. Ontology: NCIT:C19337. }
 \end{table}
 
 \begin{table}[htb]
@@ -536,7 +442,7 @@ Sufficient quantity & HL7:QS \\
 Trace & HL7:TRC \\
 \hline
 \end{tabular}
-\caption[NullFlavors]{\label{table:table21} Overview of null flavors. Each lookup is supplemented with so-called 'null flavors' from HL7. These can be used to indicate precisely why a particular value could not be entered into the system, providing substantially more insight than simply leaving a field empty. }
+\caption[NullFlavors]{\label{table:table20} Overview of null flavors. Each lookup is supplemented with so-called 'null flavors' from HL7. These can be used to indicate precisely why a particular value could not be entered into the system, providing substantially more insight than simply leaving a field empty. }
 \end{table}
 
 \end{document}

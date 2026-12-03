@@ -1,5 +1,0 @@
-name	label	description	entity	dataType	idAttribute	labelAttribute	visible	nillable	refEntity
-ConsentFormIdentifier	Consent form identifier	A unique persistent identifier, DOI, or resolvable URL unambiguously identifying this specific consent template and leaflet pair. (DC:identifier)	LeafletAndConsentForm	string	TRUE	TRUE	TRUE	FALSE	
-ConsentFormTitle	Consent form title	The formal document title of the informed consent form template. (DC:title)	LeafletAndConsentForm	string	FALSE	FALSE	TRUE	TRUE	
-ConsentFormCreator	Consent form creator	The authoritative biobank institution, hospital, or governance board that authored and issued this consent form. (DC:creator)	LeafletAndConsentForm	mref	FALSE	FALSE	TRUE	TRUE	fair-genomes_LeafletAndConsentForm_ConsentFormCreator
-ConsentFormVersion	Consent form version	The formal version number, release tag, or revision identifier of this consent form template. (DC:hasVersion)	LeafletAndConsentForm	string	FALSE	FALSE	TRUE	TRUE	

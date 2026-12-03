@@ -1,6 +1,0 @@
-name	entity	label	dataType	idAttribute	nillable
-value	LeafletAndConsentForm_ConsentFormCreator	Value (English)	String	TRUE	FALSE
-description	LeafletAndConsentForm_ConsentFormCreator	Description (English)	Text	FALSE	TRUE
-codesystem	LeafletAndConsentForm_ConsentFormCreator	The code system (e.g. ontology) this term belongs to	String	FALSE	TRUE
-code	LeafletAndConsentForm_ConsentFormCreator	The code within the code system	String	FALSE	TRUE
-iri	LeafletAndConsentForm_ConsentFormCreator	The Internationalized Resource Identifier for this term	String	FALSE	TRUE

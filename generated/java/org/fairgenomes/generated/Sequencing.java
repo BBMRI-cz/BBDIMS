@@ -5,7 +5,7 @@ import java.util.List;
 public class Sequencing {
 	public String SequencingIdentifier;
 	public SamplePreparation BelongsToSamplePreparation;
-	public String SequencingDate;
+	public String SequencingQuarter;
 	public String SequencingPlatform;
 	public String SequencingInstrumentModel;
 	public String SequencingMethod;
@@ -14,5 +14,4 @@ public class Sequencing {
 	public int ObservedInsertSize;
 	public double PercentageQ30;
 	public double PercentageTr20;
-	public String OtherQualityMetrics;
 }

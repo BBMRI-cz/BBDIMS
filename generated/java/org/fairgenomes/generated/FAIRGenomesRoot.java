@@ -5,7 +5,6 @@ import java.util.Map;
 public class FairgenomesRoot {
 	public Map<String, Study> Study;
 	public Map<String, Personal> Personal;
-	public Map<String, LeafletAndConsentForm> LeafletAndConsentForm;
 	public Map<String, IndividualConsent> IndividualConsent;
 	public Map<String, Clinical> Clinical;
 	public Map<String, Material> Material;

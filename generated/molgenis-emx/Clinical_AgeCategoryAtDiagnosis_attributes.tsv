@@ -1,0 +1,6 @@
+name	entity	label	dataType	idAttribute	nillable
+value	Clinical_AgeCategoryAtDiagnosis	Value (English)	String	TRUE	FALSE
+description	Clinical_AgeCategoryAtDiagnosis	Description (English)	Text	FALSE	TRUE
+codesystem	Clinical_AgeCategoryAtDiagnosis	The code system (e.g. ontology) this term belongs to	String	FALSE	TRUE
+code	Clinical_AgeCategoryAtDiagnosis	The code within the code system	String	FALSE	TRUE
+iri	Clinical_AgeCategoryAtDiagnosis	The Internationalized Resource Identifier for this term	String	FALSE	TRUE

@@ -8,10 +8,6 @@ public class SlidePreparationAssay {
 	public Biospecimens BelongsToBiospecimen;
 	public ImagingStudy PrecedesTheStudy;
 	public String BiomarkerType;
-	public int SectionThickness;
-	public String BiomarkerSpatialLocalization;
 	public String PathogenType;
 	public String DyeName;
-	public String CounterLabeling;
-	public String AntibodyName;
 }

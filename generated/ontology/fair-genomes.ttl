@@ -108,33 +108,12 @@ fg:Personal_Gender_at_birth a owl:ObjectProperty;
   dc:description "The gender or biological sex assigned to the individual at birth, typically documented in medical records or official birth certificates.";
   rdfs:range obo:GSSO_009418 .
 
-fg:Personal_Country_of_residence a owl:ObjectProperty;
-  rdfs:label "Country of residence";
-  rdfs:domain fg:Personal;
-  rdfs:isDefinedBy obo:NCIT_C224826;
-  dc:description "The sovereign country where the individual primarily resides at the time of study enrolment or sample collection.";
-  rdfs:range obo:GENEPIO_0001830 .
-
-fg:Personal_Ancestry a owl:ObjectProperty;
-  rdfs:label "Ancestry";
-  rdfs:domain fg:Personal;
-  rdfs:isDefinedBy obo:NCIT_C176763;
-  dc:description "The genetic or geographic ancestral background of an individual, evaluated using ancestry-informative genomic markers or population categories.";
-  rdfs:range obo:HANCESTRO_0004 .
-
-fg:Personal_Country_of_birth a owl:ObjectProperty;
-  rdfs:label "Country of birth";
-  rdfs:domain fg:Personal;
-  rdfs:isDefinedBy obo:GENEPIO_0001094;
-  dc:description "The country in which the individual was born.";
-  rdfs:range obo:GENEPIO_0001830 .
-
-fg:Personal_Year_of_birth a owl:DatatypeProperty;
-  rdfs:label "Year of birth";
+fg:Personal_Birth_year_category a owl:DatatypeProperty;
+  rdfs:label "Birth year category";
   sio:SIO_000074 obo:NCIT_C159612;
   rdfs:domain fg:Personal;
   rdfs:isDefinedBy obo:NCIT_C83164;
-  dc:description "The year in which the individual person was born." .
+  dc:description "The year category in which the individual person was born." .
 
 fg:Personal_Status a owl:ObjectProperty;
   rdfs:label "Status";
@@ -142,13 +121,6 @@ fg:Personal_Status a owl:ObjectProperty;
   rdfs:isDefinedBy obo:NCIT_C166244;
   dc:description "The most recent vital or clinical follow-up status of the individual recorded by the biobank or registry (e.g. alive, deceased, lost to follow-up).";
   rdfs:range obo:NCIT_C19332 .
-
-fg:Personal_Age_at_death a owl:DatatypeProperty;
-  rdfs:label "Age at death";
-  sio:SIO_000074 obo:UO_0000036;
-  rdfs:domain fg:Personal;
-  rdfs:isDefinedBy obo:NCIT_C135383;
-  dc:description "In the event of participant decease, the calculated age of the individual at the time of death, measured in completed years." .
 
 fg:Personal_Primary_affiliated_institute a owl:ObjectProperty;
   rdfs:label "Primary affiliated institute";
@@ -163,41 +135,10 @@ fg:Personal_Participates_in_study a owl:ObjectProperty;
   rdfs:isDefinedBy obo:RO_0000056;
   dc:description "Reference to the study or studies in which this person participates." .
 
-fg:Leaflet_and_consent_form a owl:Class;
-  rdfs:isDefinedBy obo:NCIT_C16468;
-  rdfs:label "Leaflet and consent form";
-  dc:description "Specification and metadata of the informative leaflet and blank informed consent template version approved for a study or biobank collection." .
-
-fg:Leaflet_and_consent_form_Consent_form_identifier a owl:DatatypeProperty;
-  rdfs:label "Consent form identifier";
-  rdfs:domain fg:Leaflet_and_consent_form;
-  rdfs:isDefinedBy <http://purl.org/dc/terms/identifier>;
-  dc:description "A unique persistent identifier, DOI, or resolvable URL unambiguously identifying this specific consent template and leaflet pair." .
-
-fg:Leaflet_and_consent_form_Consent_form_title a owl:DatatypeProperty;
-  rdfs:label "Consent form title";
-  rdfs:domain fg:Leaflet_and_consent_form;
-  rdfs:isDefinedBy <http://purl.org/dc/terms/title>;
-  dc:description "The formal document title of the informed consent form template." .
-
-fg:Leaflet_and_consent_form_Consent_form_creator a owl:ObjectProperty;
-  rdfs:label "Consent form creator";
-  rdfs:domain fg:Leaflet_and_consent_form;
-  rdfs:isDefinedBy <http://purl.org/dc/terms/creator>;
-  dc:description "The authoritative biobank institution, hospital, or governance board that authored and issued this consent form.";
-  rdfs:range <http://semanticscience.org/resource/SIO_000688> .
-
-fg:Leaflet_and_consent_form_Consent_form_version a owl:DatatypeProperty;
-  rdfs:label "Consent form version";
-  rdfs:domain fg:Leaflet_and_consent_form;
-  rdfs:isDefinedBy <http://purl.org/dc/terms/hasVersion>;
-  dc:description "The formal version number, release tag, or revision identifier of this consent form template." .
-
 fg:Individual_consent a owl:Class;
   rdfs:isDefinedBy obo:NCIT_C16735;
   rdfs:label "Individual consent";
   dc:description "Record of a signed informed consent given by an individual or legal guardian, specifying data and sample use permissions, restrictions, and validity periods.";
-  obo:IAO_0021007 fg:Leaflet_and_consent_form;
   obo:IAO_0000136 fg:Study .
 
 fg:Individual_consent_Individual_consent_identifier a owl:DatatypeProperty;
@@ -212,43 +153,11 @@ fg:Individual_consent_Person_consenting a owl:ObjectProperty;
   rdfs:isDefinedBy <http://semanticscience.org/resource/SIO_000132>;
   dc:description "Reference to the person (i.e. subject) to whom this individual consent applies." .
 
-fg:Individual_consent_Consent_form_used a owl:ObjectProperty;
-  rdfs:label "Consent form used";
-  rdfs:domain fg:Individual_consent;
-  rdfs:isDefinedBy <http://purl.org/dc/terms/conformsTo>;
-  dc:description "Link to the specific approved template version in the Leaflet and consent form module used during signing." .
-
 fg:Individual_consent_Belongs_to_study a owl:ObjectProperty;
   rdfs:label "Belongs to study";
   rdfs:domain fg:Individual_consent;
   rdfs:isDefinedBy obo:IAO_0000136;
   dc:description "Reference to the study for which this individual consent permits data and sample use." .
-
-fg:Individual_consent_Collected_by a owl:ObjectProperty;
-  rdfs:label "Collected by";
-  rdfs:domain fg:Individual_consent;
-  rdfs:isDefinedBy obo:NCIT_C45262;
-  dc:description "The healthcare facility, clinical ward, or biobank site where the informed consent was administered and obtained.";
-  rdfs:range <http://semanticscience.org/resource/SIO_000688> .
-
-fg:Individual_consent_Signing_date a owl:DatatypeProperty;
-  rdfs:label "Signing date";
-  rdfs:domain fg:Individual_consent;
-  rdfs:isDefinedBy obo:ICO_0000036;
-  dc:description "A date specification that designates when this individual consent form was signed." .
-
-fg:Individual_consent_Valid_until a owl:DatatypeProperty;
-  rdfs:label "Valid until";
-  rdfs:domain fg:Individual_consent;
-  rdfs:isDefinedBy <http://purl.org/dc/terms/valid>;
-  dc:description "The expiry date or termination date of the consent, such as upon participant withdrawal or completion of a time-limited study protocol." .
-
-fg:Individual_consent_Represented_by a owl:ObjectProperty;
-  rdfs:label "Represented by";
-  rdfs:domain fg:Individual_consent;
-  rdfs:isDefinedBy obo:NCIT_C142600;
-  dc:description "An individual who is authorized under applicable State or local law to consent on behalf of a child or incapable person to general medical care including participation in clinical research.";
-  rdfs:range obo:BFO_0000023 .
 
 fg:Individual_consent_Data_use_permissions a owl:ObjectProperty;
   rdfs:label "Data use permissions";
@@ -263,13 +172,6 @@ fg:Individual_consent_Data_use_modifiers a owl:ObjectProperty;
   rdfs:isDefinedBy obo:DUO_0000017;
   dc:description "Data use modifiers indicate additional conditions for use. For instance, a dataset is restricted to investigations into specific diseases or performed at specific geographical locations.";
   rdfs:range obo:DUO_0000017 .
-
-fg:Individual_consent_Allow_recontacting a owl:ObjectProperty;
-  rdfs:label "Allow recontacting";
-  rdfs:domain fg:Individual_consent;
-  rdfs:isDefinedBy obo:NCIT_C25737;
-  dc:description "Indication of whether the participant has consented to be re-contacted by the biobank or clinical team for study updates, further sample donations, or actionable secondary health findings.";
-  rdfs:range obo:NCIT_C176244 .
 
 fg:Clinical a owl:Class;
   rdfs:isDefinedBy obo:NCIT_C25398;
@@ -296,33 +198,25 @@ fg:Clinical_Diagnosis a owl:ObjectProperty;
   dc:description "Main clinical diagnosis coded using ICD-10, ORPHA, or SNOMED CT.";
   rdfs:range <http://edamontology.org/data_3667> .
 
-fg:Clinical_Age_at_diagnosis a owl:DatatypeProperty;
-  rdfs:label "Age at diagnosis";
-  sio:SIO_000074 obo:UO_0000036;
+fg:Clinical_Age_category_at_diagnosis a owl:ObjectProperty;
+  rdfs:label "Age category at diagnosis";
   rdfs:domain fg:Clinical;
   rdfs:isDefinedBy <http://purl.bioontology.org/ontology/SNOMEDCT/423493009>;
-  dc:description "Age of the patient in years at the time of disease diagnosis." .
+  dc:description "Categorised age of the patient (in 10-year intervals) at the time of disease diagnosis.";
+  rdfs:range <http://purl.bioontology.org/ontology/SNOMEDCT/423493009> .
 
-fg:Clinical_Clinical_timepoint a owl:ObjectProperty;
-  rdfs:label "Clinical timepoint";
+fg:Clinical_Diagnosis_Quarter a owl:DatatypeProperty;
+  rdfs:label "Diagnosis Quarter";
   rdfs:domain fg:Clinical;
-  rdfs:isDefinedBy obo:NCIT_C68568;
-  dc:description "Relative timepoint or clinical phase of this encounter relative to diagnosis or baseline (e.g. Baseline, Post-treatment, Relapse, Day 0, Month 3).";
-  rdfs:range obo:NCIT_C25213 .
+  rdfs:isDefinedBy obo:NCIT_C164339;
+  dc:description "Aggregated date of diagnosis expressed as a calendar year and quarter (e.g. 2024-Q1)." .
 
 fg:Clinical_Disease_stage a owl:ObjectProperty;
   rdfs:label "Disease stage";
   rdfs:domain fg:Clinical;
   rdfs:isDefinedBy obo:OBI_0000278;
-  dc:description "Broad categorisation of disease progression at the time of data or sample collection (e.g. Stage I-IV, Early/Advanced, Primary/Metastatic).";
+  dc:description "Broad categorisation of disease progression at the time of data or sample collection.";
   rdfs:range obo:NCIT_C16899 .
-
-fg:Clinical_Molecular_diagnosis_gene a owl:ObjectProperty;
-  rdfs:label "Molecular diagnosis gene";
-  rdfs:domain fg:Clinical;
-  rdfs:isDefinedBy obo:NCIT_C20826;
-  dc:description "Causal gene(s) bearing a confirmed pathogenic or clinically significant variant associated with the patient's diagnosis or response to treatment (e.g. BRCA1, EGFR, KRAS). Do not list all tested panel genes here.";
-  rdfs:range obo:NCIT_C16612 .
 
 fg:Clinical_Treatment_category a owl:ObjectProperty;
   rdfs:label "Treatment category";
@@ -363,11 +257,11 @@ fg:Material_Belongs_to_diagnosis a owl:ObjectProperty;
   rdfs:isDefinedBy <http://semanticscience.org/resource/SIO_000068>;
   dc:description "Reference to a diagnosis c.q. clinical examination of which this material may be a part of. There can be multiple diagnoses when a non-tumor material is reused as reference." .
 
-fg:Material_Sampling_date a owl:DatatypeProperty;
-  rdfs:label "Sampling date";
+fg:Material_Diagnosis_Quarter a owl:DatatypeProperty;
+  rdfs:label "Diagnosis Quarter";
   rdfs:domain fg:Material;
   rdfs:isDefinedBy obo:NCIT_C164024;
-  dc:description "The date that a sample was collected or obtained." .
+  dc:description "Aggregated sampling date expressed as a calendar year and quarter (e.g. 2024-Q1)." .
 
 fg:Material_Material_type a owl:ObjectProperty;
   rdfs:label "Material type";
@@ -414,12 +308,6 @@ fg:Biospecimens_Biospecimen_Form a owl:ObjectProperty;
   rdfs:isDefinedBy obo:NCIT_C70713;
   dc:description "The specific physical form, fraction, or analyte derived from the parent material (e.g., extracted genomic DNA, total RNA, serum, cell lysate, or FFPE section) prepared for downstream analysis or sequencing.";
   rdfs:range obo:NCIT_C173496 .
-
-fg:Biospecimens_Percentage_tumor_cells a owl:DatatypeProperty;
-  rdfs:label "Percentage tumor cells";
-  rdfs:domain fg:Biospecimens;
-  rdfs:isDefinedBy obo:NCIT_C123556;
-  dc:description "The percentage of tumor cells compared to total cells present in this material." .
 
 fg:Biospecimens_Quantity a owl:DatatypeProperty;
   rdfs:label "Quantity";
@@ -487,11 +375,11 @@ fg:Imaging_study_Belongs_to_diagnosis a owl:ObjectProperty;
   rdfs:isDefinedBy <http://semanticscience.org/resource/SIO_000068>;
   dc:description "Reference to the specific clinical examination, diagnosis, or disease timepoint during which this imaging study was indicated or evaluated." .
 
-fg:Imaging_study_Study_date a owl:DatatypeProperty;
-  rdfs:label "Study date";
+fg:Imaging_study_Study_Quarter a owl:DatatypeProperty;
+  rdfs:label "Study Quarter";
   rdfs:domain fg:Imaging_study;
   rdfs:isDefinedBy obo:NCIT_C69208;
-  dc:description "The date on which a study began." .
+  dc:description "Aggregated date on which study began expressed as a calendar year and quarter (e.g. 2024-Q1)." .
 
 fg:Imaging_study_Imaging_procedure a owl:ObjectProperty;
   rdfs:label "Imaging procedure";
@@ -565,19 +453,6 @@ fg:Slide_preparation_assay_Biomarker_type a owl:ObjectProperty;
   dc:description "A classification of the type of biomolecule or biological component that the assay targets, labels, or detects. It characterizes whether the biomarker is, for example, a protein, nucleic acid, carbohydrate, lipid, or inorganic substance.";
   rdfs:range obo:OPMI_0000452 .
 
-fg:Slide_preparation_assay_Section_thickness a owl:DatatypeProperty;
-  rdfs:label "Section thickness";
-  rdfs:domain fg:Slide_preparation_assay;
-  rdfs:isDefinedBy obo:NCIT_C176286;
-  dc:description "A measurement of the thickness of a sectioned slice (of tissue or mineral or other substance), expressed in micrometers (µm)." .
-
-fg:Slide_preparation_assay_Biomarker_spatial_localization a owl:ObjectProperty;
-  rdfs:label "Biomarker spatial localization";
-  rdfs:domain fg:Slide_preparation_assay;
-  rdfs:isDefinedBy obo:GO_0051641;
-  dc:description "The subcellular or structural location within a tissue or cell where the biomarker is expressed or detected.";
-  rdfs:range obo:GO_0110165 .
-
 fg:Slide_preparation_assay_Pathogen_type a owl:ObjectProperty;
   rdfs:label "Pathogen type";
   rdfs:domain fg:Slide_preparation_assay;
@@ -591,20 +466,6 @@ fg:Slide_preparation_assay_Dye_name a owl:ObjectProperty;
   rdfs:isDefinedBy <http://snomed.info/id/703857004>;
   dc:description "The neutral or synthetic colored substance used for staining specific tissues or cellular components.";
   rdfs:range <http://snomed.info/id/703857004> .
-
-fg:Slide_preparation_assay_Counter_labeling a owl:ObjectProperty;
-  rdfs:label "Counter labeling";
-  rdfs:domain fg:Slide_preparation_assay;
-  rdfs:isDefinedBy <http://snomed.info/id/703857004>;
-  dc:description "The counter-labeling technique used to highlight specific cellular or tissue structures, serving as a complementary method to the primary labeling for analysis";
-  rdfs:range <http://snomed.info/id/703857004> .
-
-fg:Slide_preparation_assay_Antibody_name a owl:ObjectProperty;
-  rdfs:label "Antibody name";
-  rdfs:domain fg:Slide_preparation_assay;
-  rdfs:isDefinedBy obo:XCO_0000194;
-  dc:description "The vendor-stated name of an antibody used to detect and visualize the presence of an antigen.";
-  rdfs:range obo:XCO_0000194 .
 
 fg:Sample_preparation a owl:Class;
   rdfs:isDefinedBy obo:OBI_0001902;
@@ -701,11 +562,11 @@ fg:Sequencing_Belongs_to_sample_preparation a owl:ObjectProperty;
   rdfs:isDefinedBy obo:NCIT_C25683;
   dc:description "Reference to the prepared sample, i.e. the source that was sequenced." .
 
-fg:Sequencing_Sequencing_date a owl:DatatypeProperty;
-  rdfs:label "Sequencing date";
+fg:Sequencing_Sequencing_Quarter a owl:DatatypeProperty;
+  rdfs:label "Sequencing Quarter";
   rdfs:domain fg:Sequencing;
   rdfs:isDefinedBy obo:GENEPIO_0000069;
-  dc:description "Date on which this sequencing assay was performed." .
+  dc:description "Aggregated date on which this sequencing assay was performed expressed as a calendar year and quarter (e.g. 2024-Q1)." .
 
 fg:Sequencing_Sequencing_platform a owl:ObjectProperty;
   rdfs:label "Sequencing platform";
@@ -757,12 +618,6 @@ fg:Sequencing_Percentage_TR20 a owl:DatatypeProperty;
   rdfs:domain fg:Sequencing;
   rdfs:isDefinedBy <https://w3id.org/fair-genomes/resource/FG_0000003>;
   dc:description "Percentage of the target sequence on which 20 or more unique reads were successfully mapped." .
-
-fg:Sequencing_Other_quality_metrics a owl:DatatypeProperty;
-  rdfs:label "Other quality metrics";
-  rdfs:domain fg:Sequencing;
-  rdfs:isDefinedBy <http://edamontology.org/data_3914>;
-  dc:description "Other NGS quality control metrics, including but not limited to (i) sequencer metrics such as yield, error rate, density (K/mm2), cluster PF (%) and phas/prephas (%), (ii) alignment metrics such as QM insert size, GC content, QM duplicated reads (%), QM error rate, uniformity/evenness of coverage and maternal cell contamination, and (iii) variant call metrics such as number of SNVs/CNVs/SVs called, number of missense/nonsense variants, common variants (%), unique variants (%), gender match and trio inheritance check." .
 
 fg:Analysis a owl:Class;
   rdfs:isDefinedBy <http://edamontology.org/operation_2945>;
@@ -842,11 +697,11 @@ fg:Imaging_series_Imaging_modality a owl:ObjectProperty;
   dc:description "Any technology or method that aids in the visualization of any biological process, cell, tissue or organ for use in screening, diagnosis, surgical procedures or therapy.";
   rdfs:range <http://purl.bioontology.org/ontology/SNOMEDCT/360037004> .
 
-fg:Imaging_series_Series_date a owl:DatatypeProperty;
-  rdfs:label "Series date";
+fg:Imaging_series_Series_Quarter a owl:DatatypeProperty;
+  rdfs:label "Series Quarter";
   rdfs:domain fg:Imaging_series;
   rdfs:isDefinedBy obo:NCIT_C68616;
-  dc:description "The date on which a series began." .
+  dc:description "Aggregated date on which a series began expressed as a calendar year and quarter (e.g. 2024-Q1)." .
 
 fg:Imaging_series_Body_region a owl:ObjectProperty;
   rdfs:label "Body region";
@@ -916,42 +771,6 @@ fg:Imaging_series_File_size a owl:DatatypeProperty;
   rdfs:isDefinedBy obo:NCIT_C171192;
   dc:description "The size of the file in MB." .
 
-fg:Imaging_series_Image_width a owl:DatatypeProperty;
-  rdfs:label "Image width";
-  rdfs:domain fg:Imaging_series;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0002468>;
-  dc:description "Number of pixels in one row of the image, corresponding to the DICOM attribute Columns (0028,0011)." .
-
-fg:Imaging_series_Image_height a owl:DatatypeProperty;
-  rdfs:label "Image height";
-  rdfs:domain fg:Imaging_series;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0002467>;
-  dc:description "Number of pixels in one column of the image, corresponding to the DICOM attribute Rows (0028,0010)." .
-
-fg:Imaging_series_Image_depth a owl:DatatypeProperty;
-  rdfs:label "Image depth";
-  rdfs:domain fg:Imaging_series;
-  rdfs:isDefinedBy obo:NCIT_C69267;
-  dc:description "The number of distinct image planes captured during acquisition. For WSI, this represents the number of focal planes (Z-stack levels). For CT, MRI, and PET, it corresponds to the number of cross-sectional slices or frames. For DX and MG, this value is typically 1 (a single 2D projection)." .
-
-fg:Imaging_series_Number_of_channels a owl:DatatypeProperty;
-  rdfs:label "Number of channels";
-  rdfs:domain fg:Imaging_series;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#SamplesPerPixel>;
-  dc:description "The number of distinct data channels stored in each pixel of the image. Channels may represent color components (e.g., RGB), grayscale intensity, or modality-specific signal dimensions." .
-
-fg:Imaging_series_Channel_resolution a owl:DatatypeProperty;
-  rdfs:label "Channel resolution";
-  rdfs:domain fg:Imaging_series;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#SignificantBits>;
-  dc:description "The number of bits used to represent the stored value of each pixel channel. In DICOM, this corresponds to tag (0028,0101)." .
-
-fg:Imaging_series_Compression_method a owl:DatatypeProperty;
-  rdfs:label "Compression method";
-  rdfs:domain fg:Imaging_series;
-  rdfs:isDefinedBy obo:NCIT_C64347;
-  dc:description "Indicates whether the image was lossy-compressed and which method was used, based on DICOM tags (0028,2110) and (0028,2114)." .
-
 fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   rdfs:label "Annotations available";
   rdfs:domain fg:Imaging_series;
@@ -970,13 +789,6 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   rdfs:isDefinedBy obo:NCIT_C69219;
   dc:description "A unique identifier for WSI series of images." .
 
-<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Z_stacking> a owl:ObjectProperty;
-  rdfs:label "Z_stacking";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
-  rdfs:isDefinedBy obo:NCIT_C182016;
-  dc:description "A digital image processing method which combines multiple images taken at different focal distances to create a composite image with a greater depth of field than is possible for a single image.";
-  rdfs:range obo:NCIT_C182016 .
-
 <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Objective_lens_magnification>
   a owl:DatatypeProperty;
   rdfs:label "Objective lens magnification";
@@ -992,28 +804,6 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   dc:description "The method of optical illumination used to illuminate the specimen during scanning (e.g., brightfield, darkfield, fluorescence, phase contrast).";
   rdfs:range obo:FBbi_00000268 .
 
-<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Illumination_wavelength>
-  a owl:DatatypeProperty;
-  rdfs:label "Illumination wavelength";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
-  rdfs:isDefinedBy <http://snomed.info/id/246522008>;
-  dc:description "Nominal wavelength of the illuminator expressed in nanometres (nm)." .
-
-<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Scanning_operation_mode>
-  a owl:ObjectProperty;
-  rdfs:label "Scanning operation mode";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
-  rdfs:isDefinedBy <http://snomed.info/id/246363001>;
-  dc:description "The scanning procedure used to digitize a glass slide. This attribute does not describe the capabilities of the scanner used for digitization.";
-  rdfs:range <http://snomed.info/id/246363001> .
-
-<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Tissue_scan_area>
-  a owl:DatatypeProperty;
-  rdfs:label "Tissue scan area";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/process#AFP_0003804>;
-  dc:description "The area of the tissue region that was scanned, expressed in square millimetres (mm²)." .
-
 <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Number_of_focal_planes>
   a owl:DatatypeProperty;
   rdfs:label "Number of focal planes";
@@ -1028,33 +818,12 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/quality#AFQ_0000032>;
   dc:description "Distance between acquisition focal planes given in micrometers (µm)." .
 
-<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Pyramid_levels>
-  a owl:DatatypeProperty;
-  rdfs:label "Pyramid levels";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0001619>;
-  dc:description "The number of specific resolution levels of an image pyramid." .
-
-<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Colour_(ICC)_profile>
-  a owl:DatatypeProperty;
-  rdfs:label "Colour (ICC) profile";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#PhotometricInterpretation>;
-  dc:description "A standardised colour profile defined by the International Color Consortium (ICC) that specifies how colours in an image should be interpreted to ensure consistent colour rendering across devices (e.g. sRGB or Gray Gamma 1.8/2.2, GSDF)." .
-
 <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Assay_identifier>
   a owl:ObjectProperty;
   rdfs:label "Assay identifier";
   rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
   rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0001979>;
   dc:description "An assay identifier is an identifier that identifies some assay (analysis)." .
-
-<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Compression_quality_label>
-  a owl:DatatypeProperty;
-  rdfs:label "Compression quality label";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/process#AFP_0002843>;
-  dc:description "A vendor-specific indicator describing the applied level or strength of lossy compression (e.g., quality level or percentage), not defined in DICOM but used in some WSI formats to express perceived compression quality." .
 
 <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Series_instance_identifier>
   a owl:DatatypeProperty;
@@ -1085,11 +854,12 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   dc:description "Any technology or method that aids in the visualization of any biological process, cell, tissue or organ for use in screening, diagnosis, surgical procedures or therapy.";
   rdfs:range <http://purl.bioontology.org/ontology/SNOMEDCT/360037004> .
 
-<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Series_date> a owl:DatatypeProperty;
-  rdfs:label "Series date";
+<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Series_Quarter>
+  a owl:DatatypeProperty;
+  rdfs:label "Series Quarter";
   rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
   rdfs:isDefinedBy obo:NCIT_C68616;
-  dc:description "The date on which a series began." .
+  dc:description "Aggregated date on which a series began expressed as a calendar year and quarter (e.g. 2024-Q1)." .
 
 <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Body_region> a owl:ObjectProperty;
   rdfs:label "Body region";
@@ -1163,46 +933,6 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   rdfs:isDefinedBy obo:NCIT_C171192;
   dc:description "The size of the file in MB." .
 
-<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Image_width> a owl:DatatypeProperty;
-  rdfs:label "Image width";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0002468>;
-  dc:description "Number of pixels in one row of the image, corresponding to the DICOM attribute Columns (0028,0011)." .
-
-<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Image_height> a
-    owl:DatatypeProperty;
-  rdfs:label "Image height";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0002467>;
-  dc:description "Number of pixels in one column of the image, corresponding to the DICOM attribute Rows (0028,0010)." .
-
-<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Image_depth> a owl:DatatypeProperty;
-  rdfs:label "Image depth";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
-  rdfs:isDefinedBy obo:NCIT_C69267;
-  dc:description "The number of distinct image planes captured during acquisition. For WSI, this represents the number of focal planes (Z-stack levels). For CT, MRI, and PET, it corresponds to the number of cross-sectional slices or frames. For DX and MG, this value is typically 1 (a single 2D projection)." .
-
-<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Number_of_channels>
-  a owl:DatatypeProperty;
-  rdfs:label "Number of channels";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#SamplesPerPixel>;
-  dc:description "The number of distinct data channels stored in each pixel of the image. Channels may represent color components (e.g., RGB), grayscale intensity, or modality-specific signal dimensions." .
-
-<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Channel_resolution>
-  a owl:DatatypeProperty;
-  rdfs:label "Channel resolution";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#SignificantBits>;
-  dc:description "The number of bits used to represent the stored value of each pixel channel. In DICOM, this corresponds to tag (0028,0101)." .
-
-<https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Compression_method>
-  a owl:DatatypeProperty;
-  rdfs:label "Compression method";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)>;
-  rdfs:isDefinedBy obo:NCIT_C64347;
-  dc:description "Indicates whether the image was lossy-compressed and which method was used, based on DICOM tags (0028,2110) and (0028,2114)." .
-
 <https://w3id.org/fair-genomes/ontology/Whole_slide_imaging_(WSI)_Annotations_available>
   a owl:DatatypeProperty;
   rdfs:label "Annotations available";
@@ -1222,53 +952,12 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   rdfs:isDefinedBy obo:NCIT_C69219;
   dc:description "A unique identifier for CT series of images." .
 
-<https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Tube_voltage_(kVp)>
-  a owl:DatatypeProperty;
-  rdfs:label "Tube voltage (kVp)";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)>;
-  rdfs:isDefinedBy obo:NCIT_C48432;
-  dc:description "The peak accelerating voltage applied in an X-ray tube between the cathode and anode, corresponding to DICOM tag (0018,0060)." .
-
-<https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_X_Ray_tube_current_(mA)>
-  a owl:DatatypeProperty;
-  rdfs:label "X_Ray tube current (mA)";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)>;
-  rdfs:isDefinedBy obo:NCIT_C69233;
-  dc:description "The value of the electrical current applied to an X-ray tube (DICOM tag (0018,1151))." .
-
-<https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Exposure_time_(ms)>
-  a owl:DatatypeProperty;
-  rdfs:label "Exposure time (ms)";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)>;
-  rdfs:isDefinedBy obo:NCIT_C69233;
-  dc:description "The cumulative time a subject was exposed to X-rays during image acquisition. Corresponds to DICOM tag (0018,1150)." .
-
-<https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Spiral_pitch_factor>
-  a owl:DatatypeProperty;
-  rdfs:label "Spiral pitch factor";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)>;
-  rdfs:isDefinedBy obo:NCIT_C164623;
-  dc:description "Ratio of the distance that the table moves during a complete revolution of the source around the gantry orbit, to the width of the total collimation over the area of active x-ray detection (DICOM tag (0018,9311))." .
-
-<https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Filter_type> a owl:DatatypeProperty;
-  rdfs:label "Filter type";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)>;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#FilterType>;
-  dc:description "Specifies the type of X-ray beam–shaping filter used during image acquisition (e.g., body, head, bowtie, wedge). Corresponds to DICOM tag (0018,1160)." .
-
 <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Convolution_kernel>
   a owl:DatatypeProperty;
   rdfs:label "Convolution kernel";
   rdfs:domain <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)>;
   rdfs:isDefinedBy obo:NCIT_C41832;
   dc:description "An algorithm used to reconstruct imaging data. Convolution kernels can be used to filter images to smooth them and reduce noise or to enhance edges or other image features. Corresponds to DICOM tag (0018,1210)." .
-
-<https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Field_of_view> a
-    owl:DatatypeProperty;
-  rdfs:label "Field of view";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)>;
-  rdfs:isDefinedBy obo:NCIT_C74298;
-  dc:description "The physical size of the anatomical region covered in the reconstructed image, expressed in millimetres. Corresponds to DICOM tag (0018,9317)." .
 
 <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Slice_thickness>
   a owl:DatatypeProperty;
@@ -1319,11 +1008,12 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   dc:description "Any technology or method that aids in the visualization of any biological process, cell, tissue or organ for use in screening, diagnosis, surgical procedures or therapy.";
   rdfs:range <http://purl.bioontology.org/ontology/SNOMEDCT/360037004> .
 
-<https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Series_date> a owl:DatatypeProperty;
-  rdfs:label "Series date";
+<https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Series_Quarter> a
+    owl:DatatypeProperty;
+  rdfs:label "Series Quarter";
   rdfs:domain <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)>;
   rdfs:isDefinedBy obo:NCIT_C68616;
-  dc:description "The date on which a series began." .
+  dc:description "Aggregated date on which a series began expressed as a calendar year and quarter (e.g. 2024-Q1)." .
 
 <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Body_region> a owl:ObjectProperty;
   rdfs:label "Body region";
@@ -1397,45 +1087,6 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   rdfs:isDefinedBy obo:NCIT_C171192;
   dc:description "The size of the file in MB." .
 
-<https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Image_width> a owl:DatatypeProperty;
-  rdfs:label "Image width";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0002468>;
-  dc:description "Number of pixels in one row of the image, corresponding to the DICOM attribute Columns (0028,0011)." .
-
-<https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Image_height> a owl:DatatypeProperty;
-  rdfs:label "Image height";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0002467>;
-  dc:description "Number of pixels in one column of the image, corresponding to the DICOM attribute Rows (0028,0010)." .
-
-<https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Image_depth> a owl:DatatypeProperty;
-  rdfs:label "Image depth";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)>;
-  rdfs:isDefinedBy obo:NCIT_C69267;
-  dc:description "The number of distinct image planes captured during acquisition. For WSI, this represents the number of focal planes (Z-stack levels). For CT, MRI, and PET, it corresponds to the number of cross-sectional slices or frames. For DX and MG, this value is typically 1 (a single 2D projection)." .
-
-<https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Number_of_channels>
-  a owl:DatatypeProperty;
-  rdfs:label "Number of channels";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)>;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#SamplesPerPixel>;
-  dc:description "The number of distinct data channels stored in each pixel of the image. Channels may represent color components (e.g., RGB), grayscale intensity, or modality-specific signal dimensions." .
-
-<https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Channel_resolution>
-  a owl:DatatypeProperty;
-  rdfs:label "Channel resolution";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)>;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#SignificantBits>;
-  dc:description "The number of bits used to represent the stored value of each pixel channel. In DICOM, this corresponds to tag (0028,0101)." .
-
-<https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Compression_method>
-  a owl:DatatypeProperty;
-  rdfs:label "Compression method";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)>;
-  rdfs:isDefinedBy obo:NCIT_C64347;
-  dc:description "Indicates whether the image was lossy-compressed and which method was used, based on DICOM tags (0028,2110) and (0028,2114)." .
-
 <https://w3id.org/fair-genomes/ontology/Computed_tomography_(CT)_Annotations_available>
   a owl:DatatypeProperty;
   rdfs:label "Annotations available";
@@ -1466,59 +1117,6 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
   rdfs:isDefinedBy obo:NCIT_C156494;
   dc:description "A measurement of the strength of the static magnetic field (B₀) generated by an MRI system, expressed in units of Tesla (T). Corresponds to DICOM tag (0018,0087)." .
-
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Repetition_time> a
-    owl:DatatypeProperty;
-  rdfs:label "Repetition time";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
-  rdfs:isDefinedBy obo:NCIT_C82330;
-  dc:description "The amount of time in milliseconds (ms) between successive pulse sequences applied to the same slice. Corresponds to DICOM tag (0018,0080)." .
-
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Echo_time> a owl:DatatypeProperty;
-  rdfs:label "Echo time";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
-  rdfs:isDefinedBy obo:NCIT_C82331;
-  dc:description "The time in milliseconds between the application of the excitation pulse and the recording of the peak echo signal. Corresponds to DICOM tag (0018,0081)." .
-
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Imaging_frequency>
-  a owl:DatatypeProperty;
-  rdfs:label "Imaging frequency";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
-  rdfs:isDefinedBy obo:UO_0000105;
-  dc:description "The Larmor resonance frequency used during MR data acquisition, determined by the strength of the static magnetic field (B₀) and expressed in megahertz (MHz). Corresponds to DICOM tag (0018,0084)." .
-
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Flip_angle> a owl:DatatypeProperty;
-  rdfs:label "Flip angle";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
-  rdfs:isDefinedBy obo:UO_0000122;
-  dc:description "In magnetic resonance imaging, the angle by which the net magnetization vector is rotated away from the main magnetic field (B₀) by an applied radiofrequency pulse. It is expressed in degrees (°). Corresponds to DICOM tag (0018,1314)." .
-
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Inversion_time> a
-    owl:DatatypeProperty;
-  rdfs:label "Inversion time";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
-  rdfs:isDefinedBy obo:NCIT_C116124;
-  dc:description "The time between the inversion and excitation pulses in an inversion recovery pulse sequence, expressed in milliseconds (ms). Corresponds to DICOM tag (0018,0082)." .
-
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Receive_coil_name>
-  a owl:DatatypeProperty;
-  rdfs:label "Receive coil name";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
-  rdfs:isDefinedBy <http://www.radlex.org/RID/RID10830>;
-  dc:description "The designated name of the radiofrequency (RF) receive coil used during MR acquisition, identifying the specific hardware component that detects the MR signal. Corresponds to DICOM tag (0018,1250)." .
-
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Field_of_view> a owl:DatatypeProperty;
-  rdfs:label "Field of view";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
-  rdfs:isDefinedBy obo:NCIT_C74298;
-  dc:description "The physical size of the anatomical region covered in the reconstructed image, expressed in millimetres." .
-
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Slice_thickness> a
-    owl:DatatypeProperty;
-  rdfs:label "Slice thickness";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
-  rdfs:isDefinedBy obo:NCIT_C106534;
-  dc:description "The dimension between two surfaces of an imaging plane, specified in millimetres (mm). Corresponds to DICOM tag (0018,0050)." .
 
 <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Imaging_injection>
   a owl:DatatypeProperty;
@@ -1555,11 +1153,12 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   dc:description "Any technology or method that aids in the visualization of any biological process, cell, tissue or organ for use in screening, diagnosis, surgical procedures or therapy.";
   rdfs:range <http://purl.bioontology.org/ontology/SNOMEDCT/360037004> .
 
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Series_date> a owl:DatatypeProperty;
-  rdfs:label "Series date";
+<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Series_Quarter> a
+    owl:DatatypeProperty;
+  rdfs:label "Series Quarter";
   rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
   rdfs:isDefinedBy obo:NCIT_C68616;
-  dc:description "The date on which a series began." .
+  dc:description "Aggregated date on which a series began expressed as a calendar year and quarter (e.g. 2024-Q1)." .
 
 <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Body_region> a owl:ObjectProperty;
   rdfs:label "Body region";
@@ -1632,45 +1231,6 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   rdfs:isDefinedBy obo:NCIT_C171192;
   dc:description "The size of the file in MB." .
 
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Image_width> a owl:DatatypeProperty;
-  rdfs:label "Image width";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0002468>;
-  dc:description "Number of pixels in one row of the image, corresponding to the DICOM attribute Columns (0028,0011)." .
-
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Image_height> a owl:DatatypeProperty;
-  rdfs:label "Image height";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0002467>;
-  dc:description "Number of pixels in one column of the image, corresponding to the DICOM attribute Rows (0028,0010)." .
-
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Image_depth> a owl:DatatypeProperty;
-  rdfs:label "Image depth";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
-  rdfs:isDefinedBy obo:NCIT_C69267;
-  dc:description "The number of distinct image planes captured during acquisition. For WSI, this represents the number of focal planes (Z-stack levels). For CT, MRI, and PET, it corresponds to the number of cross-sectional slices or frames. For DX and MG, this value is typically 1 (a single 2D projection)." .
-
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Number_of_channels>
-  a owl:DatatypeProperty;
-  rdfs:label "Number of channels";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#SamplesPerPixel>;
-  dc:description "The number of distinct data channels stored in each pixel of the image. Channels may represent color components (e.g., RGB), grayscale intensity, or modality-specific signal dimensions." .
-
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Channel_resolution>
-  a owl:DatatypeProperty;
-  rdfs:label "Channel resolution";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#SignificantBits>;
-  dc:description "The number of bits used to represent the stored value of each pixel channel. In DICOM, this corresponds to tag (0028,0101)." .
-
-<https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Compression_method>
-  a owl:DatatypeProperty;
-  rdfs:label "Compression method";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)>;
-  rdfs:isDefinedBy obo:NCIT_C64347;
-  dc:description "Indicates whether the image was lossy-compressed and which method was used, based on DICOM tags (0028,2110) and (0028,2114)." .
-
 <https://w3id.org/fair-genomes/ontology/Magnetic_resonance_(MR)_Annotations_available>
   a owl:DatatypeProperty;
   rdfs:label "Annotations available";
@@ -1697,27 +1257,6 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   rdfs:isDefinedBy <http://www.radlex.org/RID/RID10461>;
   dc:description "Orientation of patient relative to imaging device. Corresponds to DICOM tag (0020,0020).";
   rdfs:range <http://www.radlex.org/RID/RID10461> .
-
-<https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)_Tube_voltage_(kVp)>
-  a owl:DatatypeProperty;
-  rdfs:label "Tube voltage (kVp)";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)>;
-  rdfs:isDefinedBy obo:NCIT_C48432;
-  dc:description "The peak accelerating voltage applied in an X-ray tube between the cathode and anode, corresponding to DICOM tag (0018,0060)." .
-
-<https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)_Exposure_time_(ms)>
-  a owl:DatatypeProperty;
-  rdfs:label "Exposure time (ms)";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)>;
-  rdfs:isDefinedBy obo:NCIT_C69233;
-  dc:description "The cumulative time a subject was exposed to X-rays during image acquisition. Corresponds to DICOM tag (0018,1150)." .
-
-<https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)_Exposure_(mAs)> a
-    owl:DatatypeProperty;
-  rdfs:label "Exposure (mAs)";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)>;
-  rdfs:isDefinedBy obo:NCIT_C17941;
-  dc:description "The exposure expressed in mAs, for example calculated from Exposure Time and X-Ray Tube Current." .
 
 <https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)_Series_instance_identifier>
   a owl:DatatypeProperty;
@@ -1747,11 +1286,12 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   dc:description "Any technology or method that aids in the visualization of any biological process, cell, tissue or organ for use in screening, diagnosis, surgical procedures or therapy.";
   rdfs:range <http://purl.bioontology.org/ontology/SNOMEDCT/360037004> .
 
-<https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)_Series_date> a owl:DatatypeProperty;
-  rdfs:label "Series date";
+<https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)_Series_Quarter> a
+    owl:DatatypeProperty;
+  rdfs:label "Series Quarter";
   rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)>;
   rdfs:isDefinedBy obo:NCIT_C68616;
-  dc:description "The date on which a series began." .
+  dc:description "Aggregated date on which a series began expressed as a calendar year and quarter (e.g. 2024-Q1)." .
 
 <https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)_Body_region> a owl:ObjectProperty;
   rdfs:label "Body region";
@@ -1825,45 +1365,6 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   rdfs:isDefinedBy obo:NCIT_C171192;
   dc:description "The size of the file in MB." .
 
-<https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)_Image_width> a owl:DatatypeProperty;
-  rdfs:label "Image width";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0002468>;
-  dc:description "Number of pixels in one row of the image, corresponding to the DICOM attribute Columns (0028,0011)." .
-
-<https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)_Image_height> a owl:DatatypeProperty;
-  rdfs:label "Image height";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0002467>;
-  dc:description "Number of pixels in one column of the image, corresponding to the DICOM attribute Rows (0028,0010)." .
-
-<https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)_Image_depth> a owl:DatatypeProperty;
-  rdfs:label "Image depth";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)>;
-  rdfs:isDefinedBy obo:NCIT_C69267;
-  dc:description "The number of distinct image planes captured during acquisition. For WSI, this represents the number of focal planes (Z-stack levels). For CT, MRI, and PET, it corresponds to the number of cross-sectional slices or frames. For DX and MG, this value is typically 1 (a single 2D projection)." .
-
-<https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)_Number_of_channels>
-  a owl:DatatypeProperty;
-  rdfs:label "Number of channels";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)>;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#SamplesPerPixel>;
-  dc:description "The number of distinct data channels stored in each pixel of the image. Channels may represent color components (e.g., RGB), grayscale intensity, or modality-specific signal dimensions." .
-
-<https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)_Channel_resolution>
-  a owl:DatatypeProperty;
-  rdfs:label "Channel resolution";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)>;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#SignificantBits>;
-  dc:description "The number of bits used to represent the stored value of each pixel channel. In DICOM, this corresponds to tag (0028,0101)." .
-
-<https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)_Compression_method>
-  a owl:DatatypeProperty;
-  rdfs:label "Compression method";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)>;
-  rdfs:isDefinedBy obo:NCIT_C64347;
-  dc:description "Indicates whether the image was lossy-compressed and which method was used, based on DICOM tags (0028,2110) and (0028,2114)." .
-
 <https://w3id.org/fair-genomes/ontology/Digital_radiography_(DX)_Annotations_available>
   a owl:DatatypeProperty;
   rdfs:label "Annotations available";
@@ -1882,6 +1383,20 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)>;
   rdfs:isDefinedBy obo:NCIT_C69219;
   dc:description "A unique identifier for MG series of images." .
+
+<https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)_View_position> a
+    owl:DatatypeProperty;
+  rdfs:label "View position";
+  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)>;
+  rdfs:isDefinedBy <http://www.radlex.org/RID/RID10461>;
+  dc:description "Radiographic projection of the breast (e.g., cranio-caudal [CC], mediolateral oblique [MLO]). Corresponds to DICOM tag (0018,5101)." .
+
+<https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)_Body_part_thickness>
+  a owl:DatatypeProperty;
+  rdfs:label "Body part thickness";
+  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)>;
+  rdfs:isDefinedBy obo:NCIT_C25704;
+  dc:description "The compressed breast thickness in millimetres (mm), reflecting breast density and tissue compression. Corresponds to DICOM tag (0018,11A0)." .
 
 <https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)_Series_instance_identifier>
   a owl:DatatypeProperty;
@@ -1911,11 +1426,12 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   dc:description "Any technology or method that aids in the visualization of any biological process, cell, tissue or organ for use in screening, diagnosis, surgical procedures or therapy.";
   rdfs:range <http://purl.bioontology.org/ontology/SNOMEDCT/360037004> .
 
-<https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)_Series_date> a owl:DatatypeProperty;
-  rdfs:label "Series date";
+<https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)_Series_Quarter> a
+    owl:DatatypeProperty;
+  rdfs:label "Series Quarter";
   rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)>;
   rdfs:isDefinedBy obo:NCIT_C68616;
-  dc:description "The date on which a series began." .
+  dc:description "Aggregated date on which a series began expressed as a calendar year and quarter (e.g. 2024-Q1)." .
 
 <https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)_Body_region> a owl:ObjectProperty;
   rdfs:label "Body region";
@@ -1989,45 +1505,6 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   rdfs:isDefinedBy obo:NCIT_C171192;
   dc:description "The size of the file in MB." .
 
-<https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)_Image_width> a owl:DatatypeProperty;
-  rdfs:label "Image width";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0002468>;
-  dc:description "Number of pixels in one row of the image, corresponding to the DICOM attribute Columns (0028,0011)." .
-
-<https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)_Image_height> a owl:DatatypeProperty;
-  rdfs:label "Image height";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0002467>;
-  dc:description "Number of pixels in one column of the image, corresponding to the DICOM attribute Rows (0028,0010)." .
-
-<https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)_Image_depth> a owl:DatatypeProperty;
-  rdfs:label "Image depth";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)>;
-  rdfs:isDefinedBy obo:NCIT_C69267;
-  dc:description "The number of distinct image planes captured during acquisition. For WSI, this represents the number of focal planes (Z-stack levels). For CT, MRI, and PET, it corresponds to the number of cross-sectional slices or frames. For DX and MG, this value is typically 1 (a single 2D projection)." .
-
-<https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)_Number_of_channels>
-  a owl:DatatypeProperty;
-  rdfs:label "Number of channels";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)>;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#SamplesPerPixel>;
-  dc:description "The number of distinct data channels stored in each pixel of the image. Channels may represent color components (e.g., RGB), grayscale intensity, or modality-specific signal dimensions." .
-
-<https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)_Channel_resolution>
-  a owl:DatatypeProperty;
-  rdfs:label "Channel resolution";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)>;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#SignificantBits>;
-  dc:description "The number of bits used to represent the stored value of each pixel channel. In DICOM, this corresponds to tag (0028,0101)." .
-
-<https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)_Compression_method>
-  a owl:DatatypeProperty;
-  rdfs:label "Compression method";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)>;
-  rdfs:isDefinedBy obo:NCIT_C64347;
-  dc:description "Indicates whether the image was lossy-compressed and which method was used, based on DICOM tags (0028,2110) and (0028,2114)." .
-
 <https://w3id.org/fair-genomes/ontology/Digital_mammography_(MG)_Annotations_available>
   a owl:DatatypeProperty;
   rdfs:label "Annotations available";
@@ -2045,6 +1522,13 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   rdfs:domain <https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)>;
   rdfs:isDefinedBy obo:NCIT_C69219;
   dc:description "A unique identifier for US series of images." .
+
+<https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)_Transducer_type> a
+    owl:DatatypeProperty;
+  rdfs:label "Transducer type";
+  rdfs:domain <https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)>;
+  rdfs:isDefinedBy <http://www.radlex.org/RID/RID11030>;
+  dc:description "The physical probe geometry (linear, convex, sector/phased array), determining the field-of-view shape. Corresponds to DICOM tag (0018,6031)." .
 
 <https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)_Series_instance_identifier>
   a owl:DatatypeProperty;
@@ -2074,11 +1558,12 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   dc:description "Any technology or method that aids in the visualization of any biological process, cell, tissue or organ for use in screening, diagnosis, surgical procedures or therapy.";
   rdfs:range <http://purl.bioontology.org/ontology/SNOMEDCT/360037004> .
 
-<https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)_Series_date> a owl:DatatypeProperty;
-  rdfs:label "Series date";
+<https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)_Series_Quarter> a
+    owl:DatatypeProperty;
+  rdfs:label "Series Quarter";
   rdfs:domain <https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)>;
   rdfs:isDefinedBy obo:NCIT_C68616;
-  dc:description "The date on which a series began." .
+  dc:description "Aggregated date on which a series began expressed as a calendar year and quarter (e.g. 2024-Q1)." .
 
 <https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)_Body_region> a owl:ObjectProperty;
   rdfs:label "Body region";
@@ -2151,45 +1636,6 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   rdfs:isDefinedBy obo:NCIT_C171192;
   dc:description "The size of the file in MB." .
 
-<https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)_Image_width> a owl:DatatypeProperty;
-  rdfs:label "Image width";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0002468>;
-  dc:description "Number of pixels in one row of the image, corresponding to the DICOM attribute Columns (0028,0011)." .
-
-<https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)_Image_height> a owl:DatatypeProperty;
-  rdfs:label "Image height";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)>;
-  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0002467>;
-  dc:description "Number of pixels in one column of the image, corresponding to the DICOM attribute Rows (0028,0010)." .
-
-<https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)_Image_depth> a owl:DatatypeProperty;
-  rdfs:label "Image depth";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)>;
-  rdfs:isDefinedBy obo:NCIT_C69267;
-  dc:description "The number of distinct image planes captured during acquisition. For WSI, this represents the number of focal planes (Z-stack levels). For CT, MRI, and PET, it corresponds to the number of cross-sectional slices or frames. For DX and MG, this value is typically 1 (a single 2D projection)." .
-
-<https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)_Number_of_channels>
-  a owl:DatatypeProperty;
-  rdfs:label "Number of channels";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)>;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#SamplesPerPixel>;
-  dc:description "The number of distinct data channels stored in each pixel of the image. Channels may represent color components (e.g., RGB), grayscale intensity, or modality-specific signal dimensions." .
-
-<https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)_Channel_resolution>
-  a owl:DatatypeProperty;
-  rdfs:label "Channel resolution";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)>;
-  rdfs:isDefinedBy <https://w3id.org/reproduceme#SignificantBits>;
-  dc:description "The number of bits used to represent the stored value of each pixel channel. In DICOM, this corresponds to tag (0028,0101)." .
-
-<https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)_Compression_method>
-  a owl:DatatypeProperty;
-  rdfs:label "Compression method";
-  rdfs:domain <https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)>;
-  rdfs:isDefinedBy obo:NCIT_C64347;
-  dc:description "Indicates whether the image was lossy-compressed and which method was used, based on DICOM tags (0028,2110) and (0028,2114)." .
-
 <https://w3id.org/fair-genomes/ontology/Ultrasound_Imaging_(US)_Annotations_available>
   a owl:DatatypeProperty;
   rdfs:label "Annotations available";
@@ -2198,52 +1644,45 @@ fg:Imaging_series_Annotations_available a owl:DatatypeProperty;
   dc:description "Indicates whether annotation data associated with the image (e.g., regions of interest, labels, markup, or segmentation overlays) are present and accessible." .
 
 <https://w3id.org/fair-genomes/ontology/> dc:contributor <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-treatmentcategory.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-zstacking.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-anatomicfocus.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-scanningoperationmode.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-inclusioncriteria.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-countries.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-imagingdevicesoftwareversion.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-datausemodifiers.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-genes.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-colorspace.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-institutes.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-agecategory.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-genderatbirth.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-sequencingplatform.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-sequencinginstrumentmodels.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-datausepermissions.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-diseasestages.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-fileformat.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-dataformats.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-personalstatus.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-genomeaccessions.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-imagetype.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-treatmentresponse.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-embeddings.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-illuminationmethods.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-fixatives.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-ancestry.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-imagingdevice.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-patientorientation.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-biospecimenforms.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-laterality.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-biomarkerspatiallocalization.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-pathologicalstate.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-recontacting.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-biospecimentypes.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-imagingprocedure.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-reasonforimagingprocedure.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-diseases.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-anatomicalsources.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-sequencingmethods.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-biospecimenavailability.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-storageconditions.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-pathogentype.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-ngskits.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-biomarkertype.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-modality.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-imagingdevicesoftwareversion.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-datausemodifiers.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-genes.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-genderatbirth.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-sequencinginstrumentmodels.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-representedby.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-diseasestages.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-personalstatus.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-embeddings.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-imagingdevice.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-patientorientation.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-timepoints.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-imagingprocedure.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-anatomicalsources.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-sequencingmethods.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-assaytype.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-staintechniques.ttl>,
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-materialtypes.ttl>,
     <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-manufacturerofid.ttl>,
-    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-antibodyname.ttl> .
+    <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-modality.ttl> .

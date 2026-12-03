@@ -1,0 +1,511 @@
+@prefix fg: <https://w3id.org/fair-genomes/ontology/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sio: <https://semanticscience.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ordo: <http://www.orpha.net/ORDO/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+fg:Material_Material_type_Peripheral_Blood a obo:NCIT_C70699;
+  rdfs:label "Peripheral Blood";
+  dc:description "Peripheral Blood";
+  rdfs:isDefinedBy obo:NCIT_C173496 .
+
+fg:Material_Material_type_Prostatic_Fluid a obo:NCIT_C70699;
+  rdfs:label "Prostatic Fluid";
+  dc:description "Prostatic Fluid";
+  rdfs:isDefinedBy obo:NCIT_C100896 .
+
+fg:Material_Material_type_Tumor_Cell_Line a obo:NCIT_C70699;
+  rdfs:label "Tumor Cell Line";
+  dc:description "Tumor Cell Line";
+  rdfs:isDefinedBy obo:NCIT_C20313 .
+
+fg:Material_Material_type_Bronchoalveolar_Lavage_Fluid a obo:NCIT_C70699;
+  rdfs:label "Bronchoalveolar Lavage Fluid";
+  dc:description "Bronchoalveolar Lavage Fluid";
+  rdfs:isDefinedBy obo:NCIT_C13195 .
+
+fg:Material_Material_type_Exudate a obo:NCIT_C70699;
+  rdfs:label "Exudate";
+  dc:description "Exudate";
+  rdfs:isDefinedBy obo:NCIT_C13233 .
+
+fg:Material_Material_type_Bone_Marrow_Aspirate a obo:NCIT_C70699;
+  rdfs:label "Bone Marrow Aspirate";
+  dc:description "Bone Marrow Aspirate";
+  rdfs:isDefinedBy obo:NCIT_C133261 .
+
+fg:Material_Material_type_Hematopoietic_Progenitor_Cells_from_Apheresis a obo:NCIT_C70699;
+  rdfs:label "Hematopoietic Progenitor Cells from Apheresis";
+  dc:description "Hematopoietic Progenitor Cells from Apheresis";
+  rdfs:isDefinedBy obo:NCIT_C133328 .
+
+fg:Material_Material_type_Hematopoietic_Progenitor_Cells_from_Cord_Blood a obo:NCIT_C70699;
+  rdfs:label "Hematopoietic Progenitor Cells from Cord Blood";
+  dc:description "Hematopoietic Progenitor Cells from Cord Blood";
+  rdfs:isDefinedBy obo:NCIT_C133329 .
+
+fg:Material_Material_type_Aspirate a obo:NCIT_C70699;
+  rdfs:label "Aspirate";
+  dc:description "Aspirate";
+  rdfs:isDefinedBy obo:NCIT_C13347 .
+
+fg:Material_Material_type_Ascites_Fluid_Sample a obo:NCIT_C70699;
+  rdfs:label "Ascites Fluid Sample";
+  dc:description "Ascites Fluid Sample";
+  rdfs:isDefinedBy obo:NCIT_C159203 .
+
+fg:Material_Material_type_Bone_Marrow_Core_Biopsy_Sample a obo:NCIT_C70699;
+  rdfs:label "Bone Marrow Core Biopsy Sample";
+  dc:description "Bone Marrow Core Biopsy Sample";
+  rdfs:isDefinedBy obo:NCIT_C159488 .
+
+fg:Material_Material_type_Abdominal_Fluid a obo:NCIT_C70699;
+  rdfs:label "Abdominal Fluid";
+  dc:description "Abdominal Fluid";
+  rdfs:isDefinedBy obo:NCIT_C77611 .
+
+fg:Material_Material_type_Peritoneal_Fluid a obo:NCIT_C70699;
+  rdfs:label "Peritoneal Fluid";
+  dc:description "Peritoneal Fluid";
+  rdfs:isDefinedBy obo:NCIT_C77612 .
+
+fg:Material_Material_type_Pleural_Fluid a obo:NCIT_C70699;
+  rdfs:label "Pleural Fluid";
+  dc:description "Pleural Fluid";
+  rdfs:isDefinedBy obo:NCIT_C77613 .
+
+fg:Material_Material_type_Gastric_Content a obo:NCIT_C70699;
+  rdfs:label "Gastric Content";
+  dc:description "Gastric Content";
+  rdfs:isDefinedBy obo:NCIT_C77614 .
+
+fg:Material_Material_type_Vomitus a obo:NCIT_C70699;
+  rdfs:label "Vomitus";
+  dc:description "Vomitus";
+  rdfs:isDefinedBy obo:NCIT_C77666 .
+
+fg:Material_Material_type_Urinary_Bladder_Stone a obo:NCIT_C70699;
+  rdfs:label "Urinary Bladder Stone";
+  dc:description "Urinary Bladder Stone";
+  rdfs:isDefinedBy obo:NCIT_C26707 .
+
+fg:Material_Material_type_Renal_Stone a obo:NCIT_C70699;
+  rdfs:label "Renal Stone";
+  dc:description "Renal Stone";
+  rdfs:isDefinedBy obo:NCIT_C26807 .
+
+fg:Material_Material_type_Ureteric_Stone a obo:NCIT_C70699;
+  rdfs:label "Ureteric Stone";
+  dc:description "Ureteric Stone";
+  rdfs:isDefinedBy obo:NCIT_C26902 .
+
+fg:Material_Material_type_Urinary_Stone a obo:NCIT_C70699;
+  rdfs:label "Urinary Stone";
+  dc:description "Urinary Stone";
+  rdfs:isDefinedBy obo:NCIT_C26905 .
+
+fg:Material_Material_type_Prostatic_Stone a obo:NCIT_C70699;
+  rdfs:label "Prostatic Stone";
+  dc:description "Prostatic Stone";
+  rdfs:isDefinedBy obo:NCIT_C26936 .
+
+fg:Material_Material_type_Urethral_Stone a obo:NCIT_C70699;
+  rdfs:label "Urethral Stone";
+  dc:description "Urethral Stone";
+  rdfs:isDefinedBy obo:NCIT_C26995 .
+
+fg:Material_Material_type_Stone a obo:NCIT_C70699;
+  rdfs:label "Stone";
+  dc:description "Stone";
+  rdfs:isDefinedBy obo:NCIT_C35708 .
+
+fg:Material_Material_type_Blood_Sample a obo:NCIT_C70699;
+  rdfs:label "Blood Sample";
+  dc:description "Blood Sample";
+  rdfs:isDefinedBy obo:NCIT_C17610 .
+
+fg:Material_Material_type_Arterial_Cord_Blood a obo:NCIT_C70699;
+  rdfs:label "Arterial Cord Blood";
+  dc:description "Arterial Cord Blood";
+  rdfs:isDefinedBy obo:NCIT_C120838 .
+
+fg:Material_Material_type_Venous_Cord_Blood a obo:NCIT_C70699;
+  rdfs:label "Venous Cord Blood";
+  dc:description "Venous Cord Blood";
+  rdfs:isDefinedBy obo:NCIT_C120840 .
+
+fg:Material_Material_type_Proteinaceous_Plug a obo:NCIT_C70699;
+  rdfs:label "Proteinaceous Plug";
+  dc:description "Proteinaceous Plug";
+  rdfs:isDefinedBy obo:NCIT_C120904 .
+
+fg:Material_Material_type_Umbilical_Cord_Blood a obo:NCIT_C70699;
+  rdfs:label "Umbilical Cord Blood";
+  dc:description "Umbilical Cord Blood";
+  rdfs:isDefinedBy obo:NCIT_C13300 .
+
+fg:Material_Material_type_Gastric_Fluid a obo:NCIT_C70699;
+  rdfs:label "Gastric Fluid";
+  dc:description "Gastric Fluid";
+  rdfs:isDefinedBy obo:NCIT_C86998 .
+
+fg:Material_Material_type_Autologous_Bone_Marrow a obo:NCIT_C70699;
+  rdfs:label "Autologous Bone Marrow";
+  dc:description "Autologous Bone Marrow";
+  rdfs:isDefinedBy obo:NCIT_C94406 .
+
+fg:Material_Material_type_Plaque a obo:NCIT_C70699;
+  rdfs:label "Plaque";
+  dc:description "Plaque";
+  rdfs:isDefinedBy obo:NCIT_C95603 .
+
+fg:Material_Material_type_Mixed_Venous_Blood a obo:NCIT_C70699;
+  rdfs:label "Mixed Venous Blood";
+  dc:description "Mixed Venous Blood";
+  rdfs:isDefinedBy obo:NCIT_C158281 .
+
+fg:Material_Material_type_Rectal_Swab_Specimen a obo:NCIT_C70699;
+  rdfs:label "Rectal Swab Specimen";
+  dc:description "Rectal Swab Specimen";
+  rdfs:isDefinedBy obo:NCIT_C173641 .
+
+fg:Material_Material_type_Saliva_Sample a obo:NCIT_C70699;
+  rdfs:label "Saliva Sample";
+  dc:description "Saliva Sample";
+  rdfs:isDefinedBy obo:NCIT_C174119 .
+
+fg:Material_Material_type_Mammalian_Cell a obo:NCIT_C70699;
+  rdfs:label "Mammalian Cell";
+  dc:description "Mammalian Cell";
+  rdfs:isDefinedBy obo:NCIT_C12958 .
+
+fg:Material_Material_type_Derived_Cell_Line a obo:NCIT_C70699;
+  rdfs:label "Derived Cell Line";
+  dc:description "Derived Cell Line";
+  rdfs:isDefinedBy obo:NCIT_C156445 .
+
+fg:Material_Material_type_Discharge_Body_Fluid a obo:NCIT_C70699;
+  rdfs:label "Discharge Body Fluid";
+  dc:description "Discharge Body Fluid";
+  rdfs:isDefinedBy obo:NCIT_C142366 .
+
+fg:Material_Material_type_Solid_Tissue_Specimen a obo:NCIT_C70699;
+  rdfs:label "Solid Tissue Specimen";
+  dc:description "Solid Tissue Specimen";
+  rdfs:isDefinedBy obo:NCIT_C164014 .
+
+fg:Material_Material_type_Arterialized_Capillary_Blood a obo:NCIT_C70699;
+  rdfs:label "Arterialized Capillary Blood";
+  dc:description "Arterialized Capillary Blood";
+  rdfs:isDefinedBy obo:NCIT_C176369 .
+
+fg:Material_Material_type_Tumor_Segment a obo:NCIT_C70699;
+  rdfs:label "Tumor Segment";
+  dc:description "Tumor Segment";
+  rdfs:isDefinedBy obo:NCIT_C162622 .
+
+fg:Material_Material_type_Normal_Tissue_Segment a obo:NCIT_C70699;
+  rdfs:label "Normal Tissue Segment";
+  dc:description "Normal Tissue Segment";
+  rdfs:isDefinedBy obo:NCIT_C162623 .
+
+fg:Material_Material_type_Endotracheal_Fluid a obo:NCIT_C70699;
+  rdfs:label "Endotracheal Fluid";
+  dc:description "Endotracheal Fluid";
+  rdfs:isDefinedBy obo:NCIT_C171504 .
+
+fg:Material_Material_type_Organoid a obo:NCIT_C70699;
+  rdfs:label "Organoid";
+  dc:description "Organoid";
+  rdfs:isDefinedBy obo:NCIT_C172259 .
+
+fg:Material_Material_type_Air-Liquid_Interface_Organoid a obo:NCIT_C70699;
+  rdfs:label "Air-Liquid Interface Organoid";
+  dc:description "Air-Liquid Interface Organoid";
+  rdfs:isDefinedBy obo:NCIT_C172260 .
+
+fg:Material_Material_type_Neurosphere a obo:NCIT_C70699;
+  rdfs:label "Neurosphere";
+  dc:description "Neurosphere";
+  rdfs:isDefinedBy obo:NCIT_C172261 .
+
+fg:Material_Material_type_Buccal_Cell_Sample a obo:NCIT_C70699;
+  rdfs:label "Buccal Cell Sample";
+  dc:description "Buccal Cell Sample";
+  rdfs:isDefinedBy obo:NCIT_C172264 .
+
+fg:Material_Material_type_Human_Fetal_Tissue a obo:NCIT_C70699;
+  rdfs:label "Human Fetal Tissue";
+  dc:description "Human Fetal Tissue";
+  rdfs:isDefinedBy obo:NCIT_C18841 .
+
+fg:Material_Material_type_Invertebrate_Tissue_and_Cells a obo:NCIT_C70699;
+  rdfs:label "Invertebrate Tissue and Cells";
+  dc:description "Invertebrate Tissue and Cells";
+  rdfs:isDefinedBy obo:NCIT_C18859 .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Plant_Tissue,_Cells>
+  a obo:NCIT_C70699;
+  rdfs:label "Plant Tissue, Cells";
+  dc:description "Plant Tissue, Cells";
+  rdfs:isDefinedBy obo:NCIT_C18945 .
+
+fg:Material_Material_type_Human_Cell_Line a obo:NCIT_C70699;
+  rdfs:label "Human Cell Line";
+  dc:description "Human Cell Line";
+  rdfs:isDefinedBy obo:NCIT_C20218 .
+
+fg:Material_Material_type_Gallbladder_Stone a obo:NCIT_C70699;
+  rdfs:label "Gallbladder Stone";
+  dc:description "Gallbladder Stone";
+  rdfs:isDefinedBy obo:NCIT_C34443 .
+
+fg:Material_Material_type_Common_Bile_Duct_Stone a obo:NCIT_C70699;
+  rdfs:label "Common Bile Duct Stone";
+  dc:description "Common Bile Duct Stone";
+  rdfs:isDefinedBy obo:NCIT_C34499 .
+
+fg:Material_Material_type_Salivary_Duct_Stone a obo:NCIT_C70699;
+  rdfs:label "Salivary Duct Stone";
+  dc:description "Salivary Duct Stone";
+  rdfs:isDefinedBy obo:NCIT_C34993 .
+
+fg:Material_Material_type_Salivary_Gland_Stone a obo:NCIT_C70699;
+  rdfs:label "Salivary Gland Stone";
+  dc:description "Salivary Gland Stone";
+  rdfs:isDefinedBy obo:NCIT_C34994 .
+
+fg:Material_Material_type_Cystic_Duct_Stone a obo:NCIT_C70699;
+  rdfs:label "Cystic Duct Stone";
+  dc:description "Cystic Duct Stone";
+  rdfs:isDefinedBy obo:NCIT_C35333 .
+
+fg:Material_Material_type_Pancreatic_Duct_Stone a obo:NCIT_C70699;
+  rdfs:label "Pancreatic Duct Stone";
+  dc:description "Pancreatic Duct Stone";
+  rdfs:isDefinedBy obo:NCIT_C35404 .
+
+fg:Material_Material_type_Mixed_Stone a obo:NCIT_C70699;
+  rdfs:label "Mixed Stone";
+  dc:description "Mixed Stone";
+  rdfs:isDefinedBy obo:NCIT_C35585 .
+
+fg:Material_Material_type_Submandibular_Duct_Stone a obo:NCIT_C70699;
+  rdfs:label "Submandibular Duct Stone";
+  dc:description "Submandibular Duct Stone";
+  rdfs:isDefinedBy obo:NCIT_C35629 .
+
+fg:Material_Material_type_Bile_Duct_Stone a obo:NCIT_C70699;
+  rdfs:label "Bile Duct Stone";
+  dc:description "Bile Duct Stone";
+  rdfs:isDefinedBy obo:NCIT_C35773 .
+
+fg:Material_Material_type_Corneal_Transplant a obo:NCIT_C70699;
+  rdfs:label "Corneal Transplant";
+  dc:description "Corneal Transplant";
+  rdfs:isDefinedBy obo:NCIT_C50514 .
+
+fg:Material_Material_type_Pus a obo:NCIT_C70699;
+  rdfs:label "Pus";
+  dc:description "Pus";
+  rdfs:isDefinedBy obo:NCIT_C50718 .
+
+fg:Material_Material_type_Tissue_Or_Organ_Transplant a obo:NCIT_C70699;
+  rdfs:label "Tissue Or Organ Transplant";
+  dc:description "Tissue Or Organ Transplant";
+  rdfs:isDefinedBy obo:NCIT_C50920 .
+
+fg:Material_Material_type_Arterial_Blood a obo:NCIT_C70699;
+  rdfs:label "Arterial Blood";
+  dc:description "Arterial Blood";
+  rdfs:isDefinedBy obo:NCIT_C78729 .
+
+fg:Material_Material_type_Venous_Blood a obo:NCIT_C70699;
+  rdfs:label "Venous Blood";
+  dc:description "Venous Blood";
+  rdfs:isDefinedBy obo:NCIT_C78730 .
+
+fg:Material_Material_type_Atherosclerotic_Plaque a obo:NCIT_C70699;
+  rdfs:label "Atherosclerotic Plaque";
+  dc:description "Atherosclerotic Plaque";
+  rdfs:isDefinedBy obo:NCIT_C78739 .
+
+fg:Material_Material_type_Menstrual_Blood a obo:NCIT_C70699;
+  rdfs:label "Menstrual Blood";
+  dc:description "Menstrual Blood";
+  rdfs:isDefinedBy obo:NCIT_C78740 .
+
+fg:Material_Material_type_Lochia a obo:NCIT_C70699;
+  rdfs:label "Lochia";
+  dc:description "Lochia";
+  rdfs:isDefinedBy obo:NCIT_C78742 .
+
+fg:Material_Material_type_Meconium a obo:NCIT_C70699;
+  rdfs:label "Meconium";
+  dc:description "Meconium";
+  rdfs:isDefinedBy obo:NCIT_C78743 .
+
+fg:Material_Material_type_Transudate a obo:NCIT_C70699;
+  rdfs:label "Transudate";
+  dc:description "Transudate";
+  rdfs:isDefinedBy obo:NCIT_C78744 .
+
+fg:Material_Material_type_Swabbed_Material a obo:NCIT_C70699;
+  rdfs:label "Swabbed Material";
+  dc:description "Swabbed Material";
+  rdfs:isDefinedBy obo:NCIT_C150895 .
+
+fg:Material_Material_type_Gallbladder_Sludge a obo:NCIT_C70699;
+  rdfs:label "Gallbladder Sludge";
+  dc:description "Gallbladder Sludge";
+  rdfs:isDefinedBy obo:NCIT_C121868 .
+
+fg:Material_Material_type_Whole_Bone_Marrow a obo:NCIT_C70699;
+  rdfs:label "Whole Bone Marrow";
+  dc:description "Whole Bone Marrow";
+  rdfs:isDefinedBy obo:NCIT_C84513 .
+
+fg:Material_Material_type_Lavage_Fluid a obo:NCIT_C70699;
+  rdfs:label "Lavage Fluid";
+  dc:description "Lavage Fluid";
+  rdfs:isDefinedBy obo:NCIT_C103411 .
+
+fg:Material_Material_type_Capillary_Blood a obo:NCIT_C70699;
+  rdfs:label "Capillary Blood";
+  dc:description "Capillary Blood";
+  rdfs:isDefinedBy obo:NCIT_C112235 .
+
+fg:Material_Material_type_Tissue_Sample a obo:NCIT_C70699;
+  rdfs:label "Tissue Sample";
+  dc:description "Tissue Sample";
+  rdfs:isDefinedBy obo:NCIT_C19697 .
+
+fg:Material_Material_type_Thoracic_Fluid a obo:NCIT_C70699;
+  rdfs:label "Thoracic Fluid";
+  dc:description "Thoracic Fluid";
+  rdfs:isDefinedBy obo:NCIT_C125897 .
+
+fg:Material_Material_type_Exhaled_Breath_Condensate a obo:NCIT_C70699;
+  rdfs:label "Exhaled Breath Condensate";
+  dc:description "Exhaled Breath Condensate";
+  rdfs:isDefinedBy obo:NCIT_C126053 .
+
+fg:Material_Material_type_Expired_Air a obo:NCIT_C70699;
+  rdfs:label "Expired Air";
+  dc:description "Expired Air";
+  rdfs:isDefinedBy obo:NCIT_C78741 .
+
+fg:Material_Material_type_Cell_Line a obo:NCIT_C70699;
+  rdfs:label "Cell Line";
+  dc:description "Cell Line";
+  rdfs:isDefinedBy obo:NCIT_C16403 .
+
+fg:Material_Material_type_Hybridoma a obo:NCIT_C70699;
+  rdfs:label "Hybridoma";
+  dc:description "Hybridoma";
+  rdfs:isDefinedBy obo:NCIT_C16700 .
+
+fg:Material_Material_type_Fetal_Tissue a obo:NCIT_C70699;
+  rdfs:label "Fetal Tissue";
+  dc:description "Fetal Tissue";
+  rdfs:isDefinedBy obo:NCIT_C17730 .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_NoInformation_(NI,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "NoInformation (NI, nullflavor)";
+  dc:description "The value is exceptional (missing, omitted, incomplete, improper). No information as to the reason for being an exceptional value is provided. This is the most general exceptional value. It is also the default exceptional value.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NI> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Invalid_(INV,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Invalid (INV, nullflavor)";
+  dc:description "The value as represented in the instance is not a member of the set of permitted data values in the constrained value domain of a variable.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#INV> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Derived_(DER,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Derived (DER, nullflavor)";
+  dc:description "An actual value may exist, but it must be derived from the provided information (usually an EXPR generic data type extension will be used to convey the derivation expression .";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#DER> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Other_(OTH,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Other (OTH, nullflavor)";
+  dc:description "The actual value is not a member of the set of permitted data values in the constrained value domain of a variable.The actual value is not a member of the set of permitted data values in the constrained value domain of a variable. (e.g., concept not provided by required code system).";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#OTH> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Negative_infinity_(NINF,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Negative infinity (NINF, nullflavor)";
+  dc:description "Negative infinity of numbers.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NINF> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Positive_infinity_(PINF,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Positive infinity (PINF, nullflavor)";
+  dc:description "Positive infinity of numbers.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#PINF> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Un-encoded_(UNC,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Un-encoded (UNC, nullflavor)";
+  dc:description "The actual value has not yet been encoded within the approved value domain.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#UNC> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Masked_(MSK,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Masked (MSK, nullflavor)";
+  dc:description "There is information on this item available but it has not been provided by the sender due to security, privacy or other reasons. There may be an alternate mechanism for gaining access to this information.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#MSK> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Not_applicable_(NA,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Not applicable (NA, nullflavor)";
+  dc:description "Known to have no proper value (e.g., last menstrual period for a male).";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NA> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Unknown_(UNK,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Unknown (UNK, nullflavor)";
+  dc:description "A proper value is applicable, but not known.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#UNK> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Asked_but_unknown_(ASKU,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Asked but unknown (ASKU, nullflavor)";
+  dc:description "Information was sought but not found (e.g., patient was asked but didn't know)";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#ASKU> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Temporarily_unavailable_(NAV,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Temporarily unavailable (NAV, nullflavor)";
+  dc:description "Information is not available at this time but it is expected that it will be available later.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NAV> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Not_asked_(NASK,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Not asked (NASK, nullflavor)";
+  dc:description "This information has not been sought. (e.g., patient was not asked)";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NASK> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Not_available_(NAVU,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Not available (NAVU, nullflavor)";
+  dc:description "Information is not available at this time (with no expectation regarding whether it will or will not be available in the future).";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NAVU> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Sufficient_quantity_(QS,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Sufficient quantity (QS, nullflavor)";
+  dc:description "The specific quantity is not known, but is known to be non-zero and is not specified because it makes up the bulk of the material. e.g. 'Add 10mg of ingredient X, 50mg of ingredient Y, and sufficient quantity of water to 100mL.' The null flavor would be used to express the quantity of water.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#QS> .
+
+<https://w3id.org/fair-genomes/ontology/Material_Material_type_Trace_(TRC,_nullflavor)>
+  a obo:NCIT_C70699;
+  rdfs:label "Trace (TRC, nullflavor)";
+  dc:description "The content is greater than zero, but too small to be quantified.";
+  rdfs:isDefinedBy <http://terminology.hl7.org/CodeSystem/v3-NullFlavor#TRC> .

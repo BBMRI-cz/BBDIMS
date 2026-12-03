@@ -8,54 +8,59 @@
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 
+fg:Clinical_Treatment_category_Pharmacotherapy a obo:NCIT_C49236;
+  rdfs:label "Pharmacotherapy";
+  dc:description "Systemic or local treatment of disease using pharmaceutical drugs or chemical agents (excluding cytotoxic chemotherapy).";
+  rdfs:isDefinedBy obo:NCIT_C15986 .
+
 fg:Clinical_Treatment_category_Chemotherapy a obo:NCIT_C49236;
   rdfs:label "Chemotherapy";
-  dc:description "Treatment using chemical agents or drugs to destroy cancer cells or inhibit their growth";
+  dc:description "Treatment using cytotoxic or antineoplastic chemical agents to destroy abnormal cells or inhibit their proliferation.";
   rdfs:isDefinedBy obo:NCIT_C15632 .
 
 fg:Clinical_Treatment_category_Immunotherapy a obo:NCIT_C49236;
   rdfs:label "Immunotherapy";
-  dc:description "Treatment designed to induce, enhance, or suppress an immune response against disease";
+  dc:description "Treatment designed to induce, enhance, or suppress an immune response against disease.";
   rdfs:isDefinedBy obo:NCIT_C15262 .
 
 fg:Clinical_Treatment_category_Targeted_therapy a obo:NCIT_C49236;
   rdfs:label "Targeted therapy";
-  dc:description "Treatment using drugs or other substances to precisely identify and attack specific cancer cells";
-  rdfs:isDefinedBy obo:NCIT_C93273 .
+  dc:description "Treatment using biological or molecular agents designed to selectively interfere with specific molecular targets involved in disease pathogenesis.";
+  rdfs:isDefinedBy obo:NCIT_C15984 .
 
-fg:Clinical_Treatment_category_Hormonotherapy a obo:NCIT_C49236;
-  rdfs:label "Hormonotherapy";
-  dc:description "Treatment that adds, blocks, or removes hormones to slow or stop the growth of certain cells";
+fg:Clinical_Treatment_category_Hormone_therapy a obo:NCIT_C49236;
+  rdfs:label "Hormone therapy";
+  dc:description "Treatment that adds, blocks, or removes hormones to modulate endocrine pathways or inhibit cell growth.";
   rdfs:isDefinedBy obo:NCIT_C15445 .
 
 fg:Clinical_Treatment_category_Radiotherapy a obo:NCIT_C49236;
   rdfs:label "Radiotherapy";
-  dc:description "Treatment of disease using high-energy ionizing radiation to destroy targeted cells";
+  dc:description "Treatment of disease using high-energy ionising radiation to destroy targeted tissue or cells.";
   rdfs:isDefinedBy obo:NCIT_C15313 .
 
 fg:Clinical_Treatment_category_Surgery a obo:NCIT_C49236;
   rdfs:label "Surgery";
-  dc:description "Therapeutic surgical procedure performed to remove tissue, organs, or tumors";
-  rdfs:isDefinedBy obo:NCIT_C17176 .
+  dc:description "Therapeutic surgical procedure performed to remove, repair, or biopsy pathological tissue or organs.";
+  rdfs:isDefinedBy obo:NCIT_C17173 .
 
 fg:Clinical_Treatment_category_Stem_cell_transplantation a obo:NCIT_C49236;
   rdfs:label "Stem cell transplantation";
-  dc:description "Procedures involving the infusion of stem cells to restore blood-forming cells";
+  dc:description "Procedures involving the infusion of stem cells to restore haematopoietic or tissue function.";
   rdfs:isDefinedBy obo:NCIT_C15431 .
 
 fg:Clinical_Treatment_category_Untreated a obo:NCIT_C49236;
   rdfs:label "Untreated";
-  dc:description "No prior disease-specific therapeutic intervention has been administered";
-  rdfs:isDefinedBy obo:NCIT_C102431 .
+  dc:description "No prior disease-specific therapeutic intervention has been administered (no therapy).";
+  rdfs:isDefinedBy obo:NCIT_C15284 .
 
 fg:Clinical_Treatment_category_Other a obo:NCIT_C49236;
   rdfs:label "Other";
-  dc:description "A therapy modality not covered by the standard defined categories";
+  dc:description "A therapeutic modality not covered by the standard defined categories (e.g. physical therapy, gene therapy, or dietary intervention).";
   rdfs:isDefinedBy obo:NCIT_C17649 .
 
 fg:Clinical_Treatment_category_Unknown a obo:NCIT_C49236;
   rdfs:label "Unknown";
-  dc:description "Information regarding the treatment category is not available or documented";
+  dc:description "Information regarding the treatment category is not available or documented in the clinical record.";
   rdfs:isDefinedBy obo:NCIT_C17998 .
 
 <https://w3id.org/fair-genomes/ontology/Clinical_Treatment_category_NoInformation_(NI,_nullflavor)>

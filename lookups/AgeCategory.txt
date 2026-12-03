@@ -1,0 +1,11 @@
+value	description	codesystem	code	iri
+0-9	Individuals aged 0 to 9 years at the time of diagnosis (Child).	NCIT	C16423	http://purl.obolibrary.org/obo/NCIT_C16423
+10-19	Individuals aged 10 to 19 years at the time of diagnosis (Adolescent).	NCIT	C27954	http://purl.obolibrary.org/obo/NCIT_C27954
+20-29	Individuals aged 20 to 29 years at the time of diagnosis (Young Adult).	NCIT	C91107	http://purl.obolibrary.org/obo/NCIT_C91107
+30-39	Individuals aged 30 to 39 years at the time of diagnosis (Young Adult).	NCIT	C91107	http://purl.obolibrary.org/obo/NCIT_C91107
+40-49	Individuals aged 40 to 49 years at the time of diagnosis (Middle Adult).	NCIT	C91108	http://purl.obolibrary.org/obo/NCIT_C91108
+50-59	Individuals aged 50 to 59 years at the time of diagnosis (Middle Adult).	NCIT	C91108	http://purl.obolibrary.org/obo/NCIT_C91108
+60-69	Individuals aged 60 to 69 years at the time of diagnosis (Middle Adult / Older Adult).	NCIT	C91108	http://purl.obolibrary.org/obo/NCIT_C91108
+70-79	Individuals aged 70 to 79 years at the time of diagnosis (Elderly).	NCIT	C16268	http://purl.obolibrary.org/obo/NCIT_C16268
+80-89	Individuals aged 80 to 89 years at the time of diagnosis (Elderly).	NCIT	C16268	http://purl.obolibrary.org/obo/NCIT_C16268
+90+	Individuals aged 90 years or older at the time of diagnosis (Elderly).	NCIT	C16268	http://purl.obolibrary.org/obo/NCIT_C16268

@@ -1,16 +1,11 @@
 value_en	description_en	codesystem	code	description_code
-Stage 0	Carcinoma in situ or pre-invasive disease with no evidence of regional lymph node involvement or distant metastasis	NCIT	http://purl.obolibrary.org/obo/NCIT_C27967	Stage 0
-Stage I	Early-stage disease characterised by a localized primary tumor without lymph node involvement or distant metastasis	NCIT	http://purl.obolibrary.org/obo/NCIT_C27966	Stage I
-Stage II	Locally invasive disease with larger tumor size or limited regional lymph node involvement	NCIT	http://purl.obolibrary.org/obo/NCIT_C28054	Stage II
-Stage III	Locally advanced disease characterised by extensive regional tumor spread or extensive lymph node involvement	NCIT	http://purl.obolibrary.org/obo/NCIT_C27970	Stage III
-Stage IV	Advanced disease characterised by distant metastasis beyond the primary organ or regional lymph nodes	NCIT	http://purl.obolibrary.org/obo/NCIT_C27971	Stage IV
-Localised	Disease confined entirely to the organ of origin without spread to regional lymph nodes or distant sites	NCIT	http://purl.obolibrary.org/obo/NCIT_C38134	Localised
-Regional	Disease that has spread beyond the primary site to adjacent tissue or regional lymph nodes	NCIT	http://purl.obolibrary.org/obo/NCIT_C38135	Regional
-Metastatic	Disease that has spread to distant organs, anatomical regions, or distant lymph nodes	NCIT	http://purl.obolibrary.org/obo/NCIT_C19151	Metastatic
-Early stage	Broad categorisation for disease in its initial phases, typically encompassing Stages 0 through II	NCIT	http://purl.obolibrary.org/obo/NCIT_C85623	Early stage
-Advanced stage	Broad categorisation for disease that has progressed significantly, typically encompassing Stages III and IV	NCIT	http://purl.obolibrary.org/obo/NCIT_C85624	Advanced stage
-Recurrent	Reappearance of disease after a period of remission or complete therapeutic response	NCIT	http://purl.obolibrary.org/obo/NCIT_C38155	Recurrent
-Unknown	Disease stage cannot be assessed or is not documented in the clinical record	NCIT	http://purl.obolibrary.org/obo/NCIT_C17998	Unknown
+Mild	Gentle or temperate in nature or degree; disease with minimal clinical severity or progression.	NCIT	http://purl.obolibrary.org/obo/NCIT_C70666	Mild
+Moderate	Quality of being within reasonable or average limits; disease with intermediate clinical severity.	NCIT	http://purl.obolibrary.org/obo/NCIT_C61376	Moderate
+Severe	Intensely bad or unpleasant in degree, quality, or extent; disease with advanced or critical clinical severity.	NCIT	http://purl.obolibrary.org/obo/NCIT_C70667	Severe
+Remission	Period during which the signs and symptoms of a disease are reduced or absent.	NCIT	http://purl.obolibrary.org/obo/NCIT_C18246	Remission
+Recurrent	Reappearance of disease signs, symptoms, or clinical findings after a period of remission or improvement.	NCIT	http://purl.obolibrary.org/obo/NCIT_C38155	Recurrent
+Not applicable	Disease staging or severity is not applicable (e.g. healthy control donors or non-staged conditions).	NCIT	http://purl.obolibrary.org/obo/NCIT_C48660	Not applicable
+Unknown	Disease stage or severity cannot be assessed or is not documented in the clinical record.	NCIT	http://purl.obolibrary.org/obo/NCIT_C17998	Unknown
 NoInformation (NI, nullflavor)	The value is exceptional (missing, omitted, incomplete, improper). No information as to the reason for being an exceptional value is provided. This is the most general exceptional value. It is also the default exceptional value.	HL7	http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NI	NoInformation (NI, nullflavor)
 Invalid (INV, nullflavor)	The value as represented in the instance is not a member of the set of permitted data values in the constrained value domain of a variable.	HL7	http://terminology.hl7.org/CodeSystem/v3-NullFlavor#INV	Invalid (INV, nullflavor)
 Derived (DER, nullflavor)	An actual value may exist, but it must be derived from the provided information (usually an EXPR generic data type extension will be used to convey the derivation expression .	HL7	http://terminology.hl7.org/CodeSystem/v3-NullFlavor#DER	Derived (DER, nullflavor)

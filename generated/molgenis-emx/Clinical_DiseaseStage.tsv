@@ -1,16 +1,11 @@
 value	description	codesystem	code	iri
-Stage 0	Carcinoma in situ or pre-invasive disease with no evidence of regional lymph node involvement or distant metastasis	NCIT	C27967	http://purl.obolibrary.org/obo/NCIT_C27967
-Stage I	Early-stage disease characterised by a localized primary tumor without lymph node involvement or distant metastasis	NCIT	C27966	http://purl.obolibrary.org/obo/NCIT_C27966
-Stage II	Locally invasive disease with larger tumor size or limited regional lymph node involvement	NCIT	C28054	http://purl.obolibrary.org/obo/NCIT_C28054
-Stage III	Locally advanced disease characterised by extensive regional tumor spread or extensive lymph node involvement	NCIT	C27970	http://purl.obolibrary.org/obo/NCIT_C27970
-Stage IV	Advanced disease characterised by distant metastasis beyond the primary organ or regional lymph nodes	NCIT	C27971	http://purl.obolibrary.org/obo/NCIT_C27971
-Localised	Disease confined entirely to the organ of origin without spread to regional lymph nodes or distant sites	NCIT	C38134	http://purl.obolibrary.org/obo/NCIT_C38134
-Regional	Disease that has spread beyond the primary site to adjacent tissue or regional lymph nodes	NCIT	C38135	http://purl.obolibrary.org/obo/NCIT_C38135
-Metastatic	Disease that has spread to distant organs, anatomical regions, or distant lymph nodes	NCIT	C19151	http://purl.obolibrary.org/obo/NCIT_C19151
-Early stage	Broad categorisation for disease in its initial phases, typically encompassing Stages 0 through II	NCIT	C85623	http://purl.obolibrary.org/obo/NCIT_C85623
-Advanced stage	Broad categorisation for disease that has progressed significantly, typically encompassing Stages III and IV	NCIT	C85624	http://purl.obolibrary.org/obo/NCIT_C85624
-Recurrent	Reappearance of disease after a period of remission or complete therapeutic response	NCIT	C38155	http://purl.obolibrary.org/obo/NCIT_C38155
-Unknown	Disease stage cannot be assessed or is not documented in the clinical record	NCIT	C17998	http://purl.obolibrary.org/obo/NCIT_C17998
+Mild	Gentle or temperate in nature or degree; disease with minimal clinical severity or progression.	NCIT	C70666	http://purl.obolibrary.org/obo/NCIT_C70666
+Moderate	Quality of being within reasonable or average limits; disease with intermediate clinical severity.	NCIT	C61376	http://purl.obolibrary.org/obo/NCIT_C61376
+Severe	Intensely bad or unpleasant in degree, quality, or extent; disease with advanced or critical clinical severity.	NCIT	C70667	http://purl.obolibrary.org/obo/NCIT_C70667
+Remission	Period during which the signs and symptoms of a disease are reduced or absent.	NCIT	C18246	http://purl.obolibrary.org/obo/NCIT_C18246
+Recurrent	Reappearance of disease signs, symptoms, or clinical findings after a period of remission or improvement.	NCIT	C38155	http://purl.obolibrary.org/obo/NCIT_C38155
+Not applicable	Disease staging or severity is not applicable (e.g. healthy control donors or non-staged conditions).	NCIT	C48660	http://purl.obolibrary.org/obo/NCIT_C48660
+Unknown	Disease stage or severity cannot be assessed or is not documented in the clinical record.	NCIT	C17998	http://purl.obolibrary.org/obo/NCIT_C17998
 NoInformation (NI, nullflavor)	The value is exceptional (missing, omitted, incomplete, improper). No information as to the reason for being an exceptional value is provided. This is the most general exceptional value. It is also the default exceptional value.	HL7	NI	http://terminology.hl7.org/CodeSystem/v3-NullFlavor#NI
 Invalid (INV, nullflavor)	The value as represented in the instance is not a member of the set of permitted data values in the constrained value domain of a variable.	HL7	INV	http://terminology.hl7.org/CodeSystem/v3-NullFlavor#INV
 Derived (DER, nullflavor)	An actual value may exist, but it must be derived from the provided information (usually an EXPR generic data type extension will be used to convey the derivation expression .	HL7	DER	http://terminology.hl7.org/CodeSystem/v3-NullFlavor#DER

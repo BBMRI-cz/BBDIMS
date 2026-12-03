@@ -1,11 +1,7 @@
 name	label	description	entity	dataType	idAttribute	labelAttribute	visible	nillable	refEntity
 PersonalIdentifier	Personal identifier	A unique pseudonymised code or persistent subject identifier assigned to an individual within the study or biobank repository. (NCIT:C164337)	Personal	string	TRUE	TRUE	TRUE	FALSE	
 GenderAtBirth	Gender at birth	The gender or biological sex assigned to the individual at birth, typically documented in medical records or official birth certificates. (GSSO:009418)	Personal	xref	FALSE	FALSE	TRUE	TRUE	fair-genomes_Personal_GenderAtBirth
-CountryOfResidence	Country of residence	The sovereign country where the individual primarily resides at the time of study enrolment or sample collection. (NCIT:C224826)	Personal	xref	FALSE	FALSE	TRUE	TRUE	fair-genomes_Personal_CountryOfResidence
-Ancestry	Ancestry	The genetic or geographic ancestral background of an individual, evaluated using ancestry-informative genomic markers or population categories. (NCIT:C176763)	Personal	mref	FALSE	FALSE	TRUE	TRUE	fair-genomes_Personal_Ancestry
-CountryOfBirth	Country of birth	The country in which the individual was born. (GENEPIO:0001094)	Personal	xref	FALSE	FALSE	TRUE	TRUE	fair-genomes_Personal_CountryOfBirth
-YearOfBirth	Year of birth	The year in which the individual person was born. (NCIT:C83164)	Personal	int	FALSE	FALSE	TRUE	TRUE	
+BirthYearCategory	Birth year category	The year category in which the individual person was born. (NCIT:C83164)	Personal	string	FALSE	FALSE	TRUE	TRUE	
 Status	Status	The most recent vital or clinical follow-up status of the individual recorded by the biobank or registry (e.g. alive, deceased, lost to follow-up). (NCIT:C166244)	Personal	xref	FALSE	FALSE	TRUE	TRUE	fair-genomes_Personal_Status
-AgeAtDeath	Age at death	In the event of participant decease, the calculated age of the individual at the time of death, measured in completed years. (NCIT:C135383)	Personal	int	FALSE	FALSE	TRUE	TRUE	
 PrimaryAffiliatedInstitute	Primary affiliated institute	The primary healthcare facility, clinical centre, or biobank institution responsible for the medical management or enrolment of the individual. (NCIT:C25412)	Personal	xref	FALSE	FALSE	TRUE	TRUE	fair-genomes_Personal_PrimaryAffiliatedInstitute
 ParticipatesInStudy	Participates in study	Reference to the study or studies in which this person participates. (RO:0000056)	Personal	mref	FALSE	FALSE	TRUE	TRUE	fair-genomes_Study

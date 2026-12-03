@@ -1,0 +1,82 @@
+value	description	codesystem	code	iri
+Peripheral Blood	Peripheral Blood	NCIT	C173496	http://purl.obolibrary.org/obo/NCIT_C173496
+Prostatic Fluid	Prostatic Fluid	NCIT	C100896	http://purl.obolibrary.org/obo/NCIT_C100896
+Tumor Cell Line	Tumor Cell Line	NCIT	C20313	http://purl.obolibrary.org/obo/NCIT_C20313
+Bronchoalveolar Lavage Fluid	Bronchoalveolar Lavage Fluid	NCIT	C13195	http://purl.obolibrary.org/obo/NCIT_C13195
+Exudate	Exudate	NCIT	C13233	http://purl.obolibrary.org/obo/NCIT_C13233
+Bone Marrow Aspirate	Bone Marrow Aspirate	NCIT	C133261	http://purl.obolibrary.org/obo/NCIT_C133261
+Hematopoietic Progenitor Cells from Apheresis	Hematopoietic Progenitor Cells from Apheresis	NCIT	C133328	http://purl.obolibrary.org/obo/NCIT_C133328
+Hematopoietic Progenitor Cells from Cord Blood	Hematopoietic Progenitor Cells from Cord Blood	NCIT	C133329	http://purl.obolibrary.org/obo/NCIT_C133329
+Aspirate	Aspirate	NCIT	C13347	http://purl.obolibrary.org/obo/NCIT_C13347
+Ascites Fluid Sample	Ascites Fluid Sample	NCIT	C159203	http://purl.obolibrary.org/obo/NCIT_C159203
+Bone Marrow Core Biopsy Sample	Bone Marrow Core Biopsy Sample	NCIT	C159488	http://purl.obolibrary.org/obo/NCIT_C159488
+Abdominal Fluid	Abdominal Fluid	NCIT	C77611	http://purl.obolibrary.org/obo/NCIT_C77611
+Peritoneal Fluid	Peritoneal Fluid	NCIT	C77612	http://purl.obolibrary.org/obo/NCIT_C77612
+Pleural Fluid	Pleural Fluid	NCIT	C77613	http://purl.obolibrary.org/obo/NCIT_C77613
+Gastric Content	Gastric Content	NCIT	C77614	http://purl.obolibrary.org/obo/NCIT_C77614
+Vomitus	Vomitus	NCIT	C77666	http://purl.obolibrary.org/obo/NCIT_C77666
+Urinary Bladder Stone	Urinary Bladder Stone	NCIT	C26707	http://purl.obolibrary.org/obo/NCIT_C26707
+Renal Stone	Renal Stone	NCIT	C26807	http://purl.obolibrary.org/obo/NCIT_C26807
+Ureteric Stone	Ureteric Stone	NCIT	C26902	http://purl.obolibrary.org/obo/NCIT_C26902
+Urinary Stone	Urinary Stone	NCIT	C26905	http://purl.obolibrary.org/obo/NCIT_C26905
+Prostatic Stone	Prostatic Stone	NCIT	C26936	http://purl.obolibrary.org/obo/NCIT_C26936
+Urethral Stone	Urethral Stone	NCIT	C26995	http://purl.obolibrary.org/obo/NCIT_C26995
+Stone	Stone	NCIT	C35708	http://purl.obolibrary.org/obo/NCIT_C35708
+Blood Sample	Blood Sample	NCIT	C17610	http://purl.obolibrary.org/obo/NCIT_C17610
+Arterial Cord Blood	Arterial Cord Blood	NCIT	C120838	http://purl.obolibrary.org/obo/NCIT_C120838
+Venous Cord Blood	Venous Cord Blood	NCIT	C120840	http://purl.obolibrary.org/obo/NCIT_C120840
+Proteinaceous Plug	Proteinaceous Plug	NCIT	C120904	http://purl.obolibrary.org/obo/NCIT_C120904
+Umbilical Cord Blood	Umbilical Cord Blood	NCIT	C13300	http://purl.obolibrary.org/obo/NCIT_C13300
+Gastric Fluid	Gastric Fluid	NCIT	C86998	http://purl.obolibrary.org/obo/NCIT_C86998
+Autologous Bone Marrow	Autologous Bone Marrow	NCIT	C94406	http://purl.obolibrary.org/obo/NCIT_C94406
+Plaque	Plaque	NCIT	C95603	http://purl.obolibrary.org/obo/NCIT_C95603
+Mixed Venous Blood	Mixed Venous Blood	NCIT	C158281	http://purl.obolibrary.org/obo/NCIT_C158281
+Rectal Swab Specimen	Rectal Swab Specimen	NCIT	C173641	http://purl.obolibrary.org/obo/NCIT_C173641
+Saliva Sample	Saliva Sample	NCIT	C174119	http://purl.obolibrary.org/obo/NCIT_C174119
+Mammalian Cell	Mammalian Cell	NCIT	C12958	http://purl.obolibrary.org/obo/NCIT_C12958
+Derived Cell Line	Derived Cell Line	NCIT	C156445	http://purl.obolibrary.org/obo/NCIT_C156445
+Discharge Body Fluid	Discharge Body Fluid	NCIT	C142366	http://purl.obolibrary.org/obo/NCIT_C142366
+Solid Tissue Specimen	Solid Tissue Specimen	NCIT	C164014	http://purl.obolibrary.org/obo/NCIT_C164014
+Arterialized Capillary Blood	Arterialized Capillary Blood	NCIT	C176369	http://purl.obolibrary.org/obo/NCIT_C176369
+Tumor Segment	Tumor Segment	NCIT	C162622	http://purl.obolibrary.org/obo/NCIT_C162622
+Normal Tissue Segment	Normal Tissue Segment	NCIT	C162623	http://purl.obolibrary.org/obo/NCIT_C162623
+Endotracheal Fluid	Endotracheal Fluid	NCIT	C171504	http://purl.obolibrary.org/obo/NCIT_C171504
+Organoid	Organoid	NCIT	C172259	http://purl.obolibrary.org/obo/NCIT_C172259
+Air-Liquid Interface Organoid	Air-Liquid Interface Organoid	NCIT	C172260	http://purl.obolibrary.org/obo/NCIT_C172260
+Neurosphere	Neurosphere	NCIT	C172261	http://purl.obolibrary.org/obo/NCIT_C172261
+Buccal Cell Sample	Buccal Cell Sample	NCIT	C172264	http://purl.obolibrary.org/obo/NCIT_C172264
+Human Fetal Tissue	Human Fetal Tissue	NCIT	C18841	http://purl.obolibrary.org/obo/NCIT_C18841
+Invertebrate Tissue and Cells	Invertebrate Tissue and Cells	NCIT	C18859	http://purl.obolibrary.org/obo/NCIT_C18859
+Plant Tissue, Cells	Plant Tissue, Cells	NCIT	C18945	http://purl.obolibrary.org/obo/NCIT_C18945
+Human Cell Line	Human Cell Line	NCIT	C20218	http://purl.obolibrary.org/obo/NCIT_C20218
+Gallbladder Stone	Gallbladder Stone	NCIT	C34443	http://purl.obolibrary.org/obo/NCIT_C34443
+Common Bile Duct Stone	Common Bile Duct Stone	NCIT	C34499	http://purl.obolibrary.org/obo/NCIT_C34499
+Salivary Duct Stone	Salivary Duct Stone	NCIT	C34993	http://purl.obolibrary.org/obo/NCIT_C34993
+Salivary Gland Stone	Salivary Gland Stone	NCIT	C34994	http://purl.obolibrary.org/obo/NCIT_C34994
+Cystic Duct Stone	Cystic Duct Stone	NCIT	C35333	http://purl.obolibrary.org/obo/NCIT_C35333
+Pancreatic Duct Stone	Pancreatic Duct Stone	NCIT	C35404	http://purl.obolibrary.org/obo/NCIT_C35404
+Mixed Stone	Mixed Stone	NCIT	C35585	http://purl.obolibrary.org/obo/NCIT_C35585
+Submandibular Duct Stone	Submandibular Duct Stone	NCIT	C35629	http://purl.obolibrary.org/obo/NCIT_C35629
+Bile Duct Stone	Bile Duct Stone	NCIT	C35773	http://purl.obolibrary.org/obo/NCIT_C35773
+Corneal Transplant	Corneal Transplant	NCIT	C50514	http://purl.obolibrary.org/obo/NCIT_C50514
+Pus	Pus	NCIT	C50718	http://purl.obolibrary.org/obo/NCIT_C50718
+Tissue Or Organ Transplant	Tissue Or Organ Transplant	NCIT	C50920	http://purl.obolibrary.org/obo/NCIT_C50920
+Arterial Blood	Arterial Blood	NCIT	C78729	http://purl.obolibrary.org/obo/NCIT_C78729
+Venous Blood	Venous Blood	NCIT	C78730	http://purl.obolibrary.org/obo/NCIT_C78730
+Atherosclerotic Plaque	Atherosclerotic Plaque	NCIT	C78739	http://purl.obolibrary.org/obo/NCIT_C78739
+Menstrual Blood	Menstrual Blood	NCIT	C78740	http://purl.obolibrary.org/obo/NCIT_C78740
+Lochia	Lochia	NCIT	C78742	http://purl.obolibrary.org/obo/NCIT_C78742
+Meconium	Meconium	NCIT	C78743	http://purl.obolibrary.org/obo/NCIT_C78743
+Transudate	Transudate	NCIT	C78744	http://purl.obolibrary.org/obo/NCIT_C78744
+Swabbed Material	Swabbed Material	NCIT	C150895	http://purl.obolibrary.org/obo/NCIT_C150895
+Gallbladder Sludge	Gallbladder Sludge	NCIT	C121868	http://purl.obolibrary.org/obo/NCIT_C121868
+Whole Bone Marrow	Whole Bone Marrow	NCIT	C84513	http://purl.obolibrary.org/obo/NCIT_C84513
+Lavage Fluid	Lavage Fluid	NCIT	C103411	http://purl.obolibrary.org/obo/NCIT_C103411
+Capillary Blood	Capillary Blood	NCIT	C112235	http://purl.obolibrary.org/obo/NCIT_C112235
+Tissue Sample	Tissue Sample	NCIT	C19697	http://purl.obolibrary.org/obo/NCIT_C19697
+Thoracic Fluid	Thoracic Fluid	NCIT	C125897	http://purl.obolibrary.org/obo/NCIT_C125897
+Exhaled Breath Condensate	Exhaled Breath Condensate	NCIT	C126053	http://purl.obolibrary.org/obo/NCIT_C126053
+Expired Air	Expired Air	NCIT	C78741	http://purl.obolibrary.org/obo/NCIT_C78741
+Cell Line	Cell Line	NCIT	C16403	http://purl.obolibrary.org/obo/NCIT_C16403
+Hybridoma	Hybridoma	NCIT	C16700	http://purl.obolibrary.org/obo/NCIT_C16700
+Fetal Tissue	Fetal Tissue	NCIT	C17730	http://purl.obolibrary.org/obo/NCIT_C17730

@@ -6,7 +6,6 @@ public class Biospecimens {
 	public String BiospecimenIdentifier;
 	public Material DerivedFromMaterial;
 	public String BiospecimenForm;
-	public double PercentageTumorCells;
 	public int Quantity;
 	public String StorageConditions;
 	public String ManagingBiobank;

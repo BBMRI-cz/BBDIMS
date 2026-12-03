@@ -4,6 +4,21 @@ This metadata schema is an extension of the [FAIR Genomes Metadata Schema](https
 
 ![BBDIMS Architecture](https://github.com/RadoslavaKacova/fairgenomes-semantic-model/blob/main/docs/BBDIMS_img.png)
 
+## For Czech Biobank Staff (Metadata Preparation for data.bbmri.cz)
+
+If you are a technical specialist at a Czech biobank preparing or uploading metadata to the catalogue, you do **not** need to modify the schema source (`fair-genomes.yml`) or run the schema generator (`Main.java`). Focus on the following steps:
+
+1. **Understand the data model and modules:** Check the schema documentation in [generated/markdown/fairgenomes-semantic-model.md](generated/markdown/fairgenomes-semantic-model.md) (or [derived/pdf/fair-genomes.pdf](derived/pdf/fair-genomes.pdf)) to see how **Donor**, **Biospecimen** (raw material type vs. processed biospecimen form), **Radiology**, **Whole Slide Imaging (WSI)**, and **Sequencing/Genomics** entities link together.
+2. **Use controlled vocabularies (`lookups/`):** Whenever an attribute references a lookup list in [lookups](lookups) (such as material types, biospecimen forms, reference genome accessions, or terminology mappings), use the exact `value` / `code` / `iri` defined in the lookup file rather than free text.
+3. **Prepare import data for MOLGENIS EMX2:** Follow the table structure and field definitions generated for [molgenis-emx2](generated/molgenis-emx2). Ensure unique identifiers, valid foreign-key links between linked tables (e.g., linking biospecimens or imaging records to the corresponding donor/sample ID), and UTF-8 encoding.
+4. **Validate before upload:** Check required fields, data types, and allowed lookup values before uploading a batch or archive to MOLGENIS EMX2.
+
+### Missing terms & local LIMS mapping
+- If your biobank uses a local LIMS or imaging/pathology system with terms not yet present in [lookups](lookups), document the local code, proposed mapping, and target ontology term (e.g., NCIT, UBERON, SNOMED CT) and submit it to the schema maintainers rather than inventing ad-hoc codes.
+
+
+
+
 ## Explore
 
 Discover the full schema at the [interactive overview](generated/markdown/fairgenomes-semantic-model.md). 

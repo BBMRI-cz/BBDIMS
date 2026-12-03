@@ -7,7 +7,7 @@ public class ImagingSeries {
 	public ImagingStudy BelongsToImagingStudy;
 	public int ImagesCount;
 	public String ImagingModality;
-	public String SeriesDate;
+	public String SeriesQuarter;
 	public String BodyRegion;
 	public String Laterality;
 	public String ImagingDevice;
@@ -18,11 +18,5 @@ public class ImagingSeries {
 	public String ImageType;
 	public String FileFormat;
 	public int FileSize;
-	public int ImageWidth;
-	public int ImageHeight;
-	public int ImageDepth;
-	public int NumberOfChannels;
-	public int ChannelResolution;
-	public String CompressionMethod;
 	public boolean AnnotationsAvailable;
 }

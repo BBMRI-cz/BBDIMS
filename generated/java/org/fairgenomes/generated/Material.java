@@ -6,7 +6,7 @@ public class Material {
 	public String MaterialIdentifier;
 	public Personal CollectedFromPerson;
 	public List<Clinical> BelongsToDiagnosis;
-	public String SamplingDate;
+	public String DiagnosisQuarter;
 	public String MaterialType;
 	public String AnatomicalSource;
 	public String PathologicalState;
